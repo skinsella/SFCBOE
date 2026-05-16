@@ -34,6 +34,7 @@ Primary public sources:
 source("scripts/download_sources.R")
 source("scripts/build_ons_index.R")
 source("scripts/build_sector_balances.R")
+source("scripts/build_model_inputs.R")
 ```
 
 The full 60-variable data map is being rebuilt from Annex Table E of the paper.
@@ -43,6 +44,8 @@ current retrieval status. The current sector-balance layer writes:
 - `data/processed/sector_balances_history.csv`
 - `data/processed/sector_balances_identity_check.csv`
 - `docs/sectoral_balances_history.png`
+- `data/processed/model_inputs_long.csv`
+- `data/processed/model_inputs_wide.csv`
 
 ## Project Layout
 

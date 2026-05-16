@@ -1,0 +1,20 @@
+mnemonic,description,cdid,sheet,role,status,notes
+gdpcp,Nominal GDP at market prices,YBHA,1.1.1A,source,identified,Current-price quarterly GDP
+hh_fce,Household final consumption expenditure,ABPB,1.1.2A,source,identified,Used with NPISH consumption to form ccp
+npish_fce,NPISH final consumption expenditure,ABNV,1.1.2A,source,identified,Used with household consumption to form ccp
+ccp,Household and NPISH consumption,NA,derived,derived,identified,hh_fce + npish_fce
+gov_fce,General government final consumption expenditure,NMRK,1.1.2A,source,identified,Used with government GFCF to form gonscp
+gov_gfcf,General government gross fixed capital formation,NNBF,5.1.7,source,identified,Used with government FCE to form gonscp
+gonscp,Nominal government spending,NA,derived,derived,identified,gov_fce + gov_gfcf
+ikcp,Business investment,NPEM,1.1.2A,source,identified,Nominal business investment
+ihcp,Housing/dwellings investment,DFDK,1.1.8A,source,provisional,All dwellings GFCF proxy for housing investment
+xcp,Nominal exports,KTMW,1.1.2A,source,identified,Total exports of goods and services
+mcp,Nominal imports,KTMX,1.1.2A,source,identified,Total imports of goods and services; stored as positive value
+wages,Compensation of employees,HAEA,1.1.3,source,provisional,Aggregate compensation proxy for wage bill
+taxhh,Household current taxes,QWMS,6.1.4,source,identified,Current taxes on income wealth etc paid by HH+NPISH
+taxnfc,NFC current taxes on income,FCBS,3.1.4,source,identified,Current taxes on income paid by NFCs
+transhh,Social benefits received by households,QWML,6.1.4,source,provisional,Proxy for government transfers to households
+transnfc,NFC investment grants received,FCCO,3.1.7,source,provisional,Proxy for government transfers to firms; needs refinement
+ydh,Household gross disposable income,QWND,6.1.4,source,identified,HH+NPISH gross disposable income
+gross_saving_hh,Household gross saving,NSSH,6.1.7,source,identified,HH+NPISH gross saving
+
