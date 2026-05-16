@@ -40,10 +40,13 @@ balances under stock-flow consistency.
 ## Current Data Vintage
 
 ```{r}
-readr::read_csv("../data/processed/sector_balance_starter.csv", show_col_types = FALSE) |>
-  dplyr::group_by(mnemonic) |>
-  dplyr::slice_max(period, n = 1) |>
-  dplyr::ungroup()
+readr::read_csv("../data/processed/sector_balances_history.csv", show_col_types = FALSE) |>
+  dplyr::filter(period == max(period)) |>
+  dplyr::select(period, sector, balance_pct_gdp, balance_gbp_mn)
+```
+
+```{r}
+knitr::include_graphics("../docs/sectoral_balances_history.png")
 ```
 
 ## Next Replication Tasks
@@ -53,4 +56,3 @@ readr::read_csv("../data/processed/sector_balance_starter.csv", show_col_types =
   locally supplied licensed series.
 - Re-estimate behavioural equations and compare against Table C.
 - Reproduce the baseline forecast and five scenarios.
-

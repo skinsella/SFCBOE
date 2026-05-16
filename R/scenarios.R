@@ -74,66 +74,129 @@ latest_quarter <- function(data) {
     dplyr::slice_max(year, n = 1, with_ties = FALSE)
 }
 
-make_uk_scenario <- function(data, controls, horizon = 5) {
-  gdp_latest <- data |>
+latest_scenario_anchors <- function(data) {
+  fallback <- c(
+    "Households and NPISH" = 2.5,
+    "Non-financial companies" = 0.7,
+    "Government" = -5.0,
+    "Banks" = 0.1,
+    "ICPFs" = 0,
+    "OFIs and residual" = 1,
+    "Rest of world" = 1.6
+  )
+
+  if (!all(c("sector", "balance_pct_gdp", "period") %in% names(data))) {
+    return(fallback)
+  }
+
+  latest_period <- data |>
+    dplyr::filter(grepl(" Q[1-4]$", period), sector %in% names(fallback)) |>
+    dplyr::summarise(period = max(period), .groups = "drop") |>
+    dplyr::pull(period)
+
+  observed <- data |>
+    dplyr::filter(period == latest_period, sector %in% names(fallback)) |>
+    dplyr::select(sector, balance_pct_gdp) |>
+    tibble::deframe()
+
+  fallback[names(observed)] <- observed
+  fallback
+}
+
+latest_quarterly_gdp <- function(data) {
+  if ("gdp_gbp_mn" %in% names(data)) {
+    value <- data |>
+      dplyr::filter(grepl(" Q[1-4]$", period), !is.na(gdp_gbp_mn)) |>
+      dplyr::slice_tail(n = 1) |>
+      dplyr::pull(gdp_gbp_mn)
+    if (length(value) > 0) {
+      return(value[[1]])
+    }
+  }
+
+  value <- data |>
     dplyr::filter(mnemonic == "gdpcp", grepl(" Q[1-4]$", period)) |>
     dplyr::slice_tail(n = 1) |>
     dplyr::pull(value)
+  value[[1]]
+}
 
-  ca_latest <- data |>
-    dplyr::filter(mnemonic == "current_account_pct_gdp", grepl(" Q[1-4]$", period)) |>
-    dplyr::slice_tail(n = 1) |>
-    dplyr::pull(value)
+latest_data_year <- function(data) {
+  if ("year" %in% names(data)) {
+    year <- data |>
+      dplyr::filter(grepl(" Q[1-4]$", period), !is.na(year)) |>
+      dplyr::slice_tail(n = 1) |>
+      dplyr::pull(year)
+    if (length(year) > 0) {
+      return(as.integer(year[[1]]))
+    }
+  }
 
-  start_year <- data |>
-    dplyr::filter(mnemonic == "gdpcp", grepl(" Q[1-4]$", period)) |>
+  data |>
+    dplyr::filter(grepl(" Q[1-4]$", period)) |>
     dplyr::slice_tail(n = 1) |>
     dplyr::pull(period) |>
     substr(1, 4) |>
     as.integer()
+}
+
+make_uk_scenario <- function(data, controls, horizon = 5) {
+  gdp_latest <- latest_quarterly_gdp(data)
+  anchors <- latest_scenario_anchors(data)
+  start_year <- latest_data_year(data)
 
   years <- seq.int(start_year + 1, start_year + horizon)
   nominal_growth <- (1 + controls$real_growth / 100) * (1 + controls$inflation / 100) - 1
   gdp <- gdp_latest * 4 * cumprod(rep(1 + nominal_growth, horizon))
 
   trend <- seq_len(horizon) / horizon
-  current_account <- ca_latest +
-    controls$external_impulse * trend -
-    0.22 * controls$fiscal_impulse * trend -
-    0.18 * controls$investment_impulse * trend +
+  row_balance <- anchors[["Rest of world"]] -
+    controls$external_impulse * trend +
+    0.22 * controls$fiscal_impulse * trend +
+    0.18 * controls$investment_impulse * trend -
     0.06 * (controls$real_growth - 1.2) * trend
 
-  row_balance <- -current_account
-
-  government <- -5.0 -
+  government <- anchors[["Government"]] -
     controls$fiscal_impulse * trend +
     0.28 * (controls$real_growth - 1.2) * trend -
     0.08 * controls$bank_tightening * trend
 
-  households <- 2.5 +
+  households <- anchors[["Households and NPISH"]] +
     controls$household_saving * trend -
     0.12 * controls$fiscal_impulse * trend -
     0.08 * controls$investment_impulse * trend -
     0.06 * pmax(controls$house_price_growth - 2, 0) * trend +
     0.12 * controls$bank_tightening * trend
 
-  banks <- 0.1 -
+  banks <- anchors[["Banks"]] -
     0.12 * controls$bank_tightening * trend +
     0.05 * controls$investment_impulse * trend +
     0.03 * pmax(controls$house_price_growth - 2, 0) * trend
 
-  nfcs <- -(households + government + banks + row_balance)
+  icpfs <- anchors[["ICPFs"]] +
+    0.03 * controls$bank_tightening * trend -
+    0.03 * controls$household_saving * trend
+
+  nfcs <- anchors[["Non-financial companies"]] -
+    0.75 * controls$investment_impulse * trend +
+    0.18 * controls$fiscal_impulse * trend +
+    0.15 * controls$bank_tightening * trend +
+    0.06 * (controls$real_growth - 1.2) * trend
+
+  ofi_residual <- -(households + nfcs + government + banks + icpfs + row_balance)
 
   dplyr::bind_rows(
-    tibble::tibble(years, sector = "Households", balance_pct_gdp = households),
+    tibble::tibble(years, sector = "Households and NPISH", balance_pct_gdp = households),
     tibble::tibble(years, sector = "Non-financial companies", balance_pct_gdp = nfcs),
     tibble::tibble(years, sector = "Government", balance_pct_gdp = government),
     tibble::tibble(years, sector = "Banks", balance_pct_gdp = banks),
+    tibble::tibble(years, sector = "ICPFs", balance_pct_gdp = icpfs),
+    tibble::tibble(years, sector = "OFIs and residual", balance_pct_gdp = ofi_residual),
     tibble::tibble(years, sector = "Rest of world", balance_pct_gdp = row_balance)
   ) |>
     dplyr::mutate(
       scenario = controls$label %||% "Custom",
-      nominal_gdp_mn = rep(gdp, times = 5),
+      nominal_gdp_mn = gdp[match(years, unique(years))],
       balance_gbp_mn = nominal_gdp_mn * balance_pct_gdp / 100
     ) |>
     dplyr::rename(year = years)
@@ -142,4 +205,3 @@ make_uk_scenario <- function(data, controls, horizon = 5) {
 `%||%` <- function(x, y) {
   if (is.null(x) || length(x) == 0 || is.na(x)) y else x
 }
-

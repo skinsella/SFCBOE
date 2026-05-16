@@ -6,7 +6,8 @@ The engine is deliberately compact while the full paper model is still being
 replicated. It keeps the central stock-flow consistent insight visible:
 
 ```text
-Households + Non-financial companies + Government + Banks + Rest of world = 0
+Households + Non-financial companies + Government + Banks + ICPFs
++ Rest of world + OFIs/residual = 0
 ```
 
 ## Presets
@@ -29,7 +30,6 @@ Households + Non-financial companies + Government + Banks + Rest of world = 0
 - House price growth
 - External balance shock
 
-The non-financial company balance is currently the model-closing sector in the
-teaching app. That choice makes the accounting constraint explicit while we
+The OFIs/residual line is currently the model-closing sector in the teaching app.
+That mirrors the paper's treatment of OFIs as an accounting residual while we
 complete the full estimated model blocks.
-

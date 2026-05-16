@@ -6,7 +6,7 @@ library(tidyr)
 
 source(file.path("..", "R", "scenarios.R"))
 
-data_path <- file.path("..", "data", "processed", "sector_balance_starter.csv")
+data_path <- file.path("..", "data", "processed", "sector_balances_history.csv")
 
 scenario_choices <- setNames(names(scenario_presets), vapply(scenario_presets, `[[`, character(1), "label"))
 
@@ -56,6 +56,12 @@ ui <- fluidPage(
           plotOutput("balances_plot", height = 430),
           h2("Accounting Check"),
           htmlOutput("identity_check")
+        ),
+        tabPanel(
+          "History",
+          plotOutput("history_plot", height = 430),
+          h2("Latest Observed Anchors"),
+          tableOutput("latest_observed")
         ),
         tabPanel(
           "GDP",
@@ -114,15 +120,47 @@ server <- function(input, output, session) {
       geom_point(size = 2) +
       scale_x_continuous(breaks = unique(scenario()$year)) +
       scale_colour_manual(values = c(
-        "Households" = "#2f6f73",
+        "Households and NPISH" = "#2f6f73",
         "Non-financial companies" = "#8f4f2b",
         "Government" = "#4869a6",
         "Banks" = "#6a5a8c",
+        "ICPFs" = "#4f7f52",
+        "OFIs and residual" = "#777777",
         "Rest of world" = "#b35f33"
       )) +
       labs(x = NULL, y = "Financial balance (% of GDP)", colour = NULL) +
       theme_minimal(base_size = 13) +
       theme(legend.position = "bottom")
+  })
+
+  output$history_plot <- renderPlot({
+    history <- balances() |>
+      filter(
+        year >= 1998,
+        sector %in% c(
+          "Households and NPISH", "Non-financial companies", "Government",
+          "Banks", "ICPFs", "OFIs and residual", "Rest of world"
+        )
+      )
+
+    ggplot(history, aes(period, balance_pct_gdp, colour = sector, group = sector)) +
+      geom_hline(yintercept = 0, linewidth = 0.35, colour = "#7c8582") +
+      geom_line(linewidth = 0.75) +
+      scale_colour_manual(values = c(
+        "Households and NPISH" = "#2f6f73",
+        "Non-financial companies" = "#8f4f2b",
+        "Government" = "#4869a6",
+        "Banks" = "#6a5a8c",
+        "ICPFs" = "#4f7f52",
+        "OFIs and residual" = "#777777",
+        "Rest of world" = "#b35f33"
+      )) +
+      labs(x = NULL, y = "Observed balance (% of GDP)", colour = NULL) +
+      theme_minimal(base_size = 13) +
+      theme(
+        legend.position = "bottom",
+        axis.text.x = element_text(angle = 90, vjust = 0.5, size = 7)
+      )
   })
 
   output$gdp_plot <- renderPlot({
@@ -148,6 +186,23 @@ server <- function(input, output, session) {
       max_error
     ))
   })
+
+  output$latest_observed <- renderTable({
+    balances() |>
+      filter(
+        period == max(period),
+        sector %in% c(
+          "Households and NPISH", "Non-financial companies", "Government",
+          "Banks", "ICPFs", "OFIs and residual", "Rest of world"
+        )
+      ) |>
+      transmute(
+        Sector = sector,
+        `Latest balance (% GDP)` = round(balance_pct_gdp, 2),
+        `Latest balance (£bn)` = round(balance_gbp_mn / 1000, 1)
+      ) |>
+      arrange(Sector)
+  }, striped = TRUE, bordered = TRUE)
 
   output$gdp_table <- renderTable({
     scenario() |>
@@ -176,4 +231,3 @@ server <- function(input, output, session) {
 }
 
 shinyApp(ui, server)
-

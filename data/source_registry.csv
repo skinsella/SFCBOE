@@ -11,13 +11,13 @@ taxhh,Taxes paid by households,ONS UKEA,,pending,
 taxnfc,Taxes paid by NFCs,ONS UKEA,,pending,
 transhh,Transfers from government to households,ONS UKEA,,pending,
 transnfc,Transfers from government to NFCs,ONS UKEA,,pending,
-nlp,Household net lending,ONS UKEA,,pending,
-nlnfc,Net lending of NFCs,ONS UKEA,,pending,
-nlgg,Net lending of general government,ONS UKEA,,pending,
-nlbank,Net lending of banking sector,ONS UKEA,,pending,
-nlicpf,ICPF net lending,ONS UKEA,,pending,
-nlofi,OFI net lending,ONS UKEA,,pending,
-nlrow,Current account from income side inverse,ONS UKEA,Current account balance CDIDs include HBOP/HBOG; sign to confirm,identified,Paper defines inverse of current account
+nlp,Household net lending,ONS UKEA,CDID NSSZ on sheet 6.1.7 Household and NPISH capital account,identified,Households plus NPISH anchor for teaching app
+nlnfc,Net lending of NFCs,ONS UKEA,CDID EABO on sheet 3.1.7 NFC capital account,identified,Total non-financial corporations
+nlgg,Net lending of general government,ONS UKEA,CDID NNBK on sheet 5.1.7 general government capital account,identified,
+nlbank,Net lending of banking sector,ONS UKEA,CDID NHFK on sheet 4.2.8 MFI financial account carrying non-financial account balance,identified,Proxy for banking sector balance
+nlicpf,ICPF net lending,ONS UKEA,CDID NHOQ on sheet 4.4.8 ICPF financial account carrying non-financial account balance,identified,
+nlofi,OFI net lending,ONS UKEA,CDID NHLW on sheet 4.3.8 OFI financial account carrying non-financial account balance,identified,Used as residual/closure sector in teaching app
+nlrow,Current account from income side inverse,ONS UKEA,CDID HBOG on B1 balance of payments summary,identified,Rest-of-world net lending is inverse of UK current account
 dephh,Stock of household deposits,ONS UKEA,,pending,
 depnfc,NFC deposits at banks,ONS UKEA,,pending,
 mort,Stock of household mortgages,ONS UKEA,Household loans secured on dwellings CDID NNRP in HH+NPISH balance sheet; pure HH CDID to confirm,identified,Annex uses household mortgages
@@ -60,4 +60,3 @@ p_erow,ROW equity price index in foreign currency terms,Datastream/market replac
 eer,Sterling exchange rate indexed to Jan 2005,Bank of England,,pending,
 DTI,Household mortgage debt to disposable income ratio process,derived,,pending,
 woffnfc,Write-offs on NFC lending,Bank of England,,pending,
-

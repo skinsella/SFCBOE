@@ -38,7 +38,11 @@ source("scripts/build_sector_balances.R")
 
 The full 60-variable data map is being rebuilt from Annex Table E of the paper.
 `data/source_registry.csv` records each model mnemonic, description, source, and
-current retrieval status.
+current retrieval status. The current sector-balance layer writes:
+
+- `data/processed/sector_balances_history.csv`
+- `data/processed/sector_balances_identity_check.csv`
+- `docs/sectoral_balances_history.png`
 
 ## Project Layout
 
@@ -49,4 +53,3 @@ current retrieval status.
 - `paper/`: Quarto paper draft and references.
 - `app/`: Shiny teaching interface.
 - `docs/`: notes extracted from the 2016 paper and implementation plan.
-

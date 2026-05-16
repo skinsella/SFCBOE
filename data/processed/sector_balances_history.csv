@@ -1,0 +1,1053 @@
+period,sector,account,mnemonic,cdid,balance_gbp_mn,gdp_gbp_mn,year,quarter,balance_pct_gdp
+1987 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,907,118411,1987,1,0.7659761339740395
+1987 Q1,Government,Capital account,nl_gov,NNBK,-1256,118411,1987,1,-1.0607122649078211
+1987 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,4712,118411,1987,1,3.9793600256732904
+1987 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4561,118411,1987,1,-3.8518380893666975
+1987 Q1,Non-financial companies,Capital account,nl_nfc,EABO,2591,118411,1987,1,2.1881413044396214
+1987 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-979,118411,1987,1,-0.8267812956566535
+1987 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,44,122020,1987,2,0.036059662350434354
+1987 Q2,Government,Capital account,nl_gov,NNBK,-5110,122020,1987,2,-4.187838059334536
+1987 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,6212,122020,1987,2,5.0909686936567775
+1987 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3434,122020,1987,2,-2.814292738895263
+1987 Q2,Non-financial companies,Capital account,nl_nfc,EABO,2770,122020,1987,2,2.270119652515981
+1987 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-644,122020,1987,2,-0.5277823307654483
+1987 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,815,127443,1987,3,0.6395015810990011
+1987 Q3,Government,Capital account,nl_gov,NNBK,-2295,127443,1987,3,-1.8008050657941197
+1987 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,1620,127443,1987,3,1.2711565170311434
+1987 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4289,127443,1987,3,-3.3654261120657862
+1987 Q3,Non-financial companies,Capital account,nl_nfc,EABO,2646,127443,1987,3,2.0762223111508673
+1987 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-729,127443,1987,3,-0.5720204326640145
+1987 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2083,130166,1987,4,1.600264277922038
+1987 Q4,Government,Capital account,nl_gov,NNBK,-2886,130166,1987,4,-2.2171688459351904
+1987 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-3011,130166,1987,4,-2.31320006760598
+1987 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2704,130166,1987,4,-2.0773473871825208
+1987 Q4,Non-financial companies,Capital account,nl_nfc,EABO,2427,130166,1987,4,1.864542199960051
+1987 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1129,130166,1987,4,-0.8673539941305717
+1988 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-54,133648,1988,1,-0.040404645037711004
+1988 Q1,Government,Capital account,nl_gov,NNBK,-1102,133648,1988,1,-0.8245540524362505
+1988 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2539,133648,1988,1,1.899766550939782
+1988 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3732,133648,1988,1,-2.7924099126062494
+1988 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-1604,133648,1988,1,-1.2001676044534897
+1988 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-984,133648,1988,1,-0.7362624206871783
+1988 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,95,137021,1988,2,0.06933243809343094
+1988 Q2,Government,Capital account,nl_gov,NNBK,-2439,137021,1988,2,-1.780019121156611
+1988 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,3701,137021,1988,2,2.7010458250925042
+1988 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4170,137021,1988,2,-3.043329124732705
+1988 Q2,Non-financial companies,Capital account,nl_nfc,EABO,530,137021,1988,2,0.38680202304756206
+1988 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-746,137021,1988,2,-0.5444420928178892
+1988 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,723,141211,1988,3,0.5119997733887587
+1988 Q3,Government,Capital account,nl_gov,NNBK,879,141211,1988,3,0.6224727535390302
+1988 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-1989,141211,1988,3,-1.4085304969159627
+1988 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4529,141211,1988,3,-3.2072572250037177
+1988 Q3,Non-financial companies,Capital account,nl_nfc,EABO,2283,141211,1988,3,1.6167295748914745
+1988 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1408,141211,1988,3,-0.9970894618691178
+1988 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-45,145397,1988,4,-0.03094974449266491
+1988 Q4,Government,Capital account,nl_gov,NNBK,1248,145397,1988,4,0.8583395805965736
+1988 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-5631,145397,1988,4,-3.872844694182136
+1988 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-1025,145397,1988,4,-0.704966402332923
+1988 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-1218,145397,1988,4,-0.8377064176014636
+1988 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2120,145397,1988,4,-1.4580768516544358
+1989 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,457,149089,1989,1,0.30652831530159835
+1989 Q1,Government,Capital account,nl_gov,NNBK,2264,149089,1989,1,1.5185560302906318
+1989 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2821,149089,1989,1,1.8921583751987068
+1989 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4207,149089,1989,1,-2.8218044255444736
+1989 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-4744,149089,1989,1,-3.181991964531253
+1989 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1639,149089,1989,1,-1.0993433452501526
+1989 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1242,151744,1989,2,0.8184837621256854
+1989 Q2,Government,Capital account,nl_gov,NNBK,-2546,151744,1989,2,-1.6778258118937157
+1989 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,3984,151744,1989,2,2.625474483340363
+1989 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3248,151744,1989,2,-2.140447068747364
+1989 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-3763,151744,1989,2,-2.4798344580345844
+1989 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1669,151744,1989,2,-1.0998787431463517
+1989 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1789,155873,1989,3,1.1477292411129574
+1989 Q3,Government,Capital account,nl_gov,NNBK,-1399,155873,1989,3,-0.8975255496461864
+1989 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,4356,155873,1989,3,2.794582769305781
+1989 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4683,155873,1989,3,-3.004368941381766
+1989 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-5581,155873,1989,3,-3.580478979682177
+1989 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2386,155873,1989,3,-1.5307333534351684
+1989 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1010,159889,1989,4,0.6316882337121378
+1989 Q4,Government,Capital account,nl_gov,NNBK,1347,159889,1989,4,0.8424594562477719
+1989 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,3545,159889,1989,4,2.2171631569401273
+1989 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2545,159889,1989,4,-1.5917292621756343
+1989 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-2704,159889,1989,4,-1.6911732514431888
+1989 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2745,159889,1989,4,-1.716816041128533
+1990 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1274,163591,1990,1,0.7787714483070585
+1990 Q1,Government,Capital account,nl_gov,NNBK,-3807,163591,1990,1,-2.3271451363461315
+1990 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,8012,163591,1990,1,4.89757994021676
+1990 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4104,163591,1990,1,-2.508695466132
+1990 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-5126,163591,1990,1,-3.1334242103783216
+1990 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1702,163591,1990,1,-1.0403995329816433
+1990 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2609,167263,1990,2,1.5598189677334497
+1990 Q2,Government,Capital account,nl_gov,NNBK,-4540,167263,1990,2,-2.7142882765465166
+1990 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,7280,167263,1990,2,4.352427016136264
+1990 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3522,167263,1990,2,-2.1056659273120775
+1990 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-4557,167263,1990,2,-2.724451911062219
+1990 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2154,167263,1990,2,-1.2877922792249332
+1990 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2087,170618,1990,3,1.22320036572929
+1990 Q3,Government,Capital account,nl_gov,NNBK,-2797,170618,1990,3,-1.639334654022436
+1990 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,5527,170618,1990,3,3.239400297741153
+1990 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3679,170618,1990,3,-2.1562789389161754
+1990 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-2645,170618,1990,3,-1.550246750049819
+1990 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2424,170618,1990,3,-1.4207176265106847
+1990 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,221,171505,1990,4,0.12885921693245095
+1990 Q4,Government,Capital account,nl_gov,NNBK,-5039,171505,1990,4,-2.9381067607358387
+1990 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,7509,171505,1990,4,4.378298008804408
+1990 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4222,171505,1990,4,-2.4617358094516195
+1990 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-655,171505,1990,4,-0.3819130637590741
+1990 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2104,171505,1990,4,-1.2267863910673158
+1991 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,251,173745,1991,1,0.14446458890903335
+1991 Q1,Government,Capital account,nl_gov,NNBK,-3640,173745,1991,1,-2.0950243172465393
+1991 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,13593,173745,1991,1,7.8235344902011565
+1991 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5432,173745,1991,1,-3.126420904198682
+1991 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-6754,173745,1991,1,-3.887306109528332
+1991 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1752,173745,1991,1,-1.0083743417076751
+1991 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2046,176366,1991,2,1.1600875452184662
+1991 Q2,Government,Capital account,nl_gov,NNBK,-7887,176366,1991,2,-4.4719503759227965
+1991 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,11898,176366,1991,2,6.74619824682762
+1991 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4693,176366,1991,2,-2.6609437193109784
+1991 Q2,Non-financial companies,Capital account,nl_nfc,EABO,947,176366,1991,2,0.5369515666284885
+1991 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2216,176366,1991,2,-1.2564780059648686
+1991 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1568,177818,1991,3,0.8818004926385405
+1991 Q3,Government,Capital account,nl_gov,NNBK,-6058,177818,1991,3,-3.4068541992374226
+1991 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,12000,177818,1991,3,6.748473157948014
+1991 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4844,177818,1991,3,-2.7241336647583485
+1991 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-2495,177818,1991,3,-1.4031200440900247
+1991 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2155,177818,1991,3,-1.211913304614831
+1991 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1607,180143,1991,4,0.892069078454339
+1991 Q4,Government,Capital account,nl_gov,NNBK,-6883,180143,1991,4,-3.8208534331059214
+1991 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,11967,180143,1991,4,6.6430557945632085
+1991 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4766,180143,1991,4,-2.6456759352292347
+1991 Q4,Non-financial companies,Capital account,nl_nfc,EABO,2426,180143,1991,4,1.3467078931737564
+1991 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2804,180143,1991,4,-1.5565411922750259
+1992 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3999,182024,1992,1,2.1969630378411638
+1992 Q1,Government,Capital account,nl_gov,NNBK,-6753,182024,1992,1,-3.7099503362193995
+1992 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,17219,182024,1992,1,9.459741572539885
+1992 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6417,182024,1992,1,-3.525359293280007
+1992 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-7267,182024,1992,1,-3.9923306816683515
+1992 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1236,182024,1992,1,-0.6790313365270514
+1992 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2644,182472,1992,2,1.4489894339953526
+1992 Q2,Government,Capital account,nl_gov,NNBK,-13522,182472,1992,2,-7.410452014555658
+1992 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,16501,182472,1992,2,9.043031259590512
+1992 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5072,182472,1992,2,-2.779604542066728
+1992 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-559,182472,1992,2,-0.30634837125695996
+1992 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1644,182472,1992,2,-0.9009601473102723
+1992 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1218,183139,1992,3,0.665068609089271
+1992 Q3,Government,Capital account,nl_gov,NNBK,-11057,183139,1992,3,-6.0374906491790385
+1992 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,14084,183139,1992,3,7.6903335717678925
+1992 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6211,183139,1992,3,-3.3914130796826454
+1992 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-617,183139,1992,3,-0.3369025712710018
+1992 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1222,183139,1992,3,-0.6672527424524541
+1992 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1793,185586,1992,4,0.9661289105859279
+1992 Q4,Government,Capital account,nl_gov,NNBK,-11422,185586,1992,4,-6.154559072343819
+1992 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,13353,185586,1992,4,7.195047040186221
+1992 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3474,185586,1992,4,-1.8719084413695
+1992 Q4,Non-financial companies,Capital account,nl_nfc,EABO,2053,185586,1992,4,1.1062256851271108
+1992 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2256,185586,1992,4,-1.2156089360188806
+1993 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2007,190217,1993,1,1.0551107419420978
+1993 Q1,Government,Capital account,nl_gov,NNBK,-12601,190217,1993,1,-6.624539341909504
+1993 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,16983,190217,1993,1,8.92822408091811
+1993 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5304,190217,1993,1,-2.7883943075540043
+1993 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-2312,190217,1993,1,-1.2154539289337967
+1993 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-754,190217,1993,1,-0.39638938685816727
+1993 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1260,190433,1993,2,0.6616500291441084
+1993 Q2,Government,Capital account,nl_gov,NNBK,-16009,190433,1993,2,-8.406631203625421
+1993 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,17896,190433,1993,2,9.397530890129337
+1993 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2675,190433,1993,2,-1.404693514254357
+1993 Q2,Non-financial companies,Capital account,nl_nfc,EABO,1721,190433,1993,2,0.9037299207595322
+1993 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1010,190433,1993,2,-0.5303702614567853
+1993 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1737,194181,1993,3,0.8945262409813525
+1993 Q3,Government,Capital account,nl_gov,NNBK,-12996,194181,1993,3,-6.692724828896751
+1993 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,13839,194181,1993,3,7.126855871583729
+1993 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4596,194181,1993,3,-2.366863905325444
+1993 Q3,Non-financial companies,Capital account,nl_nfc,EABO,1492,194181,1993,3,0.7683552973771893
+1993 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-842,194181,1993,3,-0.43361605924369534
+1993 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,489,197559,1993,4,0.2475209937284558
+1993 Q4,Government,Capital account,nl_gov,NNBK,-12710,197559,1993,4,-6.43352112533471
+1993 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,14195,197559,1993,4,7.185195308743211
+1993 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5558,197559,1993,4,-2.8133367753430623
+1993 Q4,Non-financial companies,Capital account,nl_nfc,EABO,4433,197559,1993,4,2.243886636397228
+1993 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1280,197559,1993,4,-0.6479077136450376
+1994 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2754,200471,1994,1,1.3737647839338358
+1994 Q1,Government,Capital account,nl_gov,NNBK,-13277,200471,1994,1,-6.622903063285961
+1994 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,14254,200471,1994,1,7.11025534865392
+1994 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5732,200471,1994,1,-2.859266427563089
+1994 Q1,Non-financial companies,Capital account,nl_nfc,EABO,6214,200471,1994,1,3.099700206014835
+1994 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,68,200471,1994,1,0.033920118121823106
+1994 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2212,201365,1994,2,1.0985027189432126
+1994 Q2,Government,Capital account,nl_gov,NNBK,-15005,201365,1994,2,-7.451642539666774
+1994 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,14271,201365,1994,2,7.087130335460482
+1994 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5791,201365,1994,2,-2.8758721724232115
+1994 Q2,Non-financial companies,Capital account,nl_nfc,EABO,4516,201365,1994,2,2.24269361607032
+1994 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,115,201365,1994,2,0.05711022272986865
+1994 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3219,203978,1994,3,1.5781113649511223
+1994 Q3,Government,Capital account,nl_gov,NNBK,-11623,203978,1994,3,-5.698163527439234
+1994 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,11570,203978,1994,3,5.672180333173185
+1994 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3168,203978,1994,3,-1.553108668581906
+1994 Q3,Non-financial companies,Capital account,nl_nfc,EABO,2831,203978,1994,3,1.387894772965712
+1994 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1293,203978,1994,3,-0.6338918903018953
+1994 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2066,207713,1994,4,0.994641644962039
+1994 Q4,Government,Capital account,nl_gov,NNBK,-11026,207713,1994,4,-5.308285952251424
+1994 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,9970,207713,1994,4,4.799892158892318
+1994 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3635,207713,1994,4,-1.75001083225412
+1994 Q4,Non-financial companies,Capital account,nl_nfc,EABO,5236,207713,1994,4,2.5207858920722344
+1994 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2133,207713,1994,4,-1.0268976905634217
+1995 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1825,209386,1995,1,0.8715959997325514
+1995 Q1,Government,Capital account,nl_gov,NNBK,-13769,209386,1995,1,-6.57589332620137
+1995 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,17151,209386,1995,1,8.191092050089308
+1995 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5511,209386,1995,1,-2.631981125767721
+1995 Q1,Non-financial companies,Capital account,nl_nfc,EABO,6568,209386,1995,1,3.1367904253388477
+1995 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-996,209386,1995,1,-0.4756765017718472
+1995 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,898,211504,1995,2,0.4245782585672139
+1995 Q2,Government,Capital account,nl_gov,NNBK,-12771,211504,1995,2,-6.038183675013238
+1995 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,16094,211504,1995,2,7.609312353430668
+1995 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4597,211504,1995,2,-2.1734813525985324
+1995 Q2,Non-financial companies,Capital account,nl_nfc,EABO,2309,211504,1995,2,1.0917051214161435
+1995 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1121,211504,1995,2,-0.5300136167637491
+1995 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3134,215396,1995,3,1.4549945217181377
+1995 Q3,Government,Capital account,nl_gov,NNBK,-11140,215396,1995,3,-5.17186948689855
+1995 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,13491,215396,1995,3,6.263347508774536
+1995 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5283,215396,1995,3,-2.4526917862912962
+1995 Q3,Non-financial companies,Capital account,nl_nfc,EABO,1617,215396,1995,3,0.7507103195973928
+1995 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1620,215396,1995,3,-0.7521031031216922
+1995 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1361,218635,1995,4,0.6224986850229836
+1995 Q4,Government,Capital account,nl_gov,NNBK,-8684,218635,1995,4,-3.971916664760903
+1995 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,12401,218635,1995,4,5.67201042833947
+1995 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4887,218635,1995,4,-2.2352322363756945
+1995 Q4,Non-financial companies,Capital account,nl_nfc,EABO,810,218635,1995,4,0.3704804811672422
+1995 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2058,218635,1995,4,-0.941294852150845
+1996 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2001,222304,1996,1,0.9001187562976825
+1996 Q1,Government,Capital account,nl_gov,NNBK,-9928,222304,1996,1,-4.4659565279976965
+1996 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,16683,222304,1996,1,7.504588311501368
+1996 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5204,222304,1996,1,-2.34093853461926
+1996 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-453,222304,1996,1,-0.20377501079602706
+1996 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2258,222304,1996,1,-1.0157262127537066
+1996 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2063,227104,1996,2,0.9083943919966183
+1996 Q2,Government,Capital account,nl_gov,NNBK,-14785,227104,1996,2,-6.510233197125546
+1996 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,16862,227104,1996,2,7.424792165703819
+1996 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4317,227104,1996,2,-1.9008912216429477
+1996 Q2,Non-financial companies,Capital account,nl_nfc,EABO,5847,227104,1996,2,2.574591376638016
+1996 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3236,227104,1996,2,-1.424897844159504
+1996 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2372,230833,1996,3,1.0275827113107745
+1996 Q3,Government,Capital account,nl_gov,NNBK,-9283,230833,1996,3,-4.021522052739426
+1996 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,11960,230833,1996,3,5.181234918750786
+1996 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4578,230833,1996,3,-1.9832519613746735
+1996 Q3,Non-financial companies,Capital account,nl_nfc,EABO,2345,230833,1996,3,1.015885943517608
+1996 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1827,230833,1996,3,-0.791481287337599
+1996 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1395,233368,1996,4,0.5977683315621679
+1996 Q4,Government,Capital account,nl_gov,NNBK,-4344,233368,1996,4,-1.861437729251654
+1996 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,7399,233368,1996,4,3.1705289499845737
+1996 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4755,233368,1996,4,-2.0375544204860994
+1996 Q4,Non-financial companies,Capital account,nl_nfc,EABO,1715,233368,1996,4,0.7348908162215899
+1996 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2045,233368,1996,4,-0.8762983785266188
+1997 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3644,233344,1997,1,1.5616428963247395
+1997 Q1,Government,Capital account,nl_gov,NNBK,-8704,233344,1997,1,-3.730115194733955
+1997 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,11829,233344,1997,1,5.069339687328579
+1997 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-7496,233344,1997,1,-3.212424574876577
+1997 Q1,Non-financial companies,Capital account,nl_nfc,EABO,4100,233344,1997,1,1.757062534284147
+1997 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-634,233344,1997,1,-0.27170186505759736
+1997 Q1,Rest of world,Inverse current account,nl_row,HBOG,-582,233344,1997,1,-0.24941716950082282
+1997 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3054,237250,1997,2,1.287249736564805
+1997 Q2,Government,Capital account,nl_gov,NNBK,-11511,237250,1997,2,-4.851844046364595
+1997 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,14784,237250,1997,2,6.231401475237091
+1997 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3905,237250,1997,2,-1.6459430979978926
+1997 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-3105,237250,1997,2,-1.3087460484720759
+1997 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1613,237250,1997,2,-0.6798735511064278
+1997 Q2,Rest of world,Inverse current account,nl_row,HBOG,803,237250,1997,2,0.3384615384615385
+1997 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2729,245353,1997,3,1.1122749670882361
+1997 Q3,Government,Capital account,nl_gov,NNBK,-6426,245353,1997,3,-2.6190835245544175
+1997 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,10996,245353,1997,3,4.481705950202361
+1997 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6205,245353,1997,3,-2.5290092234454034
+1997 Q3,Non-financial companies,Capital account,nl_nfc,EABO,897,245353,1997,3,0.3655956927365877
+1997 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2397,245353,1997,3,-0.9769597274131557
+1997 Q3,Rest of world,Inverse current account,nl_row,HBOG,952,245353,1997,3,0.3880123740080619
+1997 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3685,242592,1997,4,1.5190113441498483
+1997 Q4,Government,Capital account,nl_gov,NNBK,-2419,242592,1997,4,-0.9971474739480279
+1997 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,7771,242592,1997,4,3.2033208020050123
+1997 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5524,242592,1997,4,-2.2770742646088906
+1997 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-7468,242592,1997,4,-3.0784197335443872
+1997 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2926,242592,1997,4,-1.206140350877193
+1997 Q4,Rest of world,Inverse current account,nl_row,HBOG,427,242592,1997,4,0.1760156971375808
+1998 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1316,247175,1998,1,0.5324163042378881
+1998 Q1,Government,Capital account,nl_gov,NNBK,3931,247175,1998,1,1.5903711944978254
+1998 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,7528,247175,1998,1,3.0456154546374026
+1998 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6217,247175,1998,1,-2.5152220086982906
+1998 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-1217,247175,1998,1,-0.49236370992212
+1998 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1018,247175,1998,1,-0.4118539496308284
+1998 Q1,Rest of world,Inverse current account,nl_row,HBOG,3490,247175,1998,1,1.4119550925457671
+1998 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,771,249234,1998,2,0.30934784178723607
+1998 Q2,Government,Capital account,nl_gov,NNBK,-9860,249234,1998,2,-3.95612155644896
+1998 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,11298,249234,1998,2,4.533089385878331
+1998 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3790,249234,1998,2,-1.5206593000954927
+1998 Q2,Non-financial companies,Capital account,nl_nfc,EABO,3077,249234,1998,2,1.2345827615814857
+1998 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-824,249234,1998,2,-0.3306129982265662
+1998 Q2,Rest of world,Inverse current account,nl_row,HBOG,1685,249234,1998,2,0.6760714830239855
+1998 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,6299,251492,1998,3,2.504652235458782
+1998 Q3,Government,Capital account,nl_gov,NNBK,-1280,251492,1998,3,-0.5089625117299954
+1998 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2972,251492,1998,3,1.1817473319230831
+1998 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6571,251492,1998,3,-2.612806769201406
+1998 Q3,Non-financial companies,Capital account,nl_nfc,EABO,942,251492,1998,3,0.3745645984762935
+1998 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1029,251492,1998,3,-0.4091581441954416
+1998 Q3,Rest of world,Inverse current account,nl_row,HBOG,-1482,251492,1998,3,-0.5892831581123853
+1998 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1601,254903,1998,4,0.6280820547423922
+1998 Q4,Government,Capital account,nl_gov,NNBK,2618,254903,1998,4,1.027057351227722
+1998 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2727,254903,1998,4,1.0698187153544683
+1998 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4722,254903,1998,4,-1.8524693707017963
+1998 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-5225,254903,1998,4,-2.0497993354334785
+1998 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3020,254903,1998,4,-1.1847644005759053
+1998 Q4,Rest of world,Inverse current account,nl_row,HBOG,-649,254903,1998,4,-0.25460665429594787
+1999 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-234,257115,1999,1,-0.09100985940143516
+1999 Q1,Government,Capital account,nl_gov,NNBK,7553,257115,1999,1,2.9375960173463236
+1999 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-4336,257115,1999,1,-1.6864049160881318
+1999 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4378,257115,1999,1,-1.70274001905762
+1999 Q1,Non-financial companies,Capital account,nl_nfc,EABO,1587,257115,1999,1,0.6172335336328102
+1999 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1555,257115,1999,1,-0.6047877408941524
+1999 Q1,Rest of world,Inverse current account,nl_row,HBOG,6464,257115,1999,1,2.5140501332088756
+1999 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,143,258836,1999,2,0.05524733808280147
+1999 Q2,Government,Capital account,nl_gov,NNBK,-6842,258836,1999,2,-2.6433726375001934
+1999 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,9142,258836,1999,2,3.531966187083713
+1999 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2882,258836,1999,2,-1.1134463521303064
+1999 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-8307,258836,1999,2,-3.20936809408274
+1999 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,1085,258836,1999,2,0.4191843483904866
+1999 Q2,Rest of world,Inverse current account,nl_row,HBOG,6830,258836,1999,2,2.6387364972414966
+1999 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-745,262328,1999,3,-0.2839956085511268
+1999 Q3,Government,Capital account,nl_gov,NNBK,3854,262328,1999,3,1.469153121283279
+1999 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2341,262328,1999,3,0.8923942545210576
+1999 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4242,262328,1999,3,-1.6170595590253423
+1999 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-5646,262328,1999,3,-2.1522673904424994
+1999 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1075,262328,1999,3,-0.4097923210637065
+1999 Q3,Rest of world,Inverse current account,nl_row,HBOG,4575,262328,1999,3,1.743999878015309
+1999 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1474,268448,1999,4,0.5490821313624985
+1999 Q4,Government,Capital account,nl_gov,NNBK,3909,268448,1999,4,1.4561479318154726
+1999 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,5680,268448,1999,4,2.1158660150196686
+1999 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-8018,268448,1999,4,-2.9867981881034686
+1999 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-8385,268448,1999,4,-3.1235099535105495
+1999 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3721,268448,1999,4,-1.3861157468113006
+1999 Q4,Rest of world,Inverse current account,nl_row,HBOG,4506,268448,1999,4,1.6785373703659554
+2000 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1908,273551,2000,1,0.6974933376226006
+2000 Q1,Government,Capital account,nl_gov,NNBK,11296,273551,2000,1,4.129394518755187
+2000 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,4642,273551,2000,1,1.6969413381782557
+2000 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5639,273551,2000,1,-2.061407196464279
+2000 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-3811,273551,2000,1,-1.3931588625155822
+2000 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3285,273551,2000,1,-1.200872963359666
+2000 Q1,Rest of world,Inverse current account,nl_row,HBOG,2618,273551,2000,1,0.9570427452284949
+2000 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-1517,275103,2000,2,-0.5514298281007477
+2000 Q2,Government,Capital account,nl_gov,NNBK,6198,275103,2000,2,2.2529743405197324
+2000 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,10330,275103,2000,2,3.7549572341995545
+2000 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6870,275103,2000,2,-2.497246485861659
+2000 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-4467,275103,2000,2,-1.6237554661345024
+2000 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-5386,275103,2000,2,-1.957812164898238
+2000 Q2,Rest of world,Inverse current account,nl_row,HBOG,5230,275103,2000,2,1.901106131158148
+2000 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-53,277076,2000,3,-0.019128325802306948
+2000 Q3,Government,Capital account,nl_gov,NNBK,4797,277076,2000,3,1.7312939410125743
+2000 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,5836,277076,2000,3,2.1062813090993084
+2000 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5989,277076,2000,3,-2.161500815660685
+2000 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-5974,277076,2000,3,-2.1560871385468245
+2000 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3032,277076,2000,3,-1.0942846006149938
+2000 Q3,Rest of world,Inverse current account,nl_row,HBOG,4911,277076,2000,3,1.7724378870779136
+2000 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1336,279029,2000,4,0.47880327851226934
+2000 Q4,Government,Capital account,nl_gov,NNBK,-4153,279029,2000,4,-1.4883757602256396
+2000 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,9236,279029,2000,4,3.31005020983482
+2000 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-7259,279029,2000,4,-2.601521705629164
+2000 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-5343,279029,2000,4,-1.9148547283615682
+2000 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-6581,279029,2000,4,-2.3585362094979376
+2000 Q4,Rest of world,Inverse current account,nl_row,HBOG,7703,279029,2000,4,2.7606449508832416
+2001 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2929,283724,2001,1,1.0323412894221144
+2001 Q1,Government,Capital account,nl_gov,NNBK,11957,283724,2001,1,4.2143068615978905
+2001 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,8904,283724,2001,1,3.138261127010757
+2001 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4438,283724,2001,1,-1.5641961906641666
+2001 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-6450,283724,2001,1,-2.273336058986903
+2001 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-5266,283724,2001,1,-1.856029098701555
+2001 Q1,Rest of world,Inverse current account,nl_row,HBOG,1500,283724,2001,1,0.5286828044155588
+2001 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2532,287603,2001,2,0.8803802463812964
+2001 Q2,Government,Capital account,nl_gov,NNBK,1885,287603,2001,2,0.6554173635184612
+2001 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,12530,287603,2001,2,4.356700034422451
+2001 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5352,287603,2001,2,-1.8608985302656786
+2001 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-6190,287603,2001,2,-2.15227240327813
+2001 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-6347,287603,2001,2,-2.206861541778076
+2001 Q2,Rest of world,Inverse current account,nl_row,HBOG,7911,287603,2001,2,2.7506667176628894
+2001 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3131,289333,2001,3,1.0821441038526542
+2001 Q3,Government,Capital account,nl_gov,NNBK,1837,289333,2001,3,0.6349085655628636
+2001 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,4885,289333,2001,3,1.6883660004216594
+2001 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5131,289333,2001,3,-1.7733891398492394
+2001 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-7589,289333,2001,3,-2.6229292890890425
+2001 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2578,289333,2001,3,-0.8910148513995984
+2001 Q3,Rest of world,Inverse current account,nl_row,HBOG,4146,289333,2001,3,1.4329509596209211
+2001 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1160,289882,2001,4,0.40016282487356925
+2001 Q4,Government,Capital account,nl_gov,NNBK,-9829,289882,2001,4,-3.390690004898545
+2001 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,5556,289882,2001,4,1.9166419439634057
+2001 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6916,289882,2001,4,-2.385798359332418
+2001 Q4,Non-financial companies,Capital account,nl_nfc,EABO,1060,289882,2001,4,0.36566602962584777
+2001 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2267,289882,2001,4,-0.7820423482658461
+2001 Q4,Rest of world,Inverse current account,nl_row,HBOG,6939,289882,2001,4,2.3937326222393938
+2002 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4741,293878,2002,1,1.6132544797501003
+2002 Q1,Government,Capital account,nl_gov,NNBK,4921,293878,2002,1,1.6745043861738544
+2002 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,6815,293878,2002,1,2.318989512654911
+2002 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6719,293878,2002,1,-2.2863228958955757
+2002 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-2040,293878,2002,1,-0.6941656061358795
+2002 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3224,293878,2002,1,-1.0970538795010174
+2002 Q1,Rest of world,Inverse current account,nl_row,HBOG,3496,293878,2002,1,1.189609293652468
+2002 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2267,297001,2002,2,0.7632970932757802
+2002 Q2,Government,Capital account,nl_gov,NNBK,-10106,297001,2002,2,-3.4026821458513608
+2002 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,14306,297001,2002,2,4.816818798589904
+2002 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-7498,297001,2002,2,-2.524570624341332
+2002 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-1612,297001,2002,2,-0.5427591152891741
+2002 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-5990,297001,2002,2,-2.0168282261675885
+2002 Q2,Rest of world,Inverse current account,nl_row,HBOG,10015,297001,2002,2,3.372042518375359
+2002 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2720,299863,2002,3,0.9070809002777935
+2002 Q3,Government,Capital account,nl_gov,NNBK,-6123,299863,2002,3,-2.041932482500342
+2002 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,5096,299863,2002,3,1.6994427455204544
+2002 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6524,299863,2002,3,-2.175660218166296
+2002 Q3,Non-financial companies,Capital account,nl_nfc,EABO,2267,299863,2002,3,0.7560119121065286
+2002 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-970,299863,2002,3,-0.3234810563490661
+2002 Q3,Rest of world,Inverse current account,nl_row,HBOG,4172,299863,2002,3,1.3913020279260861
+2002 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1706,303904,2002,4,0.5613614825734442
+2002 Q4,Government,Capital account,nl_gov,NNBK,-12595,303904,2002,4,-4.144400863430557
+2002 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,1720,303904,2002,4,0.5659682004843635
+2002 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6379,303904,2002,4,-2.0990181109824153
+2002 Q4,Non-financial companies,Capital account,nl_nfc,EABO,7881,303904,2002,4,2.5932531325681794
+2002 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-532,303904,2002,4,-0.17505528061493103
+2002 Q4,Rest of world,Inverse current account,nl_row,HBOG,6076,303904,2002,4,1.9993155733389492
+2003 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4331,307576,2003,1,1.4081072645459984
+2003 Q1,Government,Capital account,nl_gov,NNBK,-10847,307576,2003,1,-3.526608057845866
+2003 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,4309,307576,2003,1,1.4009545608239915
+2003 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5804,307576,2003,1,-1.8870132910240072
+2003 Q1,Non-financial companies,Capital account,nl_nfc,EABO,6918,307576,2003,1,2.249200197674721
+2003 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-540,307576,2003,1,-0.17556636408562437
+2003 Q1,Rest of world,Inverse current account,nl_row,HBOG,1084,307576,2003,1,0.35243321975706815
+2003 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3849,313623,2003,2,1.2272696836647823
+2003 Q2,Government,Capital account,nl_gov,NNBK,-13686,313623,2003,2,-4.363838111363006
+2003 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,7255,313623,2003,2,2.3132869719376448
+2003 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5173,313623,2003,2,-1.6494325990121899
+2003 Q2,Non-financial companies,Capital account,nl_nfc,EABO,5628,313623,2003,2,1.7945112443921523
+2003 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2549,313623,2003,2,-0.8127592682934606
+2003 Q2,Rest of world,Inverse current account,nl_row,HBOG,8272,313623,2003,2,2.6375616584242865
+2003 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3552,318875,2003,3,1.1139161113288907
+2003 Q3,Government,Capital account,nl_gov,NNBK,-11105,318875,2003,3,-3.4825558604468836
+2003 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-2566,318875,2003,3,-0.804704037632301
+2003 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4708,318875,2003,3,-1.4764406115248923
+2003 Q3,Non-financial companies,Capital account,nl_nfc,EABO,2481,318875,2003,3,0.778047824382595
+2003 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,1409,318875,2003,3,0.44186593492747944
+2003 Q3,Rest of world,Inverse current account,nl_row,HBOG,7683,318875,2003,3,2.409408075264602
+2003 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2978,322428,2003,4,0.9236170555907055
+2003 Q4,Government,Capital account,nl_gov,NNBK,-13949,322428,2003,4,-4.326237175431414
+2003 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2298,322428,2003,4,0.71271725780639394
+2003 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6378,322428,2003,4,-1.9781160445122632
+2003 Q4,Non-financial companies,Capital account,nl_nfc,EABO,6961,322428,2003,4,2.1589316064361657
+2003 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2538,322428,2003,4,-0.787152480553798
+2003 Q4,Rest of world,Inverse current account,nl_row,HBOG,6044,322428,2003,4,1.8745270261887925
+2004 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,5764,324300,2004,1,1.7773666358310207
+2004 Q1,Government,Capital account,nl_gov,NNBK,-8986,324300,2004,1,-2.770891150169596
+2004 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2645,324300,2004,1,0.8156028368794326
+2004 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5955,324300,2004,1,-1.8362627197039778
+2004 Q1,Non-financial companies,Capital account,nl_nfc,EABO,1530,324300,2004,1,0.47178538390379277
+2004 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1132,324300,2004,1,-0.3490595127967931
+2004 Q1,Rest of world,Inverse current account,nl_row,HBOG,6336,324300,2004,1,1.9537465309898243
+2004 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2846,331067,2004,2,0.8596447244817514
+2004 Q2,Government,Capital account,nl_gov,NNBK,-15939,331067,2004,2,-4.8144333322258035
+2004 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,7955,331067,2004,2,2.4028368880015223
+2004 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6719,331067,2004,2,-2.0294985607142966
+2004 Q2,Non-financial companies,Capital account,nl_nfc,EABO,8660,331067,2004,2,2.615784720313411
+2004 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2382,331067,2004,2,-0.7194918249176149
+2004 Q2,Rest of world,Inverse current account,nl_row,HBOG,9679,331067,2004,2,2.923577402761375
+2004 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,5882,332518,2004,3,1.7689267949404244
+2004 Q3,Government,Capital account,nl_gov,NNBK,-11909,332518,2004,3,-3.5814602517758436
+2004 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2579,332518,2004,3,0.7755971105323621
+2004 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6023,332518,2004,3,-1.811330514438316
+2004 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-4421,332518,2004,3,-1.3295520843984385
+2004 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-64,332518,2004,3,-0.019247078353653035
+2004 Q3,Rest of world,Inverse current account,nl_row,HBOG,11121,332518,2004,3,3.3444805995464906
+2004 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,5147,339258,2004,4,1.5171344522457835
+2004 Q4,Government,Capital account,nl_gov,NNBK,-15083,339258,2004,4,-4.445878947585613
+2004 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,1530,339258,2004,4,0.45098420670993755
+2004 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5810,339258,2004,4,-1.7125609418200898
+2004 Q4,Non-financial companies,Capital account,nl_nfc,EABO,7901,339258,2004,4,2.328906024323671
+2004 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1947,339258,2004,4,-0.573899510107352
+2004 Q4,Rest of world,Inverse current account,nl_row,HBOG,3577,339258,2004,4,1.0543598087591155
+2005 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,5471,341839,2005,1,1.600461035750748
+2005 Q1,Government,Capital account,nl_gov,NNBK,-11202,341839,2005,1,-3.276981268959949
+2005 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2083,341839,2005,1,0.6093511857921419
+2005 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2886,341839,2005,1,-0.8442570917888246
+2005 Q1,Non-financial companies,Capital account,nl_nfc,EABO,4233,341839,2005,1,1.2383022416985774
+2005 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3318,341839,2005,1,-0.970632373719792
+2005 Q1,Rest of world,Inverse current account,nl_row,HBOG,6163,341839,2005,1,1.8028955151401682
+2005 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4226,349602,2005,2,1.2088031533000383
+2005 Q2,Government,Capital account,nl_gov,NNBK,-9902,349602,2005,2,-2.8323636592468007
+2005 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,8443,349602,2005,2,2.4150319506181317
+2005 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3009,349602,2005,2,-0.8606930166303396
+2005 Q2,Non-financial companies,Capital account,nl_nfc,EABO,7143,349602,2005,2,2.043180531003827
+2005 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-4785,349602,2005,2,-1.3686992637341893
+2005 Q2,Rest of world,Inverse current account,nl_row,HBOG,2592,349602,2005,2,0.7414145228002128
+2005 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,7172,353424,2005,3,2.029290597129793
+2005 Q3,Government,Capital account,nl_gov,NNBK,-10697,353424,2005,3,-3.026676173661098
+2005 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-2133,353424,2005,3,-0.6035243786500067
+2005 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2357,353424,2005,3,-0.6669043415274571
+2005 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-3062,353424,2005,3,-0.8663814568337181
+2005 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-4456,353424,2005,3,-1.260808547240708
+2005 Q3,Rest of world,Inverse current account,nl_row,HBOG,10767,353424,2005,3,3.0464824120603016
+2005 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4269,358384,2005,4,1.191180409839725
+2005 Q4,Government,Capital account,nl_gov,NNBK,-18109,358384,2005,4,-5.0529599535693555
+2005 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,1862,358384,2005,4,0.5195544443948391
+2005 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3630,358384,2005,4,-1.0128800392874682
+2005 Q4,Non-financial companies,Capital account,nl_nfc,EABO,4616,358384,2005,4,1.288003928746819
+2005 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-4866,358384,2005,4,-1.3577615072101432
+2005 Q4,Rest of world,Inverse current account,nl_row,HBOG,8416,358384,2005,4,2.348319121389348
+2006 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,5586,362595,2006,1,1.5405617838083812
+2006 Q1,Government,Capital account,nl_gov,NNBK,-10242,362595,2006,1,-2.8246390601083853
+2006 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,4039,362595,2006,1,1.113914974006812
+2006 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,1720,362595,2006,1,0.4743584439939878
+2006 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-4740,362595,2006,1,-1.307243618913664
+2006 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-8006,362595,2006,1,-2.2079730829162014
+2006 Q1,Rest of world,Inverse current account,nl_row,HBOG,11416,362595,2006,1,3.148416277113584
+2006 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1806,368522,2006,2,0.49006572199217413
+2006 Q2,Government,Capital account,nl_gov,NNBK,-13785,368522,2006,2,-3.7406179278306317
+2006 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,6608,368522,2006,2,1.7931086882194278
+2006 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-63,368522,2006,2,-0.017095315883447936
+2006 Q2,Non-financial companies,Capital account,nl_nfc,EABO,3201,368522,2006,2,0.8686048594113784
+2006 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-7002,368522,2006,2,-1.9000222510460705
+2006 Q2,Rest of world,Inverse current account,nl_row,HBOG,11091,368522,2006,2,3.009589658147953
+2006 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3528,372582,2006,3,0.9469056476158269
+2006 Q3,Government,Capital account,nl_gov,NNBK,-11574,372582,2006,3,-3.1064302623315134
+2006 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2580,372582,2006,3,0.6924650144129346
+2006 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-500,372582,2006,3,-0.13419864620405708
+2006 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-6548,372582,2006,3,-1.7574654706883317
+2006 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3915,372582,2006,3,-1.0507753997777671
+2006 Q3,Rest of world,Inverse current account,nl_row,HBOG,13380,372582,2006,3,3.5911557724205676
+2006 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4916,374381,2006,4,1.3131008250952907
+2006 Q4,Government,Capital account,nl_gov,NNBK,-16050,374381,2006,4,-4.287076534332672
+2006 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,4428,374381,2006,4,1.1827523298457987
+2006 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-1699,374381,2006,4,-0.45381576522312833
+2006 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-1782,374381,2006,4,-0.47598569371843125
+2006 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-6706,374381,2006,4,-1.7912233793915824
+2006 Q4,Rest of world,Inverse current account,nl_row,HBOG,9994,374381,2006,4,2.669473076892257
+2007 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,6079,378672,2007,1,1.6053471077872143
+2007 Q1,Government,Capital account,nl_gov,NNBK,-9597,378672,2007,1,-2.5343833185448092
+2007 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,10543,378672,2007,1,2.784203743609245
+2007 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4111,378672,2007,1,-1.0856361178011578
+2007 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-9202,378672,2007,1,-2.4300714074449656
+2007 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-7492,378672,2007,1,-1.9784932606583006
+2007 Q1,Rest of world,Inverse current account,nl_row,HBOG,14344,378672,2007,1,3.787974817256095
+2007 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4346,387949,2007,2,1.120250342184153
+2007 Q2,Government,Capital account,nl_gov,NNBK,-13441,387949,2007,2,-3.4646306602156467
+2007 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,13496,387949,2007,2,3.4788077814351888
+2007 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2300,387949,2007,2,-0.5928614328172002
+2007 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-1890,387949,2007,2,-0.4871774382715254
+2007 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-10702,387949,2007,2,-2.758610023482468
+2007 Q2,Rest of world,Inverse current account,nl_row,HBOG,11103,387949,2007,2,2.861974125464945
+2007 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,6155,390894,2007,3,1.57459567043751
+2007 Q3,Government,Capital account,nl_gov,NNBK,-12291,390894,2007,3,-3.1443306881149367
+2007 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,6658,390894,2007,3,1.7032750566649781
+2007 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-1426,390894,2007,3,-0.36480478083572526
+2007 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-11112,390894,2007,3,-2.842714393160294
+2007 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-10487,390894,2007,3,-2.6828244997365016
+2007 Q3,Rest of world,Inverse current account,nl_row,HBOG,18009,390894,2007,3,4.60713134507053
+2007 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,9001,394214,2007,4,2.2832776106378767
+2007 Q4,Government,Capital account,nl_gov,NNBK,-18239,394214,2007,4,-4.626674851730279
+2007 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,4308,394214,2007,4,1.092807459907563
+2007 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3451,394214,2007,4,-0.8754128468293871
+2007 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-3080,394214,2007,4,-0.7813015265820088
+2007 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-10435,394214,2007,4,-2.6470394252867733
+2007 Q4,Rest of world,Inverse current account,nl_row,HBOG,14157,394214,2007,4,3.5911966596823044
+2008 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,6271,399716,2008,1,1.5688638933642887
+2008 Q1,Government,Capital account,nl_gov,NNBK,-15708,399716,2008,1,-3.9297901510072153
+2008 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,2758,399716,2008,1,0.689989892823905
+2008 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3796,399716,2008,1,-0.9496742687307989
+2008 Q1,Non-financial companies,Capital account,nl_nfc,EABO,8532,399716,2008,1,2.1345155060092664
+2008 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-8903,399716,2008,1,-2.2273314052977615
+2008 Q1,Rest of world,Inverse current account,nl_row,HBOG,13199,399716,2008,1,3.302094487085831
+2008 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4545,402687,2008,2,1.1286681715575622
+2008 Q2,Government,Capital account,nl_gov,NNBK,-21369,402687,2008,2,-5.306602895052485
+2008 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,13402,402687,2008,2,3.328143198066985
+2008 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4396,402687,2008,2,-1.0916667287496244
+2008 Q2,Non-financial companies,Capital account,nl_nfc,EABO,6840,402687,2008,2,1.6985897235321725
+2008 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-13034,402687,2008,2,-3.2367570842863067
+2008 Q2,Rest of world,Inverse current account,nl_row,HBOG,16600,402687,2008,2,4.122308393367553
+2008 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,7141,402137,2008,3,1.775762986245981
+2008 Q3,Government,Capital account,nl_gov,NNBK,-22966,402137,2008,3,-5.7109890410482
+2008 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,5868,402137,2008,3,1.459204201553202
+2008 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4230,402137,2008,3,-1.0518803293404984
+2008 Q3,Non-financial companies,Capital account,nl_nfc,EABO,2766,402137,2008,3,0.6878252933701698
+2008 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3645,402137,2008,3,-0.9064075178359614
+2008 Q3,Rest of world,Inverse current account,nl_row,HBOG,15323,402137,2008,3,3.81039297552824
+2008 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,9264,397677,2008,4,2.3295287381467875
+2008 Q4,Government,Capital account,nl_gov,NNBK,-36323,397677,2008,4,-9.13379451162627
+2008 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,15984,397677,2008,4,4.0193423305848714
+2008 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5231,397677,2008,4,-1.3153891223279195
+2008 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-5059,397677,2008,4,-1.272137941092897
+2008 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-4385,397677,2008,4,-1.1026536611370534
+2008 Q4,Rest of world,Inverse current account,nl_row,HBOG,16423,397677,2008,4,4.1297334268765855
+2009 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,11012,389775,2009,1,2.82521967801937
+2009 Q1,Government,Capital account,nl_gov,NNBK,-41836,389775,2009,1,-10.733371817073953
+2009 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,14896,389775,2009,1,3.821692001795908
+2009 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-733,389775,2009,1,-0.18805721249438778
+2009 Q1,Non-financial companies,Capital account,nl_nfc,EABO,11276,389775,2009,1,2.8929510615098453
+2009 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-7544,389775,2009,1,-1.9354755948944904
+2009 Q1,Rest of world,Inverse current account,nl_row,HBOG,15041,389775,2009,1,3.85889295106151
+2009 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4367,389151,2009,2,1.1221865034395389
+2009 Q2,Government,Capital account,nl_gov,NNBK,-40759,389151,2009,2,-10.473826355322227
+2009 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,29225,389151,2009,2,7.509938301584732
+2009 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,254,389151,2009,2,0.06527029353644215
+2009 Q2,Non-financial companies,Capital account,nl_nfc,EABO,6110,389151,2009,2,1.5700846201089038
+2009 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-6962,389151,2009,2,-1.7890227700815364
+2009 Q2,Rest of world,Inverse current account,nl_row,HBOG,14300,389151,2009,2,3.674666132169775
+2009 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,9505,391179,2009,3,2.4298339123521457
+2009 Q3,Government,Capital account,nl_gov,NNBK,-37538,391179,2009,3,-9.596118401038911
+2009 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,20128,391179,2009,3,5.1454704879351905
+2009 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-508,391179,2009,3,-0.1298638219331815
+2009 Q3,Non-financial companies,Capital account,nl_nfc,EABO,7367,391179,2009,3,1.8832810554758819
+2009 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-8951,391179,2009,3,-2.288210767960448
+2009 Q3,Rest of world,Inverse current account,nl_row,HBOG,11189,391179,2009,3,2.8603273693117472
+2009 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,19844,389300,2009,4,5.0973542255330075
+2009 Q4,Government,Capital account,nl_gov,NNBK,-50404,389300,2009,4,-12.947341381967634
+2009 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,22374,389300,2009,4,5.747238633444645
+2009 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3908,389300,2009,4,-1.0038530696121244
+2009 Q4,Non-financial companies,Capital account,nl_nfc,EABO,6403,389300,2009,4,1.6447469817621372
+2009 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-7813,389300,2009,4,-2.0069355253018237
+2009 Q4,Rest of world,Inverse current account,nl_row,HBOG,7085,389300,2009,4,1.8199332134600565
+2010 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,6068,398126,2010,1,1.5241405987049326
+2010 Q1,Government,Capital account,nl_gov,NNBK,-38474,398126,2010,1,-9.663774784867103
+2010 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,28092,398126,2010,1,7.056057629996534
+2010 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5742,398126,2010,1,-1.4422569739228284
+2010 Q1,Non-financial companies,Capital account,nl_nfc,EABO,8635,398126,2010,1,2.168911349673219
+2010 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-4808,398126,2010,1,-1.2076578771544686
+2010 Q1,Rest of world,Inverse current account,nl_row,HBOG,10070,398126,2010,1,2.5293500047723585
+2010 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,7942,402937,2010,2,1.9710277289005478
+2010 Q2,Government,Capital account,nl_gov,NNBK,-36418,402937,2010,2,-9.038137475585513
+2010 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,29670,402937,2010,2,7.363433985958102
+2010 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6434,402937,2010,2,-1.5967756746091821
+2010 Q2,Non-financial companies,Capital account,nl_nfc,EABO,9617,402937,2010,2,2.386725468249379
+2010 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3700,402937,2010,2,-0.9182576928899555
+2010 Q2,Rest of world,Inverse current account,nl_row,HBOG,7753,402937,2010,2,1.9241221332367096
+2010 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4563,406177,2010,3,1.1234018666738885
+2010 Q3,Government,Capital account,nl_gov,NNBK,-38984,406177,2010,3,-9.597786186810184
+2010 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,19288,406177,2010,3,4.748668683849652
+2010 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4279,406177,2010,3,-1.0534816102339621
+2010 Q3,Non-financial companies,Capital account,nl_nfc,EABO,9040,406177,2010,3,2.2256306979469542
+2010 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3570,406177,2010,3,-0.878927167220202
+2010 Q3,Rest of world,Inverse current account,nl_row,HBOG,14966,406177,2010,3,3.6846005559152784
+2010 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3148,408599,2010,4,0.7704375194261366
+2010 Q4,Government,Capital account,nl_gov,NNBK,-47000,408599,2010,4,-11.50272027097472
+2010 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,19584,408599,2010,4,4.7929632720589135
+2010 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-9427,408599,2010,4,-2.3071519998825254
+2010 Q4,Non-financial companies,Capital account,nl_nfc,EABO,16223,408599,2010,4,3.970396403319636
+2010 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2891,408599,2010,4,-0.7075396660295302
+2010 Q4,Rest of world,Inverse current account,nl_row,HBOG,11716,408599,2010,4,2.8673589509519113
+2011 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,7166,416521,2011,1,1.7204414663366312
+2011 Q1,Government,Capital account,nl_gov,NNBK,-33157,416521,2011,1,-7.960462977857059
+2011 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,15237,416521,2011,1,3.6581588923487653
+2011 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-7375,416521,2011,1,-1.7706190084053386
+2011 Q1,Non-financial companies,Capital account,nl_nfc,EABO,19544,416521,2011,1,4.692200393257483
+2011 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-533,416521,2011,1,-0.12796473647187057
+2011 Q1,Rest of world,Inverse current account,nl_row,HBOG,4013,416521,2011,1,0.9634568245058472
+2011 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,8944,414040,2011,2,2.1601777606028403
+2011 Q2,Government,Capital account,nl_gov,NNBK,-33469,414040,2011,2,-8.083518500627958
+2011 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,27493,414040,2011,2,6.640179692783306
+2011 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4974,414040,2011,2,-1.2013332045213023
+2011 Q2,Non-financial companies,Capital account,nl_nfc,EABO,6235,414040,2011,2,1.5058931504202493
+2011 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1418,414040,2011,2,-0.342478987537436
+2011 Q2,Rest of world,Inverse current account,nl_row,HBOG,3628,414040,2011,2,0.8762438411747657
+2011 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2977,418119,2011,3,0.7119982588688866
+2011 Q3,Government,Capital account,nl_gov,NNBK,-30562,418119,2011,3,-7.309402347178674
+2011 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,15582,418119,2011,3,3.726690248469933
+2011 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6278,418119,2011,3,-1.5014864189381492
+2011 Q3,Non-financial companies,Capital account,nl_nfc,EABO,4963,418119,2011,3,1.1869826532637837
+2011 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,1689,418119,2011,3,0.4039519849612192
+2011 Q3,Rest of world,Inverse current account,nl_row,HBOG,13523,418119,2011,3,3.2342467096687786
+2011 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4335,421265,2011,4,1.0290434761966933
+2011 Q4,Government,Capital account,nl_gov,NNBK,-39444,421265,2011,4,-9.363227422168944
+2011 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,12278,421265,2011,4,2.914554971336332
+2011 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5091,421265,2011,4,-1.2085029613188847
+2011 Q4,Non-financial companies,Capital account,nl_nfc,EABO,12296,421265,2011,4,2.918827816220194
+2011 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-997,421265,2011,4,-0.23666813051167318
+2011 Q4,Rest of world,Inverse current account,nl_row,HBOG,6066,421265,2011,4,1.4399487258613937
+2012 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,6309,426653,2012,1,1.4787192402256635
+2012 Q1,Government,Capital account,nl_gov,NNBK,-35342,426653,2012,1,-8.283546582351466
+2012 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,18978,426653,2012,1,4.44811122856279
+2012 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-1905,426653,2012,1,-0.4464986769107448
+2012 Q1,Non-financial companies,Capital account,nl_nfc,EABO,4566,426653,2012,1,1.0701905295403993
+2012 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,291,426653,2012,1,0.06820530970132636
+2012 Q1,Rest of world,Inverse current account,nl_row,HBOG,9013,426653,2012,1,2.1124895406806
+2012 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,725,426698,2012,2,0.16990939727863735
+2012 Q2,Government,Capital account,nl_gov,NNBK,-44522,426698,2012,2,-10.434077497433782
+2012 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,25601,426698,2012,2,5.999793765145372
+2012 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,11852,426698,2012,2,2.7776085193743585
+2012 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-2578,426698,2012,2,-0.6041743809438994
+2012 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,261,426698,2012,2,0.06116738302030945
+2012 Q2,Rest of world,Inverse current account,nl_row,HBOG,14764,426698,2012,2,3.460058401961106
+2012 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2285,433287,2012,3,0.5273640796977523
+2012 Q3,Government,Capital account,nl_gov,NNBK,-30057,433287,2012,3,-6.936972491674109
+2012 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,11830,433287,2012,3,2.730291931214184
+2012 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-38,433287,2012,3,-0.008770168502632205
+2012 Q3,Non-financial companies,Capital account,nl_nfc,EABO,4819,433287,2012,3,1.1121958424785419
+2012 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2345,433287,2012,3,-0.5412117141755927
+2012 Q3,Rest of world,Inverse current account,nl_row,HBOG,16139,433287,2012,3,3.724782880631083
+2012 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4760,435070,2012,4,1.0940768152251361
+2012 Q4,Government,Capital account,nl_gov,NNBK,-41438,435070,2012,4,-9.524444342289746
+2012 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,6636,435070,2012,4,1.5252717953432782
+2012 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-1345,435070,2012,4,-0.3091456547222286
+2012 Q4,Non-financial companies,Capital account,nl_nfc,EABO,6121,435070,2012,4,1.406900039074172
+2012 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,309,435070,2012,4,0.07102305376146367
+2012 Q4,Rest of world,Inverse current account,nl_row,HBOG,13741,435070,2012,4,3.1583423357160916
+2013 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-6363,440038,2013,1,-1.446011480826656
+2013 Q1,Government,Capital account,nl_gov,NNBK,-23207,440038,2013,1,-5.273862711856704
+2013 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,6624,440038,2013,1,1.5053245401533504
+2013 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-1372,440038,2013,1,-0.31179125439166616
+2013 Q1,Non-financial companies,Capital account,nl_nfc,EABO,5032,440038,2013,1,1.1435376035706006
+2013 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,319,440038,2013,1,0.07249373917707107
+2013 Q1,Rest of world,Inverse current account,nl_row,HBOG,20472,440038,2013,1,4.652325480981188
+2013 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-12435,443626,2013,2,-2.8030367922529336
+2013 Q2,Government,Capital account,nl_gov,NNBK,-21113,443626,2013,2,-4.759189046629368
+2013 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,23130,443626,2013,2,5.213851307182176
+2013 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,260,443626,2013,2,0.05860792649664357
+2013 Q2,Non-financial companies,Capital account,nl_nfc,EABO,2489,443626,2013,2,0.561058188654407
+2013 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,1635,443626,2013,2,0.36855369162312396
+2013 Q2,Rest of world,Inverse current account,nl_row,HBOG,15627,443626,2013,2,3.5225617975501886
+2013 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4902,450725,2013,3,1.087581119307782
+2013 Q3,Government,Capital account,nl_gov,NNBK,-27404,450725,2013,3,-6.0799822508181265
+2013 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,12448,450725,2013,3,2.761772699539631
+2013 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5040,450725,2013,3,-1.1181984580398248
+2013 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-11707,450725,2013,3,-2.597370902434966
+2013 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,1658,450725,2013,3,0.36785179433135506
+2013 Q3,Rest of world,Inverse current account,nl_row,HBOG,24490,450725,2013,3,5.433468301070498
+2013 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1476,454683,2013,4,0.32462176945256366
+2013 Q4,Government,Capital account,nl_gov,NNBK,-36396,454683,2013,4,-8.00469777845224
+2013 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,13877,454683,2013,4,3.0520164598192587
+2013 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-10005,454683,2013,4,-2.2004341486266257
+2013 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-6544,454683,2013,4,-1.4392444846189543
+2013 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,6331,454683,2013,4,1.392398660165434
+2013 Q4,Rest of world,Inverse current account,nl_row,HBOG,20178,454683,2013,4,4.4378171165405345
+2014 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1619,460682,2014,1,0.3514354804398696
+2014 Q1,Government,Capital account,nl_gov,NNBK,-28014,460682,2014,1,-6.080984279828602
+2014 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,12626,460682,2014,1,2.740719194585419
+2014 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-1719,460682,2014,1,-0.3731424279654946
+2014 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-6360,460682,2014,1,-1.3805618626297533
+2014 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1674,460682,2014,1,-0.3633743015789634
+2014 Q1,Rest of world,Inverse current account,nl_row,HBOG,18593,460682,2014,1,4.035972753439466
+2014 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1324,464667,2014,2,0.28493523318849845
+2014 Q2,Government,Capital account,nl_gov,NNBK,-29322,464667,2014,2,-6.310325458877002
+2014 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,21987,464667,2014,2,4.731775658697519
+2014 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,167,464667,2014,2,0.03593971596863991
+2014 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-9473,464667,2014,2,-2.038664247730095
+2014 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,3320,464667,2014,2,0.7144901617717634
+2014 Q2,Rest of world,Inverse current account,nl_row,HBOG,16298,464667,2014,2,3.507458029083193
+2014 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1450,474115,2014,3,0.3058329730128766
+2014 Q3,Government,Capital account,nl_gov,NNBK,-26601,474115,2014,3,-5.6106640793900215
+2014 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,4022,474115,2014,3,0.8483173913501999
+2014 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2312,474115,2014,3,-0.48764540248673843
+2014 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-1828,474115,2014,3,-0.38556046528795757
+2014 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2324,474115,2014,3,-0.4901764339875347
+2014 Q3,Rest of world,Inverse current account,nl_row,HBOG,28170,474115,2014,3,5.941596448119127
+2014 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1085,475602,2014,4,0.22813192543345065
+2014 Q4,Government,Capital account,nl_gov,NNBK,-30390,475602,2014,4,-6.38979651052771
+2014 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,4227,475602,2014,4,0.8887683399144662
+2014 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4305,475602,2014,4,-0.9051686073649816
+2014 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-5712,475602,2014,4,-1.2010042009915853
+2014 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3317,475602,2014,4,-0.6974318863251205
+2014 Q4,Rest of world,Inverse current account,nl_row,HBOG,27237,475602,2014,4,5.726847237816494
+2015 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-5985,478016,2015,1,-1.2520501405810684
+2015 Q1,Government,Capital account,nl_gov,NNBK,-21593,478016,2015,1,-4.517212812960236
+2015 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,10335,478016,2015,1,2.1620615209532734
+2015 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-532,478016,2015,1,-0.1112933458294283
+2015 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-5429,478016,2015,1,-1.1357360423082072
+2015 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-5821,478016,2015,1,-1.2177416655509439
+2015 Q1,Rest of world,Inverse current account,nl_row,HBOG,26454,478016,2015,1,5.534124380773865
+2015 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-953,479382,2015,2,-0.19879761860061496
+2015 Q2,Government,Capital account,nl_gov,NNBK,-27479,479382,2015,2,-5.732171837907973
+2015 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,30104,479382,2015,2,6.279751847169898
+2015 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3994,479382,2015,2,-0.8331560217112867
+2015 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-8145,479382,2015,2,-1.6990625430241435
+2015 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,2378,479382,2015,2,0.49605533791423123
+2015 Q2,Rest of world,Inverse current account,nl_row,HBOG,12334,479382,2015,2,2.57289593685203
+2015 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,8139,482690,2015,3,1.6861753920735876
+2015 Q3,Government,Capital account,nl_gov,NNBK,-24459,482690,2015,3,-5.067227413039425
+2015 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,17669,482690,2015,3,3.660527460689055
+2015 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5704,482690,2015,3,-1.1817108288963931
+2015 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-21521,482690,2015,3,-4.458555180343492
+2015 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1456,482690,2015,3,-0.3016428763802855
+2015 Q3,Rest of world,Inverse current account,nl_row,HBOG,26972,482690,2015,3,5.587851416022706
+2015 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,3799,487928,2015,4,0.778598481743208
+2015 Q4,Government,Capital account,nl_gov,NNBK,-27607,487928,2015,4,-5.658006919053631
+2015 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,19251,487928,2015,4,3.945459166106475
+2015 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5689,487928,2015,4,-1.1659507140397765
+2015 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-23944,487928,2015,4,-4.907281402174092
+2015 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3528,487928,2015,4,-0.7230575002869276
+2015 Q4,Rest of world,Inverse current account,nl_row,HBOG,26446,487928,2015,4,5.420061976357167
+2016 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2707,492644,2016,1,0.5494840087365318
+2016 Q1,Government,Capital account,nl_gov,NNBK,-18096,492644,2016,1,-3.6732407174349024
+2016 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,11399,492644,2016,1,2.3138412322082478
+2016 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5060,492644,2016,1,-1.0271108548972483
+2016 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-17464,492644,2016,1,-3.544953353740226
+2016 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-4932,492644,2016,1,-1.0011286040223772
+2016 Q1,Rest of world,Inverse current account,nl_row,HBOG,28215,492644,2016,1,5.727259440894439
+2016 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-929,497056,2016,2,-0.18690046996716667
+2016 Q2,Government,Capital account,nl_gov,NNBK,-23184,497056,2016,2,-4.6642631816133395
+2016 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,20668,497056,2016,2,4.158082791476212
+2016 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3946,497056,2016,2,-0.7938743320672117
+2016 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-14863,497056,2016,2,-2.9902063348998906
+2016 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,1910,497056,2016,2,0.38426253782270003
+2016 Q2,Rest of world,Inverse current account,nl_row,HBOG,24434,497056,2016,2,4.915743900083693
+2016 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2690,504373,2016,3,0.5333354481703025
+2016 Q3,Government,Capital account,nl_gov,NNBK,-19807,504373,2016,3,-3.9270539858398448
+2016 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-4987,504373,2016,3,-0.9887523717566167
+2016 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,1666,504373,2016,3,0.33031109912703494
+2016 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-16490,504373,2016,3,-3.2694057770737133
+2016 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-7158,504373,2016,3,-1.4191877836442475
+2016 Q3,Rest of world,Inverse current account,nl_row,HBOG,39329,504373,2016,3,7.797602171408858
+2016 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4788,510682,2016,4,0.9375697596547362
+2016 Q4,Government,Capital account,nl_gov,NNBK,-19160,510682,2016,4,-3.75184557121653
+2016 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-5401,510682,2016,4,-1.0576053199447013
+2016 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2356,510682,2016,4,-0.46134384998883843
+2016 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-5765,510682,2016,4,-1.1288825531348274
+2016 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,670,510682,2016,4,0.13119710504775967
+2016 Q4,Rest of world,Inverse current account,nl_row,HBOG,13173,510682,2016,4,2.5794917384987133
+2017 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4507,517306,2017,1,0.8712444858555671
+2017 Q1,Government,Capital account,nl_gov,NNBK,-9856,517306,2017,1,-1.9052553034374238
+2017 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-9600,517306,2017,1,-1.8557681526987895
+2017 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-489,517306,2017,1,-0.09452819027809459
+2017 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-5400,517306,2017,1,-1.043869585893069
+2017 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-3451,517306,2017,1,-0.6671099890587002
+2017 Q1,Rest of world,Inverse current account,nl_row,HBOG,14488,517306,2017,1,2.80066343711459
+2017 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,588,521616,2017,2,0.11272660347842091
+2017 Q2,Government,Capital account,nl_gov,NNBK,-25085,521616,2017,2,-4.809093279347259
+2017 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,15154,521616,2017,2,2.905202294408147
+2017 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-1837,521616,2017,2,-0.35217477991472657
+2017 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-9083,521616,2017,2,-1.741319284684519
+2017 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,3498,521616,2017,2,0.6706082635501979
+2017 Q2,Rest of world,Inverse current account,nl_row,HBOG,20318,521616,2017,2,3.8952026011472043
+2017 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,1780,525161,2017,3,0.33894367632021416
+2017 Q3,Government,Capital account,nl_gov,NNBK,-17213,525161,2017,3,-3.2776615171347454
+2017 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-5379,525161,2017,3,-1.0242573229923775
+2017 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-10979,525161,2017,3,-2.0905969788312535
+2017 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-6945,525161,2017,3,-1.3224515910358918
+2017 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,2305,525161,2017,3,0.4389130190551088
+2017 Q3,Rest of world,Inverse current account,nl_row,HBOG,24360,525161,2017,3,4.6385775028991105
+2017 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,339,533139,2017,4,0.06358566902815213
+2017 Q4,Government,Capital account,nl_gov,NNBK,-17296,533139,2017,4,-3.2441820988522694
+2017 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-7016,533139,2017,4,-1.3159795100339686
+2017 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2808,533139,2017,4,-0.5266919133659327
+2017 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-7748,533139,2017,4,-1.4532795387319255
+2017 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,5997,533139,2017,4,1.1248473662590805
+2017 Q4,Rest of world,Inverse current account,nl_row,HBOG,11709,533139,2017,4,2.1962377541316616
+2018 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,2030,535163,2018,1,0.379323682691068
+2018 Q1,Government,Capital account,nl_gov,NNBK,-17402,535163,2018,1,-3.2517195695517067
+2018 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-3817,535163,2018,1,-0.7132406388334022
+2018 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,892,535163,2018,1,0.1666781896356811
+2018 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-10586,535163,2018,1,-1.9780889187032735
+2018 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,804,535163,2018,1,0.1502346014205018
+2018 Q1,Rest of world,Inverse current account,nl_row,HBOG,19331,535163,2018,1,3.6121704975867166
+2018 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-3372,540719,2018,2,-0.6236141138003288
+2018 Q2,Government,Capital account,nl_gov,NNBK,-18016,540719,2018,2,-3.3318599864254814
+2018 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,10820,540719,2018,2,2.001039356856334
+2018 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,1286,540719,2018,2,0.23783147993689882
+2018 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-8242,540719,2018,2,-1.5242667633280873
+2018 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,4480,540719,2018,2,0.8285264619885745
+2018 Q2,Rest of world,Inverse current account,nl_row,HBOG,17176,540719,2018,2,3.176511274802624
+2018 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-3043,545160,2018,3,-0.5581847531000074
+2018 Q3,Government,Capital account,nl_gov,NNBK,-12230,545160,2018,3,-2.243378090835718
+2018 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-8974,545160,2018,3,-1.6461222393425783
+2018 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-449,545160,2018,3,-0.08236114168317558
+2018 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-6229,545160,2018,3,-1.1426003375155918
+2018 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,738,545160,2018,3,0.1353731014747964
+2018 Q3,Rest of world,Inverse current account,nl_row,HBOG,23765,545160,2018,3,4.359270672829995
+2018 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-469,550517,2018,4,-0.08519264618531308
+2018 Q4,Government,Capital account,nl_gov,NNBK,-18694,550517,2018,4,-3.395717116819281
+2018 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-9514,550517,2018,4,-1.7281936797592081
+2018 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3012,550517,2018,4,-0.5471220688916055
+2018 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-14811,550517,2018,4,-2.6903801335835222
+2018 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,7349,550517,2018,4,1.3349269868142128
+2018 Q4,Rest of world,Inverse current account,nl_row,HBOG,20570,550517,2018,4,3.736487701560533
+2019 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-11602,553984,2019,1,-2.094284311460259
+2019 Q1,Government,Capital account,nl_gov,NNBK,-10355,553984,2019,1,-1.8691875577634012
+2019 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-7643,553984,2019,1,-1.3796427333641406
+2019 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,1992,553984,2019,1,0.3595771719038817
+2019 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-10058,553984,2019,1,-1.8155759011090573
+2019 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-806,553984,2019,1,-0.1454915665434381
+2019 Q1,Rest of world,Inverse current account,nl_row,HBOG,27356,553984,2019,1,4.938048752310536
+2019 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-5225,560995,2019,2,-0.9313808500967031
+2019 Q2,Government,Capital account,nl_gov,NNBK,-24629,560995,2019,2,-4.390235207087407
+2019 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,15216,560995,2019,2,2.7123236392481216
+2019 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-592,560995,2019,2,-0.10552678722626761
+2019 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-5441,560995,2019,2,-0.9698838670576386
+2019 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,7084,560995,2019,2,1.2627563525521617
+2019 Q2,Rest of world,Inverse current account,nl_row,HBOG,13328,560995,2019,2,2.375778750256241
+2019 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-960,567451,2019,3,-0.16917760300008283
+2019 Q3,Government,Capital account,nl_gov,NNBK,-16268,567451,2019,3,-2.866855464172237
+2019 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-7456,567451,2019,3,-1.31394604996731
+2019 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,1165,567451,2019,3,0.20530407030739217
+2019 Q3,Non-financial companies,Capital account,nl_nfc,EABO,4153,567451,2019,3,0.73186935964515
+2019 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-1212,567451,2019,3,-0.21358672378760457
+2019 Q3,Rest of world,Inverse current account,nl_row,HBOG,19441,567451,2019,3,3.426022687421469
+2019 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,6097,570531,2019,4,1.0686535876227585
+2019 Q4,Government,Capital account,nl_gov,NNBK,-23852,570531,2019,4,-4.180666782348374
+2019 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-4038,570531,2019,4,-0.7077617167165325
+2019 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,2183,570531,2019,4,0.382626009804901
+2019 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-7140,570531,2019,4,-1.2514657398108078
+2019 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,12744,570531,2019,4,2.233708597779963
+2019 Q4,Rest of world,Inverse current account,nl_row,HBOG,-4263,570531,2019,4,-0.7471986622988058
+2020 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4456,559365,2020,1,0.7966175931636766
+2020 Q1,Government,Capital account,nl_gov,NNBK,-22596,559365,2020,1,-4.039580595854227
+2020 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,5800,559365,2020,1,1.0368900449616976
+2020 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,7139,559365,2020,1,1.2762686260313034
+2020 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-8302,559365,2020,1,-1.484182957460692
+2020 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-474,559365,2020,1,-0.08473894505376632
+2020 Q1,Rest of world,Inverse current account,nl_row,HBOG,8991,559365,2020,1,1.6073583438363144
+2020 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,21462,481227,2020,2,4.459849509690852
+2020 Q2,Government,Capital account,nl_gov,NNBK,-132446,481227,2020,2,-27.522562117254434
+2020 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,101045,481227,2020,2,20.99736714689741
+2020 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,2711,481227,2020,2,0.5633515991413616
+2020 Q2,Non-financial companies,Capital account,nl_nfc,EABO,4145,481227,2020,2,0.8613398666325871
+2020 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,1956,481227,2020,2,0.4064609841093704
+2020 Q2,Rest of world,Inverse current account,nl_row,HBOG,9056,481227,2020,2,1.8818561718274327
+2020 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4250,540319,2020,3,0.7865723766885858
+2020 Q3,Government,Capital account,nl_gov,NNBK,-76359,540319,2020,3,-14.132207085073818
+2020 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,40319,540319,2020,3,7.46207333075461
+2020 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,2900,540319,2020,3,0.5367199746816232
+2020 Q3,Non-financial companies,Capital account,nl_nfc,EABO,12172,540319,2020,3,2.2527432868361097
+2020 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,2984,540319,2020,3,0.5522663463620565
+2020 Q3,Rest of world,Inverse current account,nl_row,HBOG,12646,540319,2020,3,2.3404692413185546
+2020 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-6136,543809,2020,4,-1.1283373390289606
+2020 Q4,Government,Capital account,nl_gov,NNBK,-63887,543809,2020,4,-11.748058601457497
+2020 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,39703,543809,2020,4,7.300908958844006
+2020 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,5688,543809,2020,4,1.045955473337146
+2020 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-24659,543809,2020,4,-4.534496486817982
+2020 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,5623,543809,2020,4,1.0340027472881104
+2020 Q4,Rest of world,Inverse current account,nl_row,HBOG,27107,543809,2020,4,4.984654538633969
+2021 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-4402,545116,2021,1,-0.8075345431064214
+2021 Q1,Government,Capital account,nl_gov,NNBK,-67999,545116,2021,1,-12.474225669398807
+2021 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,64805,545116,2021,1,11.888295335304779
+2021 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,2725,545116,2021,1,0.4998936006281232
+2021 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-5239,545116,2021,1,-0.9610798435562339
+2021 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,4464,545116,2021,1,0.8189082690656667
+2021 Q1,Rest of world,Inverse current account,nl_row,HBOG,2743,545116,2021,1,0.5031956501001622
+2021 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4627,576525,2021,2,0.8025671046355318
+2021 Q2,Government,Capital account,nl_gov,NNBK,-65631,576525,2021,2,-11.383894887472357
+2021 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,44097,576525,2021,2,7.648757642773513
+2021 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,1154,576525,2021,2,0.2001647803651186
+2021 Q2,Non-financial companies,Capital account,nl_nfc,EABO,16348,576525,2021,2,2.835609904167209
+2021 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,10605,576525,2021,2,1.8394692337713021
+2021 Q2,Rest of world,Inverse current account,nl_row,HBOG,-5073,576525,2021,2,-0.879927149733316
+2021 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-4479,592707,2021,3,-0.7556853554960545
+2021 Q3,Government,Capital account,nl_gov,NNBK,-40385,592707,2021,3,-6.813653289061881
+2021 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,17252,592707,2021,3,2.910713050461695
+2021 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-259,592707,2021,3,-0.04369781359086362
+2021 Q3,Non-financial companies,Capital account,nl_nfc,EABO,1780,592707,2021,3,0.3003170200453175
+2021 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,7604,592707,2021,3,1.2829273148452778
+2021 Q3,Rest of world,Inverse current account,nl_row,HBOG,18495,592707,2021,3,3.120428812212442
+2021 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-776,608304,2021,4,-0.1275677950498435
+2021 Q4,Government,Capital account,nl_gov,NNBK,-27863,608304,2021,4,-4.580440043136327
+2021 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-1637,608304,2021,4,-0.26910886661932193
+2021 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,6217,608304,2021,4,1.0220218837949446
+2021 Q4,Non-financial companies,Capital account,nl_nfc,EABO,6544,608304,2021,4,1.0757779005234225
+2021 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,5283,608304,2021,4,0.8684802335674268
+2021 Q4,Rest of world,Inverse current account,nl_row,HBOG,1395,608304,2021,4,0.22932612641047898
+2022 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-5203,623014,2022,1,-0.8351337209115686
+2022 Q1,Government,Capital account,nl_gov,NNBK,-32414,623014,2022,1,-5.2027723293537544
+2022 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-6972,623014,2022,1,-1.119075975820768
+2022 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,293,623014,2022,1,0.04702944075093016
+2022 Q1,Non-financial companies,Capital account,nl_nfc,EABO,-5479,623014,2022,1,-0.8794344910387246
+2022 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-2782,623014,2022,1,-0.4465389220787976
+2022 Q1,Rest of world,Inverse current account,nl_row,HBOG,37986,623014,2022,1,6.0971342538048905
+2022 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,53,639293,2022,2,0.008290408310430429
+2022 Q2,Government,Capital account,nl_gov,NNBK,-44628,639293,2022,2,-6.980836642979041
+2022 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-10966,639293,2022,2,-1.7153324062675488
+2022 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,1480,639293,2022,2,0.23150574149881198
+2022 Q2,Non-financial companies,Capital account,nl_nfc,EABO,17284,639293,2022,2,2.7036116459901796
+2022 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,11533,639293,2022,2,1.8040241329093232
+2022 Q2,Rest of world,Inverse current account,nl_row,HBOG,16244,639293,2022,2,2.5409319357477713
+2022 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,7397,650233,2022,3,1.1375922169437724
+2022 Q3,Government,Capital account,nl_gov,NNBK,-26998,650233,2022,3,-4.152050111267807
+2022 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-6464,650233,2022,3,-0.9941051899857436
+2022 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6595,650233,2022,3,-1.0142518143496255
+2022 Q3,Non-financial companies,Capital account,nl_nfc,EABO,9633,650233,2022,3,1.4814689503608707
+2022 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,14298,650233,2022,3,2.1989040851510153
+2022 Q3,Rest of world,Inverse current account,nl_row,HBOG,4175,650233,2022,3,0.6420775322076856
+2022 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,20954,668409,2022,4,3.134906920762587
+2022 Q4,Government,Capital account,nl_gov,NNBK,-44851,668409,2022,4,-6.710113119362546
+2022 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-21746,668409,2022,4,-3.2533972462968035
+2022 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,4067,668409,2022,4,0.6084597903379517
+2022 Q4,Non-financial companies,Capital account,nl_nfc,EABO,27094,668409,2022,4,4.053506161646537
+2022 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,7141,668409,2022,4,1.0683578467674733
+2022 Q4,Rest of world,Inverse current account,nl_row,HBOG,-8958,668409,2022,4,-1.3401973941104923
+2023 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,9434,679194,2023,1,1.3889993138926433
+2023 Q1,Government,Capital account,nl_gov,NNBK,-52086,679194,2023,1,-7.668795660739052
+2023 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,-18061,679194,2023,1,-2.659181323745498
+2023 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2035,679194,2023,1,-0.299619843520408
+2023 Q1,Non-financial companies,Capital account,nl_nfc,EABO,22577,679194,2023,1,3.3240870796856274
+2023 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,2025,679194,2023,1,0.29814751013701535
+2023 Q1,Rest of world,Inverse current account,nl_row,HBOG,19898,679194,2023,1,2.9296489662747316
+2023 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,11771,689618,2023,2,1.706887001209365
+2023 Q2,Government,Capital account,nl_gov,NNBK,-62339,689618,2023,2,-9.03964223671656
+2023 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,17646,689618,2023,2,2.5588079197468745
+2023 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5740,689618,2023,2,-0.8323448633881366
+2023 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-3686,689618,2023,2,-0.5344988094858313
+2023 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,9578,689618,2023,2,1.388884860894002
+2023 Q2,Rest of world,Inverse current account,nl_row,HBOG,37020,689618,2023,2,5.3681893454057175
+2023 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,6691,692982,2023,3,0.9655373444043279
+2023 Q3,Government,Capital account,nl_gov,NNBK,-38328,692982,2023,3,-5.530879589946059
+2023 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,5260,692982,2023,3,0.7590384743038059
+2023 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-2371,692982,2023,3,-0.3421445290065254
+2023 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-5161,692982,2023,3,-0.7447523889509395
+2023 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,4903,692982,2023,3,0.7075219846980152
+2023 Q3,Rest of world,Inverse current account,nl_row,HBOG,22182,692982,2023,3,3.200948942396772
+2023 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,7781,690370,2023,4,1.1270767849124383
+2023 Q4,Government,Capital account,nl_gov,NNBK,-42799,690370,2023,4,-6.199429291539319
+2023 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,3687,690370,2023,4,0.5340614453119342
+2023 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,2649,690370,2023,4,0.3837072873966134
+2023 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-14083,690370,2023,4,-2.039920622275012
+2023 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,4851,690370,2023,4,0.7026666859799817
+2023 Q4,Rest of world,Inverse current account,nl_row,HBOG,19157,690370,2023,4,2.7748888277300576
+2024 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4990,705573,2024,1,0.7072266087279417
+2024 Q1,Government,Capital account,nl_gov,NNBK,-45881,705573,2024,1,-6.50265812325585
+2024 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,17174,705573,2024,1,2.4340500557702747
+2024 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3380,705573,2024,1,-0.479043274048185
+2024 Q1,Non-financial companies,Capital account,nl_nfc,EABO,2312,705573,2024,1,0.32767693775130285
+2024 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,1891,705573,2024,1,0.268009121664236
+2024 Q1,Rest of world,Inverse current account,nl_row,HBOG,16615,705573,2024,1,2.3548236681392285
+2024 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,4298,717865,2024,2,0.5987198150069999
+2024 Q2,Government,Capital account,nl_gov,NNBK,-59371,717865,2024,2,-8.270496541828896
+2024 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,35415,717865,2024,2,4.933378838639577
+2024 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5844,717865,2024,2,-0.814080641903422
+2024 Q2,Non-financial companies,Capital account,nl_nfc,EABO,-8932,717865,2024,2,-1.24424508786471
+2024 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,11862,717865,2024,2,1.652399824479533
+2024 Q2,Rest of world,Inverse current account,nl_row,HBOG,28755,717865,2024,2,4.005627799098717
+2024 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,7495,729877,2024,3,1.0268853519154597
+2024 Q3,Government,Capital account,nl_gov,NNBK,-44784,729877,2024,3,-6.135828365601327
+2024 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,20620,729877,2024,3,2.825133549899504
+2024 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4738,729877,2024,3,-0.6491504732989257
+2024 Q3,Non-financial companies,Capital account,nl_nfc,EABO,-15012,729877,2024,3,-2.056784910334207
+2024 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,10664,729877,2024,3,1.4610680977753785
+2024 Q3,Rest of world,Inverse current account,nl_row,HBOG,18426,729877,2024,3,2.524534955889828
+2024 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,5067,738129,2024,4,0.6864653739387018
+2024 Q4,Government,Capital account,nl_gov,NNBK,-54886,738129,2024,4,-7.43582761278855
+2024 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,24909,738129,2024,4,3.374613380587946
+2024 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-5226,738129,2024,4,-0.7080063240978203
+2024 Q4,Non-financial companies,Capital account,nl_nfc,EABO,-14100,738129,2024,4,-1.9102352027897562
+2024 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,8556,738129,2024,4,1.159146978373699
+2024 Q4,Rest of world,Inverse current account,nl_row,HBOG,21870,738129,2024,4,2.962896729433473
+2025 Q1,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-2406,748000,2025,1,-0.3216577540106952
+2025 Q1,Government,Capital account,nl_gov,NNBK,-42167,748000,2025,1,-5.637299465240642
+2025 Q1,Households and NPISH,Capital account,nl_hh_npish,NSSZ,24886,748000,2025,1,3.327005347593583
+2025 Q1,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-4332,748000,2025,1,-0.5791443850267379
+2025 Q1,Non-financial companies,Capital account,nl_nfc,EABO,241,748000,2025,1,0.032219251336898395
+2025 Q1,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,-423,748000,2025,1,-0.05655080213903743
+2025 Q1,Rest of world,Inverse current account,nl_row,HBOG,17825,748000,2025,1,2.3830213903743314
+2025 Q2,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-1089,757927,2025,2,-0.1436813835633247
+2025 Q2,Government,Capital account,nl_gov,NNBK,-65733,757927,2025,2,-8.672734973157045
+2025 Q2,Households and NPISH,Capital account,nl_hh_npish,NSSZ,38894,757927,2025,2,5.1316287716363185
+2025 Q2,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-8288,757927,2025,2,-1.093509005484697
+2025 Q2,Non-financial companies,Capital account,nl_nfc,EABO,858,757927,2025,2,0.11320351432261946
+2025 Q2,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,14058,757927,2025,2,1.8547960423629188
+2025 Q2,Rest of world,Inverse current account,nl_row,HBOG,30198,757927,2025,2,3.9842887243758303
+2025 Q3,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-880,764673,2025,3,-0.11508187159740177
+2025 Q3,Government,Capital account,nl_gov,NNBK,-41327,764673,2025,3,-5.40453239489298
+2025 Q3,Households and NPISH,Capital account,nl_hh_npish,NSSZ,16543,764673,2025,3,2.1634084111770653
+2025 Q3,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-6392,764673,2025,3,-0.8359128673302183
+2025 Q3,Non-financial companies,Capital account,nl_nfc,EABO,7857,764673,2025,3,1.0274980285690747
+2025 Q3,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,9197,764673,2025,3,1.2027363330469365
+2025 Q3,Rest of world,Inverse current account,nl_row,HBOG,13659,764673,2025,3,1.7862537319873986
+2025 Q4,Banks,Capital/non-financial account proxy,nl_banks,NHFK,-3427,769261,2025,4,-0.4454924921450587
+2025 Q4,Government,Capital account,nl_gov,NNBK,-45442,769261,2025,4,-5.907227845945655
+2025 Q4,Households and NPISH,Capital account,nl_hh_npish,NSSZ,18364,769261,2025,4,2.3872261820110467
+2025 Q4,ICPFs,Capital/non-financial account proxy,nl_icpf,NHOQ,-3018,769261,2025,4,-0.3923245816439414
+2025 Q4,Non-financial companies,Capital account,nl_nfc,EABO,5256,769261,2025,4,0.6832531481512777
+2025 Q4,OFIs and residual,Capital/non-financial account proxy,nl_ofi,NHLW,7652,769261,2025,4,0.9947209074683365
+2025 Q4,Rest of world,Inverse current account,nl_row,HBOG,12023,769261,2025,4,1.5629285769069277
