@@ -1,0 +1,44 @@
+# Model Extraction Notes
+
+Source: `a-dynamic-model-of-financial-balances-for-the-uk.pdf`, Bank of England
+Staff Working Paper No. 614, September 2016.
+
+## Sectors
+
+- Households
+- Non-financial companies
+- Government
+- Banks
+- Insurance companies and pension funds
+- Rest of the world
+
+## Original Estimation Window
+
+The paper estimates/calibrates against UK data from 1998 Q1 to 2014 Q4. The
+underlying flow-of-funds data are described as covering 1987 to 2014.
+
+## Current Extension Endpoint
+
+The latest ONS UK Economic Accounts vintage found during setup is the October to
+December 2025 edition, released 31 March 2026. The next scheduled release is
+30 June 2026.
+
+## Equations Implemented First
+
+- Adaptive expectations.
+- Household disposable income.
+- Haig-Simons consumption function.
+- Import growth equation.
+- Stock-flow net-lending check.
+
+## Equations To Implement Next
+
+- Housing market and mortgage repayment block.
+- NFC capital accumulation, profits, retained earnings, equity issuance, and
+  bank borrowing.
+- Government bond/bill funding closure.
+- ICPF balance sheet and portfolio allocation block.
+- Bank balance sheet, dividend/equity, capital-ratio and loan-rate block.
+- Rest-of-world portfolio and exchange-rate closure.
+- Central bank balance sheet and nominal GDP rule.
+

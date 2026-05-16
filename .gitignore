@@ -1,0 +1,10 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+/a-dynamic-model-of-financial-balances-for-the-uk.pdf
+/.quarto/
+paper/*_files/
+!paper/index_files/
+paper/.quarto/

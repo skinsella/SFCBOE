@@ -1,0 +1,56 @@
+---
+title: "A Dynamic Model of Financial Balances for the United Kingdom: Updated Replication"
+author:
+  - Stephen Kinsella
+  - Reproduction and update in progress
+date: today
+format:
+  html:
+    toc: true
+    number-sections: true
+  pdf:
+    toc: true
+execute:
+  warning: false
+  message: false
+---
+
+## Abstract
+
+This draft updates the 2016 stock-flow consistent model of UK financial balances
+using public UK data through the latest available quarterly vintage. The current
+ONS UK Economic Accounts vintage extends to 2025 Q4.
+
+## Replication Scope
+
+The replication follows three layers.
+
+1. Rebuild the source data and sectoral balance sheet series.
+2. Re-estimate the behavioural equations over the original sample, 1998 Q1 to
+   2014 Q4.
+3. Extend the data and scenario simulations to the current vintage.
+
+## Model
+
+The model contains households, non-financial corporations, government, banks,
+insurance companies and pension funds, and the rest of the world. It links real
+activity, portfolio allocation, bank balance sheets, and sectoral financial
+balances under stock-flow consistency.
+
+## Current Data Vintage
+
+```{r}
+readr::read_csv("../data/processed/sector_balance_starter.csv", show_col_types = FALSE) |>
+  dplyr::group_by(mnemonic) |>
+  dplyr::slice_max(period, n = 1) |>
+  dplyr::ungroup()
+```
+
+## Next Replication Tasks
+
+- Complete the CDID mapping for every Annex Table E mnemonic.
+- Replace unavailable Datastream series with documented public equivalents or
+  locally supplied licensed series.
+- Re-estimate behavioural equations and compare against Table C.
+- Reproduce the baseline forecast and five scenarios.
+

@@ -1,0 +1,63 @@
+mnemonic,description,primary_source,source_detail,status,notes
+gdpcp,Nominal GDP at market prices,ONS UKEA,CDID YBHA in UK Economic Accounts,identified,Quarterly current-price GDP
+ccp,Household consumption,ONS UKEA,,pending,Map CDID from household final consumption expenditure
+ikcp,Nominal business investment attributed to NFCs,ONS UKEA,,pending,Map from GFCF/business investment
+ihcp,Housing investment,ONS UKEA,,pending,Map dwellings/housing investment
+gonscp,Nominal government spending,ONS UKEA,,pending,Government final consumption plus investment if needed
+xcp,Nominal exports,ONS UKEA,,pending,Goods and services exports
+mcp,Nominal imports,ONS UKEA,,pending,Goods and services imports
+wages,Total compensation paid by NFCs to households,ONS UKEA,,pending,Includes non-wage labour costs and HH GOS per paper
+taxhh,Taxes paid by households,ONS UKEA,,pending,
+taxnfc,Taxes paid by NFCs,ONS UKEA,,pending,
+transhh,Transfers from government to households,ONS UKEA,,pending,
+transnfc,Transfers from government to NFCs,ONS UKEA,,pending,
+nlp,Household net lending,ONS UKEA,,pending,
+nlnfc,Net lending of NFCs,ONS UKEA,,pending,
+nlgg,Net lending of general government,ONS UKEA,,pending,
+nlbank,Net lending of banking sector,ONS UKEA,,pending,
+nlicpf,ICPF net lending,ONS UKEA,,pending,
+nlofi,OFI net lending,ONS UKEA,,pending,
+nlrow,Current account from income side inverse,ONS UKEA,Current account balance CDIDs include HBOP/HBOG; sign to confirm,identified,Paper defines inverse of current account
+dephh,Stock of household deposits,ONS UKEA,,pending,
+depnfc,NFC deposits at banks,ONS UKEA,,pending,
+mort,Stock of household mortgages,ONS UKEA,Household loans secured on dwellings CDID NNRP in HH+NPISH balance sheet; pure HH CDID to confirm,identified,Annex uses household mortgages
+loannfc,Bank lending to NFCs,ONS UKEA/Bank of England,,pending,
+penswlth,Total household claims on pension funds,ONS UKEA,HH pension entitlements CDID M9SL visible in balance sheet,identified,
+penscont,Pension contributions made by households to ICPFs,ONS UKEA,,pending,
+annpay,Annuity payments made by ICPFs to households,ONS UKEA,,pending,
+divnfc,Actual dividend payments by NFCs,ONS UKEA,,pending,
+divbank,Dividend payments by banks to RoW,ONS UKEA,,pending,
+divicpf,ICPF dividend payments to ROW,ONS UKEA,,pending,
+divrow,Dividend payments by ROW to ICPF,ONS UKEA,,pending,
+dgovtkp,Real stock of government bonds,ONS UKEA + price deflator,,pending,
+dgovt_cb,Central bank demand for government bonds,Bank of England,,pending,
+dgovt_icpf,ICPF holdings of government bonds,ONS UKEA imputation,,pending,Imputed using sector shares of interest receipts in paper
+dgovt_row,ROW holdings of government bonds,ONS UKEA imputation,,pending,Imputed using sector shares of interest receipts in paper
+dbankkp,Banks bond liabilities real,ONS UKEA + Merrill Lynch index,,pending,
+dbank_icpf,ICPF holdings of bank bonds,ONS UKEA imputation,,pending,
+dbank_row,ROW holdings of bank bonds,ONS UKEA imputation,,pending,
+enfckp,Actual stock of NFC equities real,ONS UKEA + FTSE All-Share,,pending,
+enfc_icpf,ICPF holdings of NFC equities,ONS UKEA imputation,,pending,
+enfc_row,ROW holdings of NFC equities,ONS UKEA imputation,,pending,
+ebank,Banks equity nominal held passively by ROW,ONS UKEA,,pending,
+drow,Stock of ROW bonds held by ICPF,ONS UKEA,,pending,
+erow,Stock of ROW equities held by ICPF,ONS UKEA,,pending,
+phouse,Average house price GBP000,ONS House Price Index,,pending,
+numhouse,Number of owner occupied houses in UK,ONS housing market statistics,,pending,Derived by residual in paper
+housetrans,Total housing transactions,HMRC/CML,,pending,
+LTV,Ratio of new mortgage lending to housing transaction value,Bank of England/CML/HMRC,,pending,
+mortrep,Total mortgage repayments,Bank of England,,pending,
+i_dephh,Interest rate on household deposits,Bank of England,,pending,
+i_depnfc,Effective interest rate on NFC deposits,Bank of England,,pending,
+i_mort,Interest rate on household mortgages,Bank of England,,pending,
+i_loannfc,Interest rate on loans to NFCs,Bank of England,,pending,
+rga,Bank Rate annualised,Bank of England,,pending,
+i_dbank,Quarterly interest rate on bank bonds,Bank of England/market data,,pending,
+i_dgovt,Quarterly interest rate on government bonds,ONS/Bank of England/market data,,pending,
+i_drow,Quarterly interest rate on ROW bonds,Datastream/market replacement,,pending,
+p_drow,ROW bond price index in foreign currency terms,Datastream/market replacement,,pending,
+p_erow,ROW equity price index in foreign currency terms,Datastream/market replacement,,pending,
+eer,Sterling exchange rate indexed to Jan 2005,Bank of England,,pending,
+DTI,Household mortgage debt to disposable income ratio process,derived,,pending,
+woffnfc,Write-offs on NFC lending,Bank of England,,pending,
+

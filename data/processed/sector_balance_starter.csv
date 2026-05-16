@@ -1,0 +1,653 @@
+period,mnemonic,cdid,value,sheet,table_title
+1948,gdpcp,YBHA,11429,1.1.1A,Time period and dataset code row
+1949,gdpcp,YBHA,12172,1.1.1A,Time period and dataset code row
+1950,gdpcp,YBHA,12742,1.1.1A,Time period and dataset code row
+1951,gdpcp,YBHA,14305,1.1.1A,Time period and dataset code row
+1952,gdpcp,YBHA,15536,1.1.1A,Time period and dataset code row
+1953,gdpcp,YBHA,16682,1.1.1A,Time period and dataset code row
+1954,gdpcp,YBHA,17598,1.1.1A,Time period and dataset code row
+1955,gdpcp,YBHA,19170,1.1.1A,Time period and dataset code row
+1955 Q1,gdpcp,YBHA,4666,1.1.1A,Time period and dataset code row
+1955 Q2,gdpcp,YBHA,4688,1.1.1A,Time period and dataset code row
+1955 Q3,gdpcp,YBHA,4862,1.1.1A,Time period and dataset code row
+1955 Q4,gdpcp,YBHA,4954,1.1.1A,Time period and dataset code row
+1956,gdpcp,YBHA,20846,1.1.1A,Time period and dataset code row
+1956 Q1,gdpcp,YBHA,5086,1.1.1A,Time period and dataset code row
+1956 Q2,gdpcp,YBHA,5155,1.1.1A,Time period and dataset code row
+1956 Q3,gdpcp,YBHA,5235,1.1.1A,Time period and dataset code row
+1956 Q4,gdpcp,YBHA,5370,1.1.1A,Time period and dataset code row
+1957,gdpcp,YBHA,22107,1.1.1A,Time period and dataset code row
+1957 Q1,gdpcp,YBHA,5380,1.1.1A,Time period and dataset code row
+1957 Q2,gdpcp,YBHA,5461,1.1.1A,Time period and dataset code row
+1957 Q3,gdpcp,YBHA,5578,1.1.1A,Time period and dataset code row
+1957 Q4,gdpcp,YBHA,5688,1.1.1A,Time period and dataset code row
+1958,gdpcp,YBHA,23223,1.1.1A,Time period and dataset code row
+1958 Q1,gdpcp,YBHA,5800,1.1.1A,Time period and dataset code row
+1958 Q2,gdpcp,YBHA,5725,1.1.1A,Time period and dataset code row
+1958 Q3,gdpcp,YBHA,5824,1.1.1A,Time period and dataset code row
+1958 Q4,gdpcp,YBHA,5874,1.1.1A,Time period and dataset code row
+1959,gdpcp,YBHA,24392,1.1.1A,Time period and dataset code row
+1959 Q1,gdpcp,YBHA,5886,1.1.1A,Time period and dataset code row
+1959 Q2,gdpcp,YBHA,6080,1.1.1A,Time period and dataset code row
+1959 Q3,gdpcp,YBHA,6104,1.1.1A,Time period and dataset code row
+1959 Q4,gdpcp,YBHA,6322,1.1.1A,Time period and dataset code row
+1960,gdpcp,YBHA,26206,1.1.1A,Time period and dataset code row
+1960 Q1,gdpcp,YBHA,6427,1.1.1A,Time period and dataset code row
+1960 Q2,gdpcp,YBHA,6486,1.1.1A,Time period and dataset code row
+1960 Q3,gdpcp,YBHA,6580,1.1.1A,Time period and dataset code row
+1960 Q4,gdpcp,YBHA,6713,1.1.1A,Time period and dataset code row
+1961,gdpcp,YBHA,27924,1.1.1A,Time period and dataset code row
+1961 Q1,gdpcp,YBHA,6883,1.1.1A,Time period and dataset code row
+1961 Q2,gdpcp,YBHA,6883,1.1.1A,Time period and dataset code row
+1961 Q3,gdpcp,YBHA,7121,1.1.1A,Time period and dataset code row
+1961 Q4,gdpcp,YBHA,7037,1.1.1A,Time period and dataset code row
+1962,gdpcp,YBHA,29242,1.1.1A,Time period and dataset code row
+1962 Q1,gdpcp,YBHA,7134,1.1.1A,Time period and dataset code row
+1962 Q2,gdpcp,YBHA,7309,1.1.1A,Time period and dataset code row
+1962 Q3,gdpcp,YBHA,7383,1.1.1A,Time period and dataset code row
+1962 Q4,gdpcp,YBHA,7416,1.1.1A,Time period and dataset code row
+1963,gdpcp,YBHA,31107,1.1.1A,Time period and dataset code row
+1963 Q1,gdpcp,YBHA,7367,1.1.1A,Time period and dataset code row
+1963 Q2,gdpcp,YBHA,7752,1.1.1A,Time period and dataset code row
+1963 Q3,gdpcp,YBHA,7871,1.1.1A,Time period and dataset code row
+1963 Q4,gdpcp,YBHA,8117,1.1.1A,Time period and dataset code row
+1964,gdpcp,YBHA,34056,1.1.1A,Time period and dataset code row
+1964 Q1,gdpcp,YBHA,8144,1.1.1A,Time period and dataset code row
+1964 Q2,gdpcp,YBHA,8435,1.1.1A,Time period and dataset code row
+1964 Q3,gdpcp,YBHA,8620,1.1.1A,Time period and dataset code row
+1964 Q4,gdpcp,YBHA,8857,1.1.1A,Time period and dataset code row
+1965,gdpcp,YBHA,36839,1.1.1A,Time period and dataset code row
+1965 Q1,gdpcp,YBHA,9021,1.1.1A,Time period and dataset code row
+1965 Q2,gdpcp,YBHA,9065,1.1.1A,Time period and dataset code row
+1965 Q3,gdpcp,YBHA,9286,1.1.1A,Time period and dataset code row
+1965 Q4,gdpcp,YBHA,9467,1.1.1A,Time period and dataset code row
+1966,gdpcp,YBHA,39407,1.1.1A,Time period and dataset code row
+1966 Q1,gdpcp,YBHA,9609,1.1.1A,Time period and dataset code row
+1966 Q2,gdpcp,YBHA,9775,1.1.1A,Time period and dataset code row
+1966 Q3,gdpcp,YBHA,9959,1.1.1A,Time period and dataset code row
+1966 Q4,gdpcp,YBHA,10064,1.1.1A,Time period and dataset code row
+1967,gdpcp,YBHA,41687,1.1.1A,Time period and dataset code row
+1967 Q1,gdpcp,YBHA,10161,1.1.1A,Time period and dataset code row
+1967 Q2,gdpcp,YBHA,10417,1.1.1A,Time period and dataset code row
+1967 Q3,gdpcp,YBHA,10487,1.1.1A,Time period and dataset code row
+1967 Q4,gdpcp,YBHA,10622,1.1.1A,Time period and dataset code row
+1968,gdpcp,YBHA,45811,1.1.1A,Time period and dataset code row
+1968 Q1,gdpcp,YBHA,11102,1.1.1A,Time period and dataset code row
+1968 Q2,gdpcp,YBHA,11235,1.1.1A,Time period and dataset code row
+1968 Q3,gdpcp,YBHA,11591,1.1.1A,Time period and dataset code row
+1968 Q4,gdpcp,YBHA,11883,1.1.1A,Time period and dataset code row
+1969,gdpcp,YBHA,49776,1.1.1A,Time period and dataset code row
+1969 Q1,gdpcp,YBHA,12091,1.1.1A,Time period and dataset code row
+1969 Q2,gdpcp,YBHA,12271,1.1.1A,Time period and dataset code row
+1969 Q3,gdpcp,YBHA,12545,1.1.1A,Time period and dataset code row
+1969 Q4,gdpcp,YBHA,12869,1.1.1A,Time period and dataset code row
+1970,gdpcp,YBHA,56056,1.1.1A,Time period and dataset code row
+1970 Q1,gdpcp,YBHA,13223,1.1.1A,Time period and dataset code row
+1970 Q2,gdpcp,YBHA,13806,1.1.1A,Time period and dataset code row
+1970 Q3,gdpcp,YBHA,14256,1.1.1A,Time period and dataset code row
+1970 Q4,gdpcp,YBHA,14771,1.1.1A,Time period and dataset code row
+1971,gdpcp,YBHA,62886,1.1.1A,Time period and dataset code row
+1971 Q1,gdpcp,YBHA,14990,1.1.1A,Time period and dataset code row
+1971 Q2,gdpcp,YBHA,15501,1.1.1A,Time period and dataset code row
+1971 Q3,gdpcp,YBHA,15997,1.1.1A,Time period and dataset code row
+1971 Q4,gdpcp,YBHA,16398,1.1.1A,Time period and dataset code row
+1972,gdpcp,YBHA,70595,1.1.1A,Time period and dataset code row
+1972 Q1,gdpcp,YBHA,16603,1.1.1A,Time period and dataset code row
+1972 Q2,gdpcp,YBHA,17392,1.1.1A,Time period and dataset code row
+1972 Q3,gdpcp,YBHA,17763,1.1.1A,Time period and dataset code row
+1972 Q4,gdpcp,YBHA,18837,1.1.1A,Time period and dataset code row
+1973,gdpcp,YBHA,81809,1.1.1A,Time period and dataset code row
+1973 Q1,gdpcp,YBHA,20050,1.1.1A,Time period and dataset code row
+1973 Q2,gdpcp,YBHA,19879,1.1.1A,Time period and dataset code row
+1973 Q3,gdpcp,YBHA,20563,1.1.1A,Time period and dataset code row
+1973 Q4,gdpcp,YBHA,21317,1.1.1A,Time period and dataset code row
+1974,gdpcp,YBHA,92686,1.1.1A,Time period and dataset code row
+1974 Q1,gdpcp,YBHA,21136,1.1.1A,Time period and dataset code row
+1974 Q2,gdpcp,YBHA,22654,1.1.1A,Time period and dataset code row
+1974 Q3,gdpcp,YBHA,23899,1.1.1A,Time period and dataset code row
+1974 Q4,gdpcp,YBHA,24997,1.1.1A,Time period and dataset code row
+1975,gdpcp,YBHA,115095,1.1.1A,Time period and dataset code row
+1975 Q1,gdpcp,YBHA,26815,1.1.1A,Time period and dataset code row
+1975 Q2,gdpcp,YBHA,28130,1.1.1A,Time period and dataset code row
+1975 Q3,gdpcp,YBHA,29260,1.1.1A,Time period and dataset code row
+1975 Q4,gdpcp,YBHA,30890,1.1.1A,Time period and dataset code row
+1976,gdpcp,YBHA,136995,1.1.1A,Time period and dataset code row
+1976 Q1,gdpcp,YBHA,32448,1.1.1A,Time period and dataset code row
+1976 Q2,gdpcp,YBHA,33320,1.1.1A,Time period and dataset code row
+1976 Q3,gdpcp,YBHA,34548,1.1.1A,Time period and dataset code row
+1976 Q4,gdpcp,YBHA,36679,1.1.1A,Time period and dataset code row
+1977,gdpcp,YBHA,159775,1.1.1A,Time period and dataset code row
+1977 Q1,gdpcp,YBHA,38036,1.1.1A,Time period and dataset code row
+1977 Q2,gdpcp,YBHA,39241,1.1.1A,Time period and dataset code row
+1977 Q3,gdpcp,YBHA,40335,1.1.1A,Time period and dataset code row
+1977 Q4,gdpcp,YBHA,42163,1.1.1A,Time period and dataset code row
+1978,gdpcp,YBHA,186141,1.1.1A,Time period and dataset code row
+1978 Q1,gdpcp,YBHA,44136,1.1.1A,Time period and dataset code row
+1978 Q2,gdpcp,YBHA,45901,1.1.1A,Time period and dataset code row
+1978 Q3,gdpcp,YBHA,47202,1.1.1A,Time period and dataset code row
+1978 Q4,gdpcp,YBHA,48902,1.1.1A,Time period and dataset code row
+1979,gdpcp,YBHA,220966,1.1.1A,Time period and dataset code row
+1979 Q1,gdpcp,YBHA,50455,1.1.1A,Time period and dataset code row
+1979 Q2,gdpcp,YBHA,53962,1.1.1A,Time period and dataset code row
+1979 Q3,gdpcp,YBHA,56764,1.1.1A,Time period and dataset code row
+1979 Q4,gdpcp,YBHA,59785,1.1.1A,Time period and dataset code row
+1980,gdpcp,YBHA,259956,1.1.1A,Time period and dataset code row
+1980 Q1,gdpcp,YBHA,62083,1.1.1A,Time period and dataset code row
+1980 Q2,gdpcp,YBHA,63691,1.1.1A,Time period and dataset code row
+1980 Q3,gdpcp,YBHA,66013,1.1.1A,Time period and dataset code row
+1980 Q4,gdpcp,YBHA,68169,1.1.1A,Time period and dataset code row
+1981,gdpcp,YBHA,290550,1.1.1A,Time period and dataset code row
+1981 Q1,gdpcp,YBHA,69957,1.1.1A,Time period and dataset code row
+1981 Q2,gdpcp,YBHA,71408,1.1.1A,Time period and dataset code row
+1981 Q3,gdpcp,YBHA,73442,1.1.1A,Time period and dataset code row
+1981 Q4,gdpcp,YBHA,75743,1.1.1A,Time period and dataset code row
+1982,gdpcp,YBHA,320013,1.1.1A,Time period and dataset code row
+1982 Q1,gdpcp,YBHA,77593,1.1.1A,Time period and dataset code row
+1982 Q2,gdpcp,YBHA,79106,1.1.1A,Time period and dataset code row
+1982 Q3,gdpcp,YBHA,80536,1.1.1A,Time period and dataset code row
+1982 Q4,gdpcp,YBHA,82778,1.1.1A,Time period and dataset code row
+1983,gdpcp,YBHA,351900,1.1.1A,Time period and dataset code row
+1983 Q1,gdpcp,YBHA,85858,1.1.1A,Time period and dataset code row
+1983 Q2,gdpcp,YBHA,86421,1.1.1A,Time period and dataset code row
+1983 Q3,gdpcp,YBHA,88777,1.1.1A,Time period and dataset code row
+1983 Q4,gdpcp,YBHA,90844,1.1.1A,Time period and dataset code row
+1984,gdpcp,YBHA,378608,1.1.1A,Time period and dataset code row
+1984 Q1,gdpcp,YBHA,91822,1.1.1A,Time period and dataset code row
+1984 Q2,gdpcp,YBHA,93603,1.1.1A,Time period and dataset code row
+1984 Q3,gdpcp,YBHA,95037,1.1.1A,Time period and dataset code row
+1984 Q4,gdpcp,YBHA,98146,1.1.1A,Time period and dataset code row
+1985,gdpcp,YBHA,415455,1.1.1A,Time period and dataset code row
+1985 Q1,gdpcp,YBHA,99621,1.1.1A,Time period and dataset code row
+1985 Q2,gdpcp,YBHA,103408,1.1.1A,Time period and dataset code row
+1985 Q3,gdpcp,YBHA,105374,1.1.1A,Time period and dataset code row
+1985 Q4,gdpcp,YBHA,107052,1.1.1A,Time period and dataset code row
+1986,gdpcp,YBHA,447561,1.1.1A,Time period and dataset code row
+1986 Q1,gdpcp,YBHA,108967,1.1.1A,Time period and dataset code row
+1986 Q2,gdpcp,YBHA,110308,1.1.1A,Time period and dataset code row
+1986 Q3,gdpcp,YBHA,112237,1.1.1A,Time period and dataset code row
+1986 Q4,gdpcp,YBHA,116049,1.1.1A,Time period and dataset code row
+1987,gdpcp,YBHA,498040,1.1.1A,Time period and dataset code row
+1987 Q1,gdpcp,YBHA,118411,1.1.1A,Time period and dataset code row
+1987 Q2,gdpcp,YBHA,122020,1.1.1A,Time period and dataset code row
+1987 Q3,gdpcp,YBHA,127443,1.1.1A,Time period and dataset code row
+1987 Q4,gdpcp,YBHA,130166,1.1.1A,Time period and dataset code row
+1988,gdpcp,YBHA,557277,1.1.1A,Time period and dataset code row
+1988 Q1,gdpcp,YBHA,133648,1.1.1A,Time period and dataset code row
+1988 Q2,gdpcp,YBHA,137021,1.1.1A,Time period and dataset code row
+1988 Q3,gdpcp,YBHA,141211,1.1.1A,Time period and dataset code row
+1988 Q4,gdpcp,YBHA,145397,1.1.1A,Time period and dataset code row
+1989,gdpcp,YBHA,616595,1.1.1A,Time period and dataset code row
+1989 Q1,gdpcp,YBHA,149089,1.1.1A,Time period and dataset code row
+1989 Q2,gdpcp,YBHA,151744,1.1.1A,Time period and dataset code row
+1989 Q3,gdpcp,YBHA,155873,1.1.1A,Time period and dataset code row
+1989 Q4,gdpcp,YBHA,159889,1.1.1A,Time period and dataset code row
+1990,gdpcp,YBHA,672977,1.1.1A,Time period and dataset code row
+1990 Q1,gdpcp,YBHA,163591,1.1.1A,Time period and dataset code row
+1990 Q2,gdpcp,YBHA,167263,1.1.1A,Time period and dataset code row
+1990 Q3,gdpcp,YBHA,170618,1.1.1A,Time period and dataset code row
+1990 Q4,gdpcp,YBHA,171505,1.1.1A,Time period and dataset code row
+1991,gdpcp,YBHA,708072,1.1.1A,Time period and dataset code row
+1991 Q1,gdpcp,YBHA,173745,1.1.1A,Time period and dataset code row
+1991 Q2,gdpcp,YBHA,176366,1.1.1A,Time period and dataset code row
+1991 Q3,gdpcp,YBHA,177818,1.1.1A,Time period and dataset code row
+1991 Q4,gdpcp,YBHA,180143,1.1.1A,Time period and dataset code row
+1992,gdpcp,YBHA,733221,1.1.1A,Time period and dataset code row
+1992 Q1,gdpcp,YBHA,182024,1.1.1A,Time period and dataset code row
+1992 Q2,gdpcp,YBHA,182472,1.1.1A,Time period and dataset code row
+1992 Q3,gdpcp,YBHA,183139,1.1.1A,Time period and dataset code row
+1992 Q4,gdpcp,YBHA,185586,1.1.1A,Time period and dataset code row
+1993,gdpcp,YBHA,772390,1.1.1A,Time period and dataset code row
+1993 Q1,gdpcp,YBHA,190217,1.1.1A,Time period and dataset code row
+1993 Q2,gdpcp,YBHA,190433,1.1.1A,Time period and dataset code row
+1993 Q3,gdpcp,YBHA,194181,1.1.1A,Time period and dataset code row
+1993 Q4,gdpcp,YBHA,197559,1.1.1A,Time period and dataset code row
+1994,gdpcp,YBHA,813527,1.1.1A,Time period and dataset code row
+1994 Q1,gdpcp,YBHA,200471,1.1.1A,Time period and dataset code row
+1994 Q2,gdpcp,YBHA,201365,1.1.1A,Time period and dataset code row
+1994 Q3,gdpcp,YBHA,203978,1.1.1A,Time period and dataset code row
+1994 Q4,gdpcp,YBHA,207713,1.1.1A,Time period and dataset code row
+1995,gdpcp,YBHA,854921,1.1.1A,Time period and dataset code row
+1995 Q1,gdpcp,YBHA,209386,1.1.1A,Time period and dataset code row
+1995 Q2,gdpcp,YBHA,211504,1.1.1A,Time period and dataset code row
+1995 Q3,gdpcp,YBHA,215396,1.1.1A,Time period and dataset code row
+1995 Q4,gdpcp,YBHA,218635,1.1.1A,Time period and dataset code row
+1996,gdpcp,YBHA,913609,1.1.1A,Time period and dataset code row
+1996 Q1,gdpcp,YBHA,222304,1.1.1A,Time period and dataset code row
+1996 Q2,gdpcp,YBHA,227104,1.1.1A,Time period and dataset code row
+1996 Q3,gdpcp,YBHA,230833,1.1.1A,Time period and dataset code row
+1996 Q4,gdpcp,YBHA,233368,1.1.1A,Time period and dataset code row
+1997,current_account_balance,HBOG,-1600,B1,Time period
+1997,gdpcp,YBHA,958539,1.1.1A,Time period and dataset code row
+1997 Q1,current_account_balance,HBOG,582,B1,Time period
+1997 Q1,gdpcp,YBHA,233344,1.1.1A,Time period and dataset code row
+1997 Q2,current_account_balance,HBOG,-803,B1,Time period
+1997 Q2,gdpcp,YBHA,237250,1.1.1A,Time period and dataset code row
+1997 Q3,current_account_balance,HBOG,-952,B1,Time period
+1997 Q3,gdpcp,YBHA,245353,1.1.1A,Time period and dataset code row
+1997 Q4,current_account_balance,HBOG,-427,B1,Time period
+1997 Q4,gdpcp,YBHA,242592,1.1.1A,Time period and dataset code row
+1998,current_account_balance,HBOG,-3044,B1,Time period
+1998,gdpcp,YBHA,1002804,1.1.1A,Time period and dataset code row
+1998 Q1,current_account_balance,HBOG,-3490,B1,Time period
+1998 Q1,gdpcp,YBHA,247175,1.1.1A,Time period and dataset code row
+1998 Q2,current_account_balance,HBOG,-1685,B1,Time period
+1998 Q2,gdpcp,YBHA,249234,1.1.1A,Time period and dataset code row
+1998 Q3,current_account_balance,HBOG,1482,B1,Time period
+1998 Q3,gdpcp,YBHA,251492,1.1.1A,Time period and dataset code row
+1998 Q4,current_account_balance,HBOG,649,B1,Time period
+1998 Q4,gdpcp,YBHA,254903,1.1.1A,Time period and dataset code row
+1999,current_account_balance,HBOG,-22375,B1,Time period
+1999,gdpcp,YBHA,1046727,1.1.1A,Time period and dataset code row
+1999 Q1,current_account_balance,HBOG,-6464,B1,Time period
+1999 Q1,gdpcp,YBHA,257115,1.1.1A,Time period and dataset code row
+1999 Q2,current_account_balance,HBOG,-6830,B1,Time period
+1999 Q2,gdpcp,YBHA,258836,1.1.1A,Time period and dataset code row
+1999 Q3,current_account_balance,HBOG,-4575,B1,Time period
+1999 Q3,gdpcp,YBHA,262328,1.1.1A,Time period and dataset code row
+1999 Q4,current_account_balance,HBOG,-4506,B1,Time period
+1999 Q4,gdpcp,YBHA,268448,1.1.1A,Time period and dataset code row
+2000,current_account_balance,HBOG,-20462,B1,Time period
+2000,gdpcp,YBHA,1104759,1.1.1A,Time period and dataset code row
+2000 Q1,current_account_balance,HBOG,-2618,B1,Time period
+2000 Q1,gdpcp,YBHA,273551,1.1.1A,Time period and dataset code row
+2000 Q2,current_account_balance,HBOG,-5230,B1,Time period
+2000 Q2,gdpcp,YBHA,275103,1.1.1A,Time period and dataset code row
+2000 Q3,current_account_balance,HBOG,-4911,B1,Time period
+2000 Q3,gdpcp,YBHA,277076,1.1.1A,Time period and dataset code row
+2000 Q4,current_account_balance,HBOG,-7703,B1,Time period
+2000 Q4,gdpcp,YBHA,279029,1.1.1A,Time period and dataset code row
+2001,current_account_balance,HBOG,-20496,B1,Time period
+2001,gdpcp,YBHA,1150542,1.1.1A,Time period and dataset code row
+2001 Q1,current_account_balance,HBOG,-1500,B1,Time period
+2001 Q1,gdpcp,YBHA,283724,1.1.1A,Time period and dataset code row
+2001 Q2,current_account_balance,HBOG,-7911,B1,Time period
+2001 Q2,gdpcp,YBHA,287603,1.1.1A,Time period and dataset code row
+2001 Q3,current_account_balance,HBOG,-4146,B1,Time period
+2001 Q3,gdpcp,YBHA,289333,1.1.1A,Time period and dataset code row
+2001 Q4,current_account_balance,HBOG,-6939,B1,Time period
+2001 Q4,gdpcp,YBHA,289882,1.1.1A,Time period and dataset code row
+2002,current_account_balance,HBOG,-23759,B1,Time period
+2002,gdpcp,YBHA,1194646,1.1.1A,Time period and dataset code row
+2002 Q1,current_account_balance,HBOG,-3496,B1,Time period
+2002 Q1,gdpcp,YBHA,293878,1.1.1A,Time period and dataset code row
+2002 Q2,current_account_balance,HBOG,-10015,B1,Time period
+2002 Q2,gdpcp,YBHA,297001,1.1.1A,Time period and dataset code row
+2002 Q3,current_account_balance,HBOG,-4172,B1,Time period
+2002 Q3,gdpcp,YBHA,299863,1.1.1A,Time period and dataset code row
+2002 Q4,current_account_balance,HBOG,-6076,B1,Time period
+2002 Q4,gdpcp,YBHA,303904,1.1.1A,Time period and dataset code row
+2003,current_account_balance,HBOG,-23083,B1,Time period
+2003,gdpcp,YBHA,1262502,1.1.1A,Time period and dataset code row
+2003 Q1,current_account_balance,HBOG,-1084,B1,Time period
+2003 Q1,gdpcp,YBHA,307576,1.1.1A,Time period and dataset code row
+2003 Q2,current_account_balance,HBOG,-8272,B1,Time period
+2003 Q2,gdpcp,YBHA,313623,1.1.1A,Time period and dataset code row
+2003 Q3,current_account_balance,HBOG,-7683,B1,Time period
+2003 Q3,gdpcp,YBHA,318875,1.1.1A,Time period and dataset code row
+2003 Q4,current_account_balance,HBOG,-6044,B1,Time period
+2003 Q4,gdpcp,YBHA,322428,1.1.1A,Time period and dataset code row
+2004,current_account_balance,HBOG,-30713,B1,Time period
+2004,gdpcp,YBHA,1327143,1.1.1A,Time period and dataset code row
+2004 Q1,current_account_balance,HBOG,-6336,B1,Time period
+2004 Q1,gdpcp,YBHA,324300,1.1.1A,Time period and dataset code row
+2004 Q2,current_account_balance,HBOG,-9679,B1,Time period
+2004 Q2,gdpcp,YBHA,331067,1.1.1A,Time period and dataset code row
+2004 Q3,current_account_balance,HBOG,-11121,B1,Time period
+2004 Q3,gdpcp,YBHA,332518,1.1.1A,Time period and dataset code row
+2004 Q4,current_account_balance,HBOG,-3577,B1,Time period
+2004 Q4,gdpcp,YBHA,339258,1.1.1A,Time period and dataset code row
+2005,current_account_balance,HBOG,-27938,B1,Time period
+2005,gdpcp,YBHA,1403249,1.1.1A,Time period and dataset code row
+2005 Q1,current_account_balance,HBOG,-6163,B1,Time period
+2005 Q1,gdpcp,YBHA,341839,1.1.1A,Time period and dataset code row
+2005 Q2,current_account_balance,HBOG,-2592,B1,Time period
+2005 Q2,gdpcp,YBHA,349602,1.1.1A,Time period and dataset code row
+2005 Q3,current_account_balance,HBOG,-10767,B1,Time period
+2005 Q3,gdpcp,YBHA,353424,1.1.1A,Time period and dataset code row
+2005 Q4,current_account_balance,HBOG,-8416,B1,Time period
+2005 Q4,gdpcp,YBHA,358384,1.1.1A,Time period and dataset code row
+2006,current_account_balance,HBOG,-45881,B1,Time period
+2006,gdpcp,YBHA,1478080,1.1.1A,Time period and dataset code row
+2006 Q1,current_account_balance,HBOG,-11416,B1,Time period
+2006 Q1,gdpcp,YBHA,362595,1.1.1A,Time period and dataset code row
+2006 Q2,current_account_balance,HBOG,-11091,B1,Time period
+2006 Q2,gdpcp,YBHA,368522,1.1.1A,Time period and dataset code row
+2006 Q3,current_account_balance,HBOG,-13380,B1,Time period
+2006 Q3,gdpcp,YBHA,372582,1.1.1A,Time period and dataset code row
+2006 Q4,current_account_balance,HBOG,-9994,B1,Time period
+2006 Q4,gdpcp,YBHA,374381,1.1.1A,Time period and dataset code row
+2007,current_account_balance,HBOG,-57613,B1,Time period
+2007,gdpcp,YBHA,1551729,1.1.1A,Time period and dataset code row
+2007 Q1,current_account_balance,HBOG,-14344,B1,Time period
+2007 Q1,gdpcp,YBHA,378672,1.1.1A,Time period and dataset code row
+2007 Q2,current_account_balance,HBOG,-11103,B1,Time period
+2007 Q2,gdpcp,YBHA,387949,1.1.1A,Time period and dataset code row
+2007 Q3,current_account_balance,HBOG,-18009,B1,Time period
+2007 Q3,gdpcp,YBHA,390894,1.1.1A,Time period and dataset code row
+2007 Q4,current_account_balance,HBOG,-14157,B1,Time period
+2007 Q4,gdpcp,YBHA,394214,1.1.1A,Time period and dataset code row
+2008,current_account_balance,HBOG,-61545,B1,Time period
+2008,gdpcp,YBHA,1602217,1.1.1A,Time period and dataset code row
+2008 Q1,current_account_balance,HBOG,-13199,B1,Time period
+2008 Q1,gdpcp,YBHA,399716,1.1.1A,Time period and dataset code row
+2008 Q2,current_account_balance,HBOG,-16600,B1,Time period
+2008 Q2,gdpcp,YBHA,402687,1.1.1A,Time period and dataset code row
+2008 Q3,current_account_balance,HBOG,-15323,B1,Time period
+2008 Q3,gdpcp,YBHA,402137,1.1.1A,Time period and dataset code row
+2008 Q4,current_account_balance,HBOG,-16423,B1,Time period
+2008 Q4,gdpcp,YBHA,397677,1.1.1A,Time period and dataset code row
+2009,current_account_balance,HBOG,-47615,B1,Time period
+2009,gdpcp,YBHA,1559405,1.1.1A,Time period and dataset code row
+2009 Q1,current_account_balance,HBOG,-15041,B1,Time period
+2009 Q1,gdpcp,YBHA,389775,1.1.1A,Time period and dataset code row
+2009 Q2,current_account_balance,HBOG,-14300,B1,Time period
+2009 Q2,gdpcp,YBHA,389151,1.1.1A,Time period and dataset code row
+2009 Q3,current_account_balance,HBOG,-11189,B1,Time period
+2009 Q3,gdpcp,YBHA,391179,1.1.1A,Time period and dataset code row
+2009 Q4,current_account_balance,HBOG,-7085,B1,Time period
+2009 Q4,gdpcp,YBHA,389300,1.1.1A,Time period and dataset code row
+2010,current_account_balance,HBOG,-44505,B1,Time period
+2010,gdpcp,YBHA,1615839,1.1.1A,Time period and dataset code row
+2010 Q1,current_account_balance,HBOG,-10070,B1,Time period
+2010 Q1,gdpcp,YBHA,398126,1.1.1A,Time period and dataset code row
+2010 Q2,current_account_balance,HBOG,-7753,B1,Time period
+2010 Q2,gdpcp,YBHA,402937,1.1.1A,Time period and dataset code row
+2010 Q3,current_account_balance,HBOG,-14966,B1,Time period
+2010 Q3,gdpcp,YBHA,406177,1.1.1A,Time period and dataset code row
+2010 Q4,current_account_balance,HBOG,-11716,B1,Time period
+2010 Q4,gdpcp,YBHA,408599,1.1.1A,Time period and dataset code row
+2011,current_account_balance,HBOG,-27230,B1,Time period
+2011,gdpcp,YBHA,1669945,1.1.1A,Time period and dataset code row
+2011 Q1,current_account_balance,HBOG,-4013,B1,Time period
+2011 Q1,gdpcp,YBHA,416521,1.1.1A,Time period and dataset code row
+2011 Q2,current_account_balance,HBOG,-3628,B1,Time period
+2011 Q2,gdpcp,YBHA,414040,1.1.1A,Time period and dataset code row
+2011 Q3,current_account_balance,HBOG,-13523,B1,Time period
+2011 Q3,gdpcp,YBHA,418119,1.1.1A,Time period and dataset code row
+2011 Q4,current_account_balance,HBOG,-6066,B1,Time period
+2011 Q4,gdpcp,YBHA,421265,1.1.1A,Time period and dataset code row
+2012,current_account_balance,HBOG,-53657,B1,Time period
+2012,gdpcp,YBHA,1721708,1.1.1A,Time period and dataset code row
+2012 Q1,current_account_balance,HBOG,-9013,B1,Time period
+2012 Q1,gdpcp,YBHA,426653,1.1.1A,Time period and dataset code row
+2012 Q2,current_account_balance,HBOG,-14764,B1,Time period
+2012 Q2,gdpcp,YBHA,426698,1.1.1A,Time period and dataset code row
+2012 Q3,current_account_balance,HBOG,-16139,B1,Time period
+2012 Q3,gdpcp,YBHA,433287,1.1.1A,Time period and dataset code row
+2012 Q4,current_account_balance,HBOG,-13741,B1,Time period
+2012 Q4,gdpcp,YBHA,435070,1.1.1A,Time period and dataset code row
+2013,current_account_balance,HBOG,-80767,B1,Time period
+2013,gdpcp,YBHA,1789072,1.1.1A,Time period and dataset code row
+2013 Q1,current_account_balance,HBOG,-20472,B1,Time period
+2013 Q1,gdpcp,YBHA,440038,1.1.1A,Time period and dataset code row
+2013 Q2,current_account_balance,HBOG,-15627,B1,Time period
+2013 Q2,gdpcp,YBHA,443626,1.1.1A,Time period and dataset code row
+2013 Q3,current_account_balance,HBOG,-24490,B1,Time period
+2013 Q3,gdpcp,YBHA,450725,1.1.1A,Time period and dataset code row
+2013 Q4,current_account_balance,HBOG,-20178,B1,Time period
+2013 Q4,gdpcp,YBHA,454683,1.1.1A,Time period and dataset code row
+2014,current_account_balance,HBOG,-90298,B1,Time period
+2014,gdpcp,YBHA,1875066,1.1.1A,Time period and dataset code row
+2014 Q1,current_account_balance,HBOG,-18593,B1,Time period
+2014 Q1,gdpcp,YBHA,460682,1.1.1A,Time period and dataset code row
+2014 Q2,current_account_balance,HBOG,-16298,B1,Time period
+2014 Q2,gdpcp,YBHA,464667,1.1.1A,Time period and dataset code row
+2014 Q3,current_account_balance,HBOG,-28170,B1,Time period
+2014 Q3,gdpcp,YBHA,474115,1.1.1A,Time period and dataset code row
+2014 Q4,current_account_balance,HBOG,-27237,B1,Time period
+2014 Q4,gdpcp,YBHA,475602,1.1.1A,Time period and dataset code row
+2015,current_account_balance,HBOG,-92206,B1,Time period
+2015,gdpcp,YBHA,1928016,1.1.1A,Time period and dataset code row
+2015 Q1,current_account_balance,HBOG,-26454,B1,Time period
+2015 Q1,gdpcp,YBHA,478016,1.1.1A,Time period and dataset code row
+2015 Q2,current_account_balance,HBOG,-12334,B1,Time period
+2015 Q2,gdpcp,YBHA,479382,1.1.1A,Time period and dataset code row
+2015 Q3,current_account_balance,HBOG,-26972,B1,Time period
+2015 Q3,gdpcp,YBHA,482690,1.1.1A,Time period and dataset code row
+2015 Q4,current_account_balance,HBOG,-26446,B1,Time period
+2015 Q4,gdpcp,YBHA,487928,1.1.1A,Time period and dataset code row
+2016,current_account_balance,HBOG,-105151,B1,Time period
+2016,gdpcp,YBHA,2004755,1.1.1A,Time period and dataset code row
+2016 Q1,current_account_balance,HBOG,-28215,B1,Time period
+2016 Q1,gdpcp,YBHA,492644,1.1.1A,Time period and dataset code row
+2016 Q2,current_account_balance,HBOG,-24434,B1,Time period
+2016 Q2,gdpcp,YBHA,497056,1.1.1A,Time period and dataset code row
+2016 Q3,current_account_balance,HBOG,-39329,B1,Time period
+2016 Q3,gdpcp,YBHA,504373,1.1.1A,Time period and dataset code row
+2016 Q4,current_account_balance,HBOG,-13173,B1,Time period
+2016 Q4,gdpcp,YBHA,510682,1.1.1A,Time period and dataset code row
+2017,current_account_balance,HBOG,-70875,B1,Time period
+2017,gdpcp,YBHA,2097222,1.1.1A,Time period and dataset code row
+2017 Q1,current_account_balance,HBOG,-14488,B1,Time period
+2017 Q1,gdpcp,YBHA,517306,1.1.1A,Time period and dataset code row
+2017 Q2,current_account_balance,HBOG,-20318,B1,Time period
+2017 Q2,gdpcp,YBHA,521616,1.1.1A,Time period and dataset code row
+2017 Q3,current_account_balance,HBOG,-24360,B1,Time period
+2017 Q3,gdpcp,YBHA,525161,1.1.1A,Time period and dataset code row
+2017 Q4,current_account_balance,HBOG,-11709,B1,Time period
+2017 Q4,gdpcp,YBHA,533139,1.1.1A,Time period and dataset code row
+2018,current_account_balance,HBOG,-80842,B1,Time period
+2018,gdpcp,YBHA,2171559,1.1.1A,Time period and dataset code row
+2018 Q1,current_account_balance,HBOG,-19331,B1,Time period
+2018 Q1,gdpcp,YBHA,535163,1.1.1A,Time period and dataset code row
+2018 Q2,current_account_balance,HBOG,-17176,B1,Time period
+2018 Q2,gdpcp,YBHA,540719,1.1.1A,Time period and dataset code row
+2018 Q3,current_account_balance,HBOG,-23765,B1,Time period
+2018 Q3,gdpcp,YBHA,545160,1.1.1A,Time period and dataset code row
+2018 Q4,current_account_balance,HBOG,-20570,B1,Time period
+2018 Q4,gdpcp,YBHA,550517,1.1.1A,Time period and dataset code row
+2019,current_account_balance,HBOG,-55862,B1,Time period
+2019,gdpcp,YBHA,2252961,1.1.1A,Time period and dataset code row
+2019 Q1,current_account_balance,HBOG,-27356,B1,Time period
+2019 Q1,gdpcp,YBHA,553984,1.1.1A,Time period and dataset code row
+2019 Q2,current_account_balance,HBOG,-13328,B1,Time period
+2019 Q2,gdpcp,YBHA,560995,1.1.1A,Time period and dataset code row
+2019 Q3,current_account_balance,HBOG,-19441,B1,Time period
+2019 Q3,gdpcp,YBHA,567451,1.1.1A,Time period and dataset code row
+2019 Q4,current_account_balance,HBOG,4263,B1,Time period
+2019 Q4,gdpcp,YBHA,570531,1.1.1A,Time period and dataset code row
+2020,current_account_balance,HBOG,-57800,B1,Time period
+2020,gdpcp,YBHA,2124720,1.1.1A,Time period and dataset code row
+2020 Q1,current_account_balance,HBOG,-8991,B1,Time period
+2020 Q1,gdpcp,YBHA,559365,1.1.1A,Time period and dataset code row
+2020 Q2,current_account_balance,HBOG,-9056,B1,Time period
+2020 Q2,gdpcp,YBHA,481227,1.1.1A,Time period and dataset code row
+2020 Q3,current_account_balance,HBOG,-12646,B1,Time period
+2020 Q3,gdpcp,YBHA,540319,1.1.1A,Time period and dataset code row
+2020 Q4,current_account_balance,HBOG,-27107,B1,Time period
+2020 Q4,gdpcp,YBHA,543809,1.1.1A,Time period and dataset code row
+2021,current_account_balance,HBOG,-17560,B1,Time period
+2021,gdpcp,YBHA,2322652,1.1.1A,Time period and dataset code row
+2021 Q1,current_account_balance,HBOG,-2743,B1,Time period
+2021 Q1,gdpcp,YBHA,545116,1.1.1A,Time period and dataset code row
+2021 Q2,current_account_balance,HBOG,5073,B1,Time period
+2021 Q2,gdpcp,YBHA,576525,1.1.1A,Time period and dataset code row
+2021 Q3,current_account_balance,HBOG,-18495,B1,Time period
+2021 Q3,gdpcp,YBHA,592707,1.1.1A,Time period and dataset code row
+2021 Q4,current_account_balance,HBOG,-1395,B1,Time period
+2021 Q4,gdpcp,YBHA,608304,1.1.1A,Time period and dataset code row
+2022,current_account_balance,HBOG,-49447,B1,Time period
+2022,gdpcp,YBHA,2580949,1.1.1A,Time period and dataset code row
+2022 Q1,current_account_balance,HBOG,-37986,B1,Time period
+2022 Q1,gdpcp,YBHA,623014,1.1.1A,Time period and dataset code row
+2022 Q2,current_account_balance,HBOG,-16244,B1,Time period
+2022 Q2,gdpcp,YBHA,639293,1.1.1A,Time period and dataset code row
+2022 Q3,current_account_balance,HBOG,-4175,B1,Time period
+2022 Q3,gdpcp,YBHA,650233,1.1.1A,Time period and dataset code row
+2022 Q4,current_account_balance,HBOG,8958,B1,Time period
+2022 Q4,gdpcp,YBHA,668409,1.1.1A,Time period and dataset code row
+2023,current_account_balance,HBOG,-98257,B1,Time period
+2023,gdpcp,YBHA,2752164,1.1.1A,Time period and dataset code row
+2023 Q1,current_account_balance,HBOG,-19898,B1,Time period
+2023 Q1,gdpcp,YBHA,679194,1.1.1A,Time period and dataset code row
+2023 Q2,current_account_balance,HBOG,-37020,B1,Time period
+2023 Q2,gdpcp,YBHA,689618,1.1.1A,Time period and dataset code row
+2023 Q3,current_account_balance,HBOG,-22182,B1,Time period
+2023 Q3,gdpcp,YBHA,692982,1.1.1A,Time period and dataset code row
+2023 Q4,current_account_balance,HBOG,-19157,B1,Time period
+2023 Q4,gdpcp,YBHA,690370,1.1.1A,Time period and dataset code row
+2024,current_account_balance,HBOG,-85666,B1,Time period
+2024,gdpcp,YBHA,2891444,1.1.1A,Time period and dataset code row
+2024 Q1,current_account_balance,HBOG,-16615,B1,Time period
+2024 Q1,gdpcp,YBHA,705573,1.1.1A,Time period and dataset code row
+2024 Q2,current_account_balance,HBOG,-28755,B1,Time period
+2024 Q2,gdpcp,YBHA,717865,1.1.1A,Time period and dataset code row
+2024 Q3,current_account_balance,HBOG,-18426,B1,Time period
+2024 Q3,gdpcp,YBHA,729877,1.1.1A,Time period and dataset code row
+2024 Q4,current_account_balance,HBOG,-21870,B1,Time period
+2024 Q4,gdpcp,YBHA,738129,1.1.1A,Time period and dataset code row
+2025,current_account_balance,HBOG,-73705,B1,Time period
+2025,gdpcp,YBHA,3039861,1.1.1A,Time period and dataset code row
+2025 Q1,current_account_balance,HBOG,-17825,B1,Time period
+2025 Q1,gdpcp,YBHA,748000,1.1.1A,Time period and dataset code row
+2025 Q2,current_account_balance,HBOG,-30198,B1,Time period
+2025 Q2,gdpcp,YBHA,757927,1.1.1A,Time period and dataset code row
+2025 Q3,current_account_balance,HBOG,-13659,B1,Time period
+2025 Q3,gdpcp,YBHA,764673,1.1.1A,Time period and dataset code row
+2025 Q4,current_account_balance,HBOG,-12023,B1,Time period
+2025 Q4,gdpcp,YBHA,769261,1.1.1A,Time period and dataset code row
+1997,current_account_pct_gdp,HBOG/YBHA,-0.16692069910561802,derived,Current account balance divided by nominal GDP
+1997 Q1,current_account_pct_gdp,HBOG/YBHA,0.24941716950082282,derived,Current account balance divided by nominal GDP
+1997 Q2,current_account_pct_gdp,HBOG/YBHA,-0.3384615384615385,derived,Current account balance divided by nominal GDP
+1997 Q3,current_account_pct_gdp,HBOG/YBHA,-0.3880123740080619,derived,Current account balance divided by nominal GDP
+1997 Q4,current_account_pct_gdp,HBOG/YBHA,-0.1760156971375808,derived,Current account balance divided by nominal GDP
+1998,current_account_pct_gdp,HBOG/YBHA,-0.30354884902732737,derived,Current account balance divided by nominal GDP
+1998 Q1,current_account_pct_gdp,HBOG/YBHA,-1.4119550925457671,derived,Current account balance divided by nominal GDP
+1998 Q2,current_account_pct_gdp,HBOG/YBHA,-0.6760714830239855,derived,Current account balance divided by nominal GDP
+1998 Q3,current_account_pct_gdp,HBOG/YBHA,0.5892831581123853,derived,Current account balance divided by nominal GDP
+1998 Q4,current_account_pct_gdp,HBOG/YBHA,0.25460665429594787,derived,Current account balance divided by nominal GDP
+1999,current_account_pct_gdp,HBOG/YBHA,-2.137615634258025,derived,Current account balance divided by nominal GDP
+1999 Q1,current_account_pct_gdp,HBOG/YBHA,-2.5140501332088756,derived,Current account balance divided by nominal GDP
+1999 Q2,current_account_pct_gdp,HBOG/YBHA,-2.6387364972414966,derived,Current account balance divided by nominal GDP
+1999 Q3,current_account_pct_gdp,HBOG/YBHA,-1.743999878015309,derived,Current account balance divided by nominal GDP
+1999 Q4,current_account_pct_gdp,HBOG/YBHA,-1.6785373703659554,derived,Current account balance divided by nominal GDP
+2000,current_account_pct_gdp,HBOG/YBHA,-1.8521686630296743,derived,Current account balance divided by nominal GDP
+2000 Q1,current_account_pct_gdp,HBOG/YBHA,-0.9570427452284949,derived,Current account balance divided by nominal GDP
+2000 Q2,current_account_pct_gdp,HBOG/YBHA,-1.901106131158148,derived,Current account balance divided by nominal GDP
+2000 Q3,current_account_pct_gdp,HBOG/YBHA,-1.7724378870779136,derived,Current account balance divided by nominal GDP
+2000 Q4,current_account_pct_gdp,HBOG/YBHA,-2.7606449508832416,derived,Current account balance divided by nominal GDP
+2001,current_account_pct_gdp,HBOG/YBHA,-1.7814212779715994,derived,Current account balance divided by nominal GDP
+2001 Q1,current_account_pct_gdp,HBOG/YBHA,-0.5286828044155588,derived,Current account balance divided by nominal GDP
+2001 Q2,current_account_pct_gdp,HBOG/YBHA,-2.7506667176628894,derived,Current account balance divided by nominal GDP
+2001 Q3,current_account_pct_gdp,HBOG/YBHA,-1.4329509596209211,derived,Current account balance divided by nominal GDP
+2001 Q4,current_account_pct_gdp,HBOG/YBHA,-2.3937326222393938,derived,Current account balance divided by nominal GDP
+2002,current_account_pct_gdp,HBOG/YBHA,-1.988789984648172,derived,Current account balance divided by nominal GDP
+2002 Q1,current_account_pct_gdp,HBOG/YBHA,-1.189609293652468,derived,Current account balance divided by nominal GDP
+2002 Q2,current_account_pct_gdp,HBOG/YBHA,-3.372042518375359,derived,Current account balance divided by nominal GDP
+2002 Q3,current_account_pct_gdp,HBOG/YBHA,-1.3913020279260861,derived,Current account balance divided by nominal GDP
+2002 Q4,current_account_pct_gdp,HBOG/YBHA,-1.9993155733389492,derived,Current account balance divided by nominal GDP
+2003,current_account_pct_gdp,HBOG/YBHA,-1.8283535392419181,derived,Current account balance divided by nominal GDP
+2003 Q1,current_account_pct_gdp,HBOG/YBHA,-0.35243321975706815,derived,Current account balance divided by nominal GDP
+2003 Q2,current_account_pct_gdp,HBOG/YBHA,-2.6375616584242865,derived,Current account balance divided by nominal GDP
+2003 Q3,current_account_pct_gdp,HBOG/YBHA,-2.409408075264602,derived,Current account balance divided by nominal GDP
+2003 Q4,current_account_pct_gdp,HBOG/YBHA,-1.8745270261887925,derived,Current account balance divided by nominal GDP
+2004,current_account_pct_gdp,HBOG/YBHA,-2.314219341849371,derived,Current account balance divided by nominal GDP
+2004 Q1,current_account_pct_gdp,HBOG/YBHA,-1.9537465309898243,derived,Current account balance divided by nominal GDP
+2004 Q2,current_account_pct_gdp,HBOG/YBHA,-2.923577402761375,derived,Current account balance divided by nominal GDP
+2004 Q3,current_account_pct_gdp,HBOG/YBHA,-3.3444805995464906,derived,Current account balance divided by nominal GDP
+2004 Q4,current_account_pct_gdp,HBOG/YBHA,-1.0543598087591155,derived,Current account balance divided by nominal GDP
+2005,current_account_pct_gdp,HBOG/YBHA,-1.9909510001432391,derived,Current account balance divided by nominal GDP
+2005 Q1,current_account_pct_gdp,HBOG/YBHA,-1.8028955151401682,derived,Current account balance divided by nominal GDP
+2005 Q2,current_account_pct_gdp,HBOG/YBHA,-0.7414145228002128,derived,Current account balance divided by nominal GDP
+2005 Q3,current_account_pct_gdp,HBOG/YBHA,-3.0464824120603016,derived,Current account balance divided by nominal GDP
+2005 Q4,current_account_pct_gdp,HBOG/YBHA,-2.348319121389348,derived,Current account balance divided by nominal GDP
+2006,current_account_pct_gdp,HBOG/YBHA,-3.1040945009742367,derived,Current account balance divided by nominal GDP
+2006 Q1,current_account_pct_gdp,HBOG/YBHA,-3.148416277113584,derived,Current account balance divided by nominal GDP
+2006 Q2,current_account_pct_gdp,HBOG/YBHA,-3.009589658147953,derived,Current account balance divided by nominal GDP
+2006 Q3,current_account_pct_gdp,HBOG/YBHA,-3.5911557724205676,derived,Current account balance divided by nominal GDP
+2006 Q4,current_account_pct_gdp,HBOG/YBHA,-2.669473076892257,derived,Current account balance divided by nominal GDP
+2007,current_account_pct_gdp,HBOG/YBHA,-3.712826144255859,derived,Current account balance divided by nominal GDP
+2007 Q1,current_account_pct_gdp,HBOG/YBHA,-3.787974817256095,derived,Current account balance divided by nominal GDP
+2007 Q2,current_account_pct_gdp,HBOG/YBHA,-2.861974125464945,derived,Current account balance divided by nominal GDP
+2007 Q3,current_account_pct_gdp,HBOG/YBHA,-4.60713134507053,derived,Current account balance divided by nominal GDP
+2007 Q4,current_account_pct_gdp,HBOG/YBHA,-3.5911966596823044,derived,Current account balance divided by nominal GDP
+2008,current_account_pct_gdp,HBOG/YBHA,-3.841239981850149,derived,Current account balance divided by nominal GDP
+2008 Q1,current_account_pct_gdp,HBOG/YBHA,-3.302094487085831,derived,Current account balance divided by nominal GDP
+2008 Q2,current_account_pct_gdp,HBOG/YBHA,-4.122308393367553,derived,Current account balance divided by nominal GDP
+2008 Q3,current_account_pct_gdp,HBOG/YBHA,-3.81039297552824,derived,Current account balance divided by nominal GDP
+2008 Q4,current_account_pct_gdp,HBOG/YBHA,-4.1297334268765855,derived,Current account balance divided by nominal GDP
+2009,current_account_pct_gdp,HBOG/YBHA,-3.053408190944623,derived,Current account balance divided by nominal GDP
+2009 Q1,current_account_pct_gdp,HBOG/YBHA,-3.85889295106151,derived,Current account balance divided by nominal GDP
+2009 Q2,current_account_pct_gdp,HBOG/YBHA,-3.674666132169775,derived,Current account balance divided by nominal GDP
+2009 Q3,current_account_pct_gdp,HBOG/YBHA,-2.8603273693117472,derived,Current account balance divided by nominal GDP
+2009 Q4,current_account_pct_gdp,HBOG/YBHA,-1.8199332134600565,derived,Current account balance divided by nominal GDP
+2010,current_account_pct_gdp,HBOG/YBHA,-2.7542966842612415,derived,Current account balance divided by nominal GDP
+2010 Q1,current_account_pct_gdp,HBOG/YBHA,-2.5293500047723585,derived,Current account balance divided by nominal GDP
+2010 Q2,current_account_pct_gdp,HBOG/YBHA,-1.9241221332367096,derived,Current account balance divided by nominal GDP
+2010 Q3,current_account_pct_gdp,HBOG/YBHA,-3.6846005559152784,derived,Current account balance divided by nominal GDP
+2010 Q4,current_account_pct_gdp,HBOG/YBHA,-2.8673589509519113,derived,Current account balance divided by nominal GDP
+2011,current_account_pct_gdp,HBOG/YBHA,-1.6305926243079862,derived,Current account balance divided by nominal GDP
+2011 Q1,current_account_pct_gdp,HBOG/YBHA,-0.9634568245058472,derived,Current account balance divided by nominal GDP
+2011 Q2,current_account_pct_gdp,HBOG/YBHA,-0.8762438411747657,derived,Current account balance divided by nominal GDP
+2011 Q3,current_account_pct_gdp,HBOG/YBHA,-3.2342467096687786,derived,Current account balance divided by nominal GDP
+2011 Q4,current_account_pct_gdp,HBOG/YBHA,-1.4399487258613937,derived,Current account balance divided by nominal GDP
+2012,current_account_pct_gdp,HBOG/YBHA,-3.116498267998987,derived,Current account balance divided by nominal GDP
+2012 Q1,current_account_pct_gdp,HBOG/YBHA,-2.1124895406806,derived,Current account balance divided by nominal GDP
+2012 Q2,current_account_pct_gdp,HBOG/YBHA,-3.460058401961106,derived,Current account balance divided by nominal GDP
+2012 Q3,current_account_pct_gdp,HBOG/YBHA,-3.724782880631083,derived,Current account balance divided by nominal GDP
+2012 Q4,current_account_pct_gdp,HBOG/YBHA,-3.1583423357160916,derived,Current account balance divided by nominal GDP
+2013,current_account_pct_gdp,HBOG/YBHA,-4.514463364246939,derived,Current account balance divided by nominal GDP
+2013 Q1,current_account_pct_gdp,HBOG/YBHA,-4.652325480981188,derived,Current account balance divided by nominal GDP
+2013 Q2,current_account_pct_gdp,HBOG/YBHA,-3.5225617975501886,derived,Current account balance divided by nominal GDP
+2013 Q3,current_account_pct_gdp,HBOG/YBHA,-5.433468301070498,derived,Current account balance divided by nominal GDP
+2013 Q4,current_account_pct_gdp,HBOG/YBHA,-4.4378171165405345,derived,Current account balance divided by nominal GDP
+2014,current_account_pct_gdp,HBOG/YBHA,-4.815723819854875,derived,Current account balance divided by nominal GDP
+2014 Q1,current_account_pct_gdp,HBOG/YBHA,-4.035972753439466,derived,Current account balance divided by nominal GDP
+2014 Q2,current_account_pct_gdp,HBOG/YBHA,-3.507458029083193,derived,Current account balance divided by nominal GDP
+2014 Q3,current_account_pct_gdp,HBOG/YBHA,-5.941596448119127,derived,Current account balance divided by nominal GDP
+2014 Q4,current_account_pct_gdp,HBOG/YBHA,-5.726847237816494,derived,Current account balance divided by nominal GDP
+2015,current_account_pct_gdp,HBOG/YBHA,-4.782429191458992,derived,Current account balance divided by nominal GDP
+2015 Q1,current_account_pct_gdp,HBOG/YBHA,-5.534124380773865,derived,Current account balance divided by nominal GDP
+2015 Q2,current_account_pct_gdp,HBOG/YBHA,-2.57289593685203,derived,Current account balance divided by nominal GDP
+2015 Q3,current_account_pct_gdp,HBOG/YBHA,-5.587851416022706,derived,Current account balance divided by nominal GDP
+2015 Q4,current_account_pct_gdp,HBOG/YBHA,-5.420061976357167,derived,Current account balance divided by nominal GDP
+2016,current_account_pct_gdp,HBOG/YBHA,-5.24507982272148,derived,Current account balance divided by nominal GDP
+2016 Q1,current_account_pct_gdp,HBOG/YBHA,-5.727259440894439,derived,Current account balance divided by nominal GDP
+2016 Q2,current_account_pct_gdp,HBOG/YBHA,-4.915743900083693,derived,Current account balance divided by nominal GDP
+2016 Q3,current_account_pct_gdp,HBOG/YBHA,-7.797602171408858,derived,Current account balance divided by nominal GDP
+2016 Q4,current_account_pct_gdp,HBOG/YBHA,-2.5794917384987133,derived,Current account balance divided by nominal GDP
+2017,current_account_pct_gdp,HBOG/YBHA,-3.3794705567650922,derived,Current account balance divided by nominal GDP
+2017 Q1,current_account_pct_gdp,HBOG/YBHA,-2.80066343711459,derived,Current account balance divided by nominal GDP
+2017 Q2,current_account_pct_gdp,HBOG/YBHA,-3.8952026011472043,derived,Current account balance divided by nominal GDP
+2017 Q3,current_account_pct_gdp,HBOG/YBHA,-4.6385775028991105,derived,Current account balance divided by nominal GDP
+2017 Q4,current_account_pct_gdp,HBOG/YBHA,-2.1962377541316616,derived,Current account balance divided by nominal GDP
+2018,current_account_pct_gdp,HBOG/YBHA,-3.722763231392746,derived,Current account balance divided by nominal GDP
+2018 Q1,current_account_pct_gdp,HBOG/YBHA,-3.6121704975867166,derived,Current account balance divided by nominal GDP
+2018 Q2,current_account_pct_gdp,HBOG/YBHA,-3.176511274802624,derived,Current account balance divided by nominal GDP
+2018 Q3,current_account_pct_gdp,HBOG/YBHA,-4.359270672829995,derived,Current account balance divided by nominal GDP
+2018 Q4,current_account_pct_gdp,HBOG/YBHA,-3.736487701560533,derived,Current account balance divided by nominal GDP
+2019,current_account_pct_gdp,HBOG/YBHA,-2.4794925433684827,derived,Current account balance divided by nominal GDP
+2019 Q1,current_account_pct_gdp,HBOG/YBHA,-4.938048752310536,derived,Current account balance divided by nominal GDP
+2019 Q2,current_account_pct_gdp,HBOG/YBHA,-2.375778750256241,derived,Current account balance divided by nominal GDP
+2019 Q3,current_account_pct_gdp,HBOG/YBHA,-3.426022687421469,derived,Current account balance divided by nominal GDP
+2019 Q4,current_account_pct_gdp,HBOG/YBHA,0.7471986622988058,derived,Current account balance divided by nominal GDP
+2020,current_account_pct_gdp,HBOG/YBHA,-2.720358447230694,derived,Current account balance divided by nominal GDP
+2020 Q1,current_account_pct_gdp,HBOG/YBHA,-1.6073583438363144,derived,Current account balance divided by nominal GDP
+2020 Q2,current_account_pct_gdp,HBOG/YBHA,-1.8818561718274327,derived,Current account balance divided by nominal GDP
+2020 Q3,current_account_pct_gdp,HBOG/YBHA,-2.3404692413185546,derived,Current account balance divided by nominal GDP
+2020 Q4,current_account_pct_gdp,HBOG/YBHA,-4.984654538633969,derived,Current account balance divided by nominal GDP
+2021,current_account_pct_gdp,HBOG/YBHA,-0.7560323285623503,derived,Current account balance divided by nominal GDP
+2021 Q1,current_account_pct_gdp,HBOG/YBHA,-0.5031956501001622,derived,Current account balance divided by nominal GDP
+2021 Q2,current_account_pct_gdp,HBOG/YBHA,0.879927149733316,derived,Current account balance divided by nominal GDP
+2021 Q3,current_account_pct_gdp,HBOG/YBHA,-3.120428812212442,derived,Current account balance divided by nominal GDP
+2021 Q4,current_account_pct_gdp,HBOG/YBHA,-0.22932612641047898,derived,Current account balance divided by nominal GDP
+2022,current_account_pct_gdp,HBOG/YBHA,-1.9158456831188837,derived,Current account balance divided by nominal GDP
+2022 Q1,current_account_pct_gdp,HBOG/YBHA,-6.0971342538048905,derived,Current account balance divided by nominal GDP
+2022 Q2,current_account_pct_gdp,HBOG/YBHA,-2.5409319357477713,derived,Current account balance divided by nominal GDP
+2022 Q3,current_account_pct_gdp,HBOG/YBHA,-0.6420775322076856,derived,Current account balance divided by nominal GDP
+2022 Q4,current_account_pct_gdp,HBOG/YBHA,1.3401973941104923,derived,Current account balance divided by nominal GDP
+2023,current_account_pct_gdp,HBOG/YBHA,-3.570172417050728,derived,Current account balance divided by nominal GDP
+2023 Q1,current_account_pct_gdp,HBOG/YBHA,-2.9296489662747316,derived,Current account balance divided by nominal GDP
+2023 Q2,current_account_pct_gdp,HBOG/YBHA,-5.3681893454057175,derived,Current account balance divided by nominal GDP
+2023 Q3,current_account_pct_gdp,HBOG/YBHA,-3.200948942396772,derived,Current account balance divided by nominal GDP
+2023 Q4,current_account_pct_gdp,HBOG/YBHA,-2.7748888277300576,derived,Current account balance divided by nominal GDP
+2024,current_account_pct_gdp,HBOG/YBHA,-2.962741107903179,derived,Current account balance divided by nominal GDP
+2024 Q1,current_account_pct_gdp,HBOG/YBHA,-2.3548236681392285,derived,Current account balance divided by nominal GDP
+2024 Q2,current_account_pct_gdp,HBOG/YBHA,-4.005627799098717,derived,Current account balance divided by nominal GDP
+2024 Q3,current_account_pct_gdp,HBOG/YBHA,-2.524534955889828,derived,Current account balance divided by nominal GDP
+2024 Q4,current_account_pct_gdp,HBOG/YBHA,-2.962896729433473,derived,Current account balance divided by nominal GDP
+2025,current_account_pct_gdp,HBOG/YBHA,-2.42461744138959,derived,Current account balance divided by nominal GDP
+2025 Q1,current_account_pct_gdp,HBOG/YBHA,-2.3830213903743314,derived,Current account balance divided by nominal GDP
+2025 Q2,current_account_pct_gdp,HBOG/YBHA,-3.9842887243758303,derived,Current account balance divided by nominal GDP
+2025 Q3,current_account_pct_gdp,HBOG/YBHA,-1.7862537319873986,derived,Current account balance divided by nominal GDP
+2025 Q4,current_account_pct_gdp,HBOG/YBHA,-1.5629285769069277,derived,Current account balance divided by nominal GDP
