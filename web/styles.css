@@ -85,7 +85,7 @@ p {
 
 .workspace {
   display: grid;
-  grid-template-columns: minmax(260px, 318px) minmax(0, 1fr);
+  grid-template-columns: minmax(220px, 292px) minmax(0, 1fr);
   gap: 18px;
   align-items: start;
 }
@@ -142,6 +142,56 @@ select {
 input[type="range"] {
   width: 100%;
   accent-color: var(--accent);
+}
+
+.impact-panel {
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 13px;
+  display: grid;
+  gap: 8px;
+}
+
+.impact-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.impact-row strong {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+.impact-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.metric {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: var(--surface);
+}
+
+.metric span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.metric strong {
+  display: block;
+  font-size: 19px;
+  line-height: 1.1;
 }
 
 .analysis-panel {
@@ -250,7 +300,7 @@ thead th {
   fill: #63706d;
 }
 
-@media (max-width: 860px) {
+@media (max-width: 620px) {
   .app-shell {
     padding: 12px;
   }

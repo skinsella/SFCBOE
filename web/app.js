@@ -125,6 +125,19 @@ function makeScenario() {
   return rows;
 }
 
+function observedAnchorRows() {
+  const year = data.vintage.forecast_start - 1;
+  const gdp = latestGdpQuarter() * 4;
+  return data.latest_observed.map((row) => ({
+    year,
+    sector: row.sector,
+    balance_pct_gdp: row.balance_pct_gdp,
+    nominal_gdp_bn: gdp / 1000,
+    balance_gbp_bn: (gdp * row.balance_pct_gdp) / 100000,
+    observed: true
+  }));
+}
+
 function grouped(rows, key) {
   return rows.reduce((acc, row) => {
     const group = row[key];
@@ -198,6 +211,18 @@ function lineChart(target, rows, xKey, yKey, groupKey, colors, options = {}) {
       "stroke-linejoin": "round",
       "stroke-linecap": "round"
     });
+    if (options.points) {
+      series.forEach((row) => {
+        addSvg(svg, "circle", {
+          cx: x(xValues.indexOf(row[xKey])),
+          cy: y(row[yKey]),
+          r: row.observed ? 4.2 : 2.7,
+          fill: row.observed ? "#ffffff" : colors[name] || "#555",
+          stroke: colors[name] || "#555",
+          "stroke-width": row.observed ? 2 : 1
+        });
+      });
+    }
   });
 
   const legendY = frame.height - 30;
@@ -209,6 +234,58 @@ function lineChart(target, rows, xKey, yKey, groupKey, colors, options = {}) {
     lx += Math.max(86, name.length * 6.7 + 23);
     if (lx > frame.width - 170) lx = margin.left;
   });
+}
+
+function finalYearRows(scenario) {
+  const finalYear = Math.max(...scenario.map((row) => row.year));
+  return scenario.filter((row) => row.year === finalYear);
+}
+
+function rowFor(rows, sector) {
+  return rows.find((row) => row.sector === sector);
+}
+
+function signed(value, digits = 1) {
+  const sign = value > 0 ? "+" : "";
+  return `${sign}${fmt(value, digits)}`;
+}
+
+function renderImpact(scenario) {
+  const finalRows = finalYearRows(scenario);
+  const anchors = latestAnchors();
+  const finalYear = finalRows[0].year;
+  const finalGdp = rowFor(finalRows, "Government").nominal_gdp_bn;
+  const government = rowFor(finalRows, "Government").balance_pct_gdp;
+  const households = rowFor(finalRows, "Households and NPISH").balance_pct_gdp;
+  const row = rowFor(finalRows, "Rest of world").balance_pct_gdp;
+  const nfcs = rowFor(finalRows, "Non-financial companies").balance_pct_gdp;
+
+  const metrics = [
+    ["Government", `${fmt(government, 1)}%`, `${signed(government - anchors.Government, 1)} pp from latest`],
+    ["Households", `${fmt(households, 1)}%`, `${signed(households - anchors["Households and NPISH"], 1)} pp from latest`],
+    ["Rest of world", `${fmt(row, 1)}%`, `${signed(row - anchors["Rest of world"], 1)} pp from latest`],
+    [`GDP ${finalYear}`, `£${fmt(finalGdp, 0)}bn`, `${fmt(controls.real_growth, 1)}% real, ${fmt(controls.inflation, 1)}% prices`]
+  ];
+
+  document.getElementById("forecast-strip").innerHTML = metrics.map(([label, value, detail]) => `
+    <div class="metric">
+      <span>${escapeHtml(label)}</span>
+      <strong>${escapeHtml(value)}</strong>
+      <span>${escapeHtml(detail)}</span>
+    </div>
+  `).join("");
+
+  document.getElementById("impact-panel").innerHTML = [
+    ["Final government balance", `${fmt(government, 1)}% GDP`],
+    ["Final household balance", `${fmt(households, 1)}% GDP`],
+    ["Final NFC balance", `${fmt(nfcs, 1)}% GDP`],
+    ["Final external balance", `${fmt(row, 1)}% GDP`]
+  ].map(([label, value]) => `
+    <div class="impact-row">
+      <span>${escapeHtml(label)}</span>
+      <strong>${escapeHtml(value)}</strong>
+    </div>
+  `).join("");
 }
 
 function barChart(target, rows, xKey, yKey) {
@@ -246,7 +323,9 @@ function table(target, columns, rows) {
 
 function renderScenario() {
   const scenario = makeScenario();
-  lineChart("balances-chart", scenario, "year", "balance_pct_gdp", "sector", sectorColors);
+  const scenarioWithAnchors = observedAnchorRows().concat(scenario);
+  lineChart("balances-chart", scenarioWithAnchors, "year", "balance_pct_gdp", "sector", sectorColors, { points: true });
+  renderImpact(scenario);
 
   const residual = Object.values(grouped(scenario, "year")).reduce((max, rows) => {
     const sum = rows.reduce((acc, row) => acc + row.balance_pct_gdp, 0);
@@ -361,11 +440,13 @@ function setupControls() {
       <input id="${id}" type="range" min="${min}" max="${max}" step="${step}">
     `;
     sliderRoot.appendChild(wrapper);
-    wrapper.querySelector("input").addEventListener("input", (event) => {
+    const updateControl = (event) => {
       controls[id] = Number(event.target.value);
       document.getElementById(`${id}-value`).textContent = `${fmt(controls[id], id === "house_price_growth" ? 2 : 1)}${suffix}`;
       renderScenario();
-    });
+    };
+    wrapper.querySelector("input").addEventListener("input", updateControl);
+    wrapper.querySelector("input").addEventListener("change", updateControl);
   });
 
   preset.addEventListener("change", (event) => setControlsFromPreset(event.target.value));
