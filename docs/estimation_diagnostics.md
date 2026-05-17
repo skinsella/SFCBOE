@@ -10,9 +10,10 @@ equation | term | estimate | std_error | r_squared | nobs | sample_start | sampl
 --- | --- | --- | --- | --- | --- | --- | ---
 household_consumption_haig_simons_proxy | ydh | 1.0021 | 0.0220 | 0.9977 | 112 | 1998 Q1 | 2025 Q4
 household_consumption_haig_simons_proxy | lag_hh_liquid_pension_net_wealth | -0.0050 | 0.0027 | 0.9977 | 112 | 1998 Q1 | 2025 Q4
-import_growth_proxy | (Intercept) | 9.8059 | 4.0410 | 0.4443 | 112 | 1998 Q1 | 2025 Q4
-import_growth_proxy | dlog_gdp | 1.6561 | 0.1896 | 0.4443 | 112 | 1998 Q1 | 2025 Q4
-import_growth_proxy | lag_import_share_gdp | -0.3446 | 0.1345 | 0.4443 | 112 | 1998 Q1 | 2025 Q4
+import_growth_proxy | (Intercept) | 9.2611 | 4.0263 | 0.4773 | 111 | 1998 Q2 | 2025 Q4
+import_growth_proxy | dlog_gdp | 1.7303 | 0.1878 | 0.4773 | 111 | 1998 Q2 | 2025 Q4
+import_growth_proxy | dlog_eer | -0.4118 | 0.1664 | 0.4773 | 111 | 1998 Q2 | 2025 Q4
+import_growth_proxy | lag_import_share_gdp | -0.3301 | 0.1337 | 0.4773 | 111 | 1998 Q2 | 2025 Q4
 business_investment_growth_proxy | (Intercept) | 1.1353 | 3.3219 | 0.1226 | 112 | 1998 Q1 | 2025 Q4
 business_investment_growth_proxy | dlog_gdp | 1.2696 | 0.3311 | 0.1226 | 112 | 1998 Q1 | 2025 Q4
 business_investment_growth_proxy | lag_nfc_loan_to_gdp | -0.0723 | 0.1485 | 0.1226 | 112 | 1998 Q1 | 2025 Q4
@@ -42,5 +43,5 @@ avg_nfc_distributed_income_to_gdp | 0.0895 | 1998 Q1 | 2025 Q4
 ## Interpretation Notes
 
 - The consumption equation is closest to the paper's Haig-Simons specification, but the wealth term currently excludes housing wealth.
-- The imports equation omits the exchange-rate term until the Bank of England effective exchange-rate series is added.
+- The imports equation now includes the Bank of England sterling effective exchange-rate index.
 - The credit equations are diagnostic starter fits; they are useful for teaching scenario sensitivities, not yet a complete replication of the financial block.

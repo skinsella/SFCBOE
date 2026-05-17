@@ -12,6 +12,7 @@ if (!file.exists(ukea_path)) {
 }
 
 input_map <- read_csv(map_path, show_col_types = FALSE)
+boe_quarterly_path <- file.path("data", "processed", "boe_rates_quarterly_wide.csv")
 
 source_map <- input_map |>
   filter(role == "source") |>
@@ -30,6 +31,12 @@ source_data <- read_ukea_series(ukea_path, source_map) |>
 wide <- source_data |>
   select(period, year, quarter, mnemonic, value) |>
   pivot_wider(names_from = mnemonic, values_from = value)
+
+if (file.exists(boe_quarterly_path)) {
+  boe_quarterly <- read_csv(boe_quarterly_path, show_col_types = FALSE)
+  wide <- wide |>
+    left_join(boe_quarterly, by = c("period", "year", "quarter"))
+}
 
 model_inputs <- wide |>
   mutate(

@@ -8,7 +8,7 @@
 
 <meta name="author" content="Stephen Kinsella">
 <meta name="author" content="Reproduction and update in progress">
-<meta name="dcterms.date" content="2026-05-16">
+<meta name="dcterms.date" content="2026-05-17">
 
 <title>A Dynamic Model of Financial Balances for the United Kingdom: Updated Replication</title>
 <style>
@@ -93,7 +93,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#current-data-vintage" id="toc-current-data-vintage" class="nav-link" data-scroll-target="#current-data-vintage"><span class="header-section-number">4</span> Current Data Vintage</a></li>
   <li><a href="#updated-model-inputs" id="toc-updated-model-inputs" class="nav-link" data-scroll-target="#updated-model-inputs"><span class="header-section-number">5</span> Updated Model Inputs</a></li>
   <li><a href="#first-pass-equation-estimates" id="toc-first-pass-equation-estimates" class="nav-link" data-scroll-target="#first-pass-equation-estimates"><span class="header-section-number">6</span> First-Pass Equation Estimates</a></li>
-  <li><a href="#next-replication-tasks" id="toc-next-replication-tasks" class="nav-link" data-scroll-target="#next-replication-tasks"><span class="header-section-number">7</span> Next Replication Tasks</a></li>
+  <li><a href="#bank-of-england-rate-inputs" id="toc-bank-of-england-rate-inputs" class="nav-link" data-scroll-target="#bank-of-england-rate-inputs"><span class="header-section-number">7</span> Bank of England Rate Inputs</a></li>
+  <li><a href="#next-replication-tasks" id="toc-next-replication-tasks" class="nav-link" data-scroll-target="#next-replication-tasks"><span class="header-section-number">8</span> Next Replication Tasks</a></li>
   </ul>
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="../index.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
 </div>
@@ -119,7 +120,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">May 16, 2026</p>
+      <p class="date">May 17, 2026</p>
     </div>
   </div>
   
@@ -213,30 +214,55 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    dplyr<span class="sc">::</span><span class="fu">across</span>(<span class="fu">c</span>(estimate, std_error, r_squared), \(x) <span class="fu">round</span>(x, <span class="dv">4</span>))</span>
 <span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code># A tibble: 16 × 8
+<pre><code># A tibble: 17 × 8
    equation     term  estimate std_error r_squared  nobs sample_start sample_end
    &lt;chr&gt;        &lt;chr&gt;    &lt;dbl&gt;     &lt;dbl&gt;     &lt;dbl&gt; &lt;dbl&gt; &lt;chr&gt;        &lt;chr&gt;     
  1 household_c… ydh     1.00      0.022     0.998    112 1998 Q1      2025 Q4   
  2 household_c… lag_…  -0.005     0.0027    0.998    112 1998 Q1      2025 Q4   
- 3 import_grow… (Int…   9.81      4.04      0.444    112 1998 Q1      2025 Q4   
- 4 import_grow… dlog…   1.66      0.190     0.444    112 1998 Q1      2025 Q4   
- 5 import_grow… lag_…  -0.345     0.134     0.444    112 1998 Q1      2025 Q4   
- 6 business_in… (Int…   1.14      3.32      0.123    112 1998 Q1      2025 Q4   
- 7 business_in… dlog…   1.27      0.331     0.123    112 1998 Q1      2025 Q4   
- 8 business_in… lag_…  -0.0723    0.148     0.123    112 1998 Q1      2025 Q4   
- 9 mortgage_gr… (Int…   2.50      0.296     0.853    112 1998 Q1      2025 Q4   
-10 mortgage_gr… dlog…   0.0526    0.0202    0.853    112 1998 Q1      2025 Q4   
-11 mortgage_gr… lag_…  -0.015     0.003     0.853    112 1998 Q1      2025 Q4   
-12 mortgage_gr… delt…   0.855     0.0393    0.853    112 1998 Q1      2025 Q4   
-13 nfc_mfi_loa… (Int…   2.16      1.12      0.0224   112 1998 Q1      2025 Q4   
-14 nfc_mfi_loa… dlog…  -0.0235    0.0324    0.0224   112 1998 Q1      2025 Q4   
-15 nfc_mfi_loa… dlog…  -0.0747    0.119     0.0224   112 1998 Q1      2025 Q4   
-16 nfc_mfi_loa… lag_…  -0.0564    0.0502    0.0224   112 1998 Q1      2025 Q4   </code></pre>
+ 3 import_grow… (Int…   9.26      4.03      0.477    111 1998 Q2      2025 Q4   
+ 4 import_grow… dlog…   1.73      0.188     0.477    111 1998 Q2      2025 Q4   
+ 5 import_grow… dlog…  -0.412     0.166     0.477    111 1998 Q2      2025 Q4   
+ 6 import_grow… lag_…  -0.330     0.134     0.477    111 1998 Q2      2025 Q4   
+ 7 business_in… (Int…   1.14      3.32      0.123    112 1998 Q1      2025 Q4   
+ 8 business_in… dlog…   1.27      0.331     0.123    112 1998 Q1      2025 Q4   
+ 9 business_in… lag_…  -0.0723    0.148     0.123    112 1998 Q1      2025 Q4   
+10 mortgage_gr… (Int…   2.50      0.296     0.853    112 1998 Q1      2025 Q4   
+11 mortgage_gr… dlog…   0.0526    0.0202    0.853    112 1998 Q1      2025 Q4   
+12 mortgage_gr… lag_…  -0.015     0.003     0.853    112 1998 Q1      2025 Q4   
+13 mortgage_gr… delt…   0.855     0.0393    0.853    112 1998 Q1      2025 Q4   
+14 nfc_mfi_loa… (Int…   2.16      1.12      0.0224   112 1998 Q1      2025 Q4   
+15 nfc_mfi_loa… dlog…  -0.0235    0.0324    0.0224   112 1998 Q1      2025 Q4   
+16 nfc_mfi_loa… dlog…  -0.0747    0.119     0.0224   112 1998 Q1      2025 Q4   
+17 nfc_mfi_loa… lag_…  -0.0564    0.0502    0.0224   112 1998 Q1      2025 Q4   </code></pre>
 </div>
 </div>
 </section>
-<section id="next-replication-tasks" class="level2" data-number="7">
-<h2 data-number="7" class="anchored" data-anchor-id="next-replication-tasks"><span class="header-section-number">7</span> Next Replication Tasks</h2>
+<section id="bank-of-england-rate-inputs" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="bank-of-england-rate-inputs"><span class="header-section-number">7</span> Bank of England Rate Inputs</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>readr<span class="sc">::</span><span class="fu">read_csv</span>(<span class="st">"../data/processed/model_inputs_wide.csv"</span>, <span class="at">show_col_types =</span> <span class="cn">FALSE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">slice_tail</span>(<span class="at">n =</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">transmute</span>(</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    period,</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">bank_rate_pct =</span> <span class="fu">round</span>(rga, <span class="dv">2</span>),</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">sterling_eri =</span> <span class="fu">round</span>(eer, <span class="dv">1</span>),</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">household_deposit_rate_pct =</span> <span class="fu">round</span>(i_dephh, <span class="dv">2</span>),</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">household_mortgage_rate_pct =</span> <span class="fu">round</span>(i_mort, <span class="dv">2</span>),</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">nfc_deposit_rate_pct =</span> <span class="fu">round</span>(i_depnfc, <span class="dv">2</span>),</span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">nfc_loan_rate_pct =</span> <span class="fu">round</span>(i_loannfc, <span class="dv">2</span>)</span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 1 × 7
+  period  bank_rate_pct sterling_eri household_deposit_rate_pct
+  &lt;chr&gt;           &lt;dbl&gt;        &lt;dbl&gt;                      &lt;dbl&gt;
+1 2025 Q4          3.97         84.1                       2.21
+# ℹ 3 more variables: household_mortgage_rate_pct &lt;dbl&gt;,
+#   nfc_deposit_rate_pct &lt;dbl&gt;, nfc_loan_rate_pct &lt;dbl&gt;</code></pre>
+</div>
+</div>
+</section>
+<section id="next-replication-tasks" class="level2" data-number="8">
+<h2 data-number="8" class="anchored" data-anchor-id="next-replication-tasks"><span class="header-section-number">8</span> Next Replication Tasks</h2>
 <ul>
 <li>Complete the CDID mapping for every Annex Table E mnemonic.</li>
 <li>Replace unavailable Datastream series with documented public equivalents or locally supplied licensed series.</li>

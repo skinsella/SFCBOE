@@ -37,6 +37,8 @@ The app now also exposes:
 - Household deposits, mortgages, pension wealth and mortgage debt to income.
 - NFC deposits and MFI loan stocks.
 - General government debt securities.
+- Bank Rate, sterling effective exchange-rate index, household deposit and
+  mortgage rates, and NFC deposit and loan rates.
 - First-pass estimated parameters from the currently mapped ONS variables.
 - Calibrated constants for tax, pension contributions, debt-to-income, NFC
   loans-to-GDP and import shares.

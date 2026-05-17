@@ -1,0 +1,8 @@
+mnemonic,code,description,frequency,status,notes
+rga,IUDBEDR,Official Bank Rate,daily,identified,Annual percent; converted to quarterly average and quarterly decimal in model inputs
+eer,XUMABK67,Monthly average sterling effective exchange rate index Jan 2005 equals 100,monthly,identified,Used in import and rest-of-world blocks
+i_dephh_legacy,IUMTHAK,Household instant access deposit rate legacy series,monthly,identified,Annual percent proxy for household deposit rate through 2012
+i_dephh_modern,IUMB6VJ,Quoted household instant access deposit rate including unconditional bonuses,monthly,identified,Annual percent proxy for household deposit rate from newer quoted-rate population
+i_mort,IUMBV34,Quoted 2 year 75 percent LTV fixed mortgage rate to households,monthly,identified,Annual percent proxy for household mortgage rate
+i_depnfc,CFMHSCU,PNFC time-deposit effective interest rate,monthly,identified,Annual percent proxy for NFC deposit rate
+i_loannfc,CFMBJ76,PNFC other-loans fixed-rate effective interest rate,monthly,identified,Annual percent proxy for NFC loan rate

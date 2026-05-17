@@ -27,8 +27,8 @@ fit_specs <- list(
   ),
   list(
     equation = "import_growth_proxy",
-    formula = dlog_imports ~ dlog_gdp + lag_import_share_gdp,
-    notes = "Proxy for paper equation (22): exchange-rate term is not yet mapped, so import growth responds to output growth and the lagged import share."
+    formula = dlog_imports ~ dlog_gdp + dlog_eer + lag_import_share_gdp,
+    notes = "Proxy for paper equation (22): import growth responds to output growth, sterling effective exchange-rate growth and the lagged import share."
   ),
   list(
     equation = "business_investment_growth_proxy",
@@ -146,7 +146,7 @@ diagnostic_lines <- c(
   "## Interpretation Notes",
   "",
   "- The consumption equation is closest to the paper's Haig-Simons specification, but the wealth term currently excludes housing wealth.",
-  "- The imports equation omits the exchange-rate term until the Bank of England effective exchange-rate series is added.",
+  "- The imports equation now includes the Bank of England sterling effective exchange-rate index.",
   "- The credit equations are diagnostic starter fits; they are useful for teaching scenario sensitivities, not yet a complete replication of the financial block."
 )
 

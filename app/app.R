@@ -78,6 +78,12 @@ ui <- fluidPage(
           tableOutput("stock_table")
         ),
         tabPanel(
+          "Rates",
+          plotOutput("rates_plot", height = 420),
+          h2("Latest Rate Anchors"),
+          tableOutput("rates_table")
+        ),
+        tabPanel(
           "Estimates",
           h2("Behavioural Equation Proxies"),
           tableOutput("estimates_table"),
@@ -289,6 +295,51 @@ server <- function(input, output, session) {
         `Government debt securities (£bn)` = round(govt_debt_liab / 1000, 1)
       )
   }, striped = TRUE, bordered = TRUE)
+
+  output$rates_plot <- renderPlot({
+    rates <- model_inputs() |>
+      filter(year >= 1998) |>
+      mutate(date = as.Date(sprintf("%s-%02d-15", year, (quarter - 1) * 3 + 2))) |>
+      select(date, rga, i_dephh, i_mort, i_depnfc, i_loannfc) |>
+      pivot_longer(-date, names_to = "series", values_to = "value") |>
+      mutate(
+        series = recode(
+          series,
+          rga = "Bank Rate",
+          i_dephh = "Household deposits",
+          i_mort = "Household mortgages",
+          i_depnfc = "NFC deposits",
+          i_loannfc = "NFC loans"
+        )
+      )
+
+    ggplot(rates, aes(date, value, colour = series)) +
+      geom_line(linewidth = 0.8, na.rm = TRUE) +
+      scale_colour_manual(values = c(
+        "Bank Rate" = "#4869a6",
+        "Household deposits" = "#2f6f73",
+        "Household mortgages" = "#8f4f2b",
+        "NFC deposits" = "#4f7f52",
+        "NFC loans" = "#6a5a8c"
+      )) +
+      labs(x = NULL, y = "Annual rate (%)", colour = NULL) +
+      theme_minimal(base_size = 13) +
+      theme(legend.position = "bottom")
+  })
+
+  output$rates_table <- renderTable({
+    model_inputs() |>
+      slice_tail(n = 1) |>
+      transmute(
+        Period = period,
+        `Bank Rate (%)` = round(rga, 2),
+        `Sterling ERI` = round(eer, 1),
+        `Household deposit rate (%)` = round(i_dephh, 2),
+        `Mortgage rate (%)` = round(i_mort, 2),
+        `NFC deposit rate (%)` = round(i_depnfc, 2),
+        `NFC loan rate (%)` = round(i_loannfc, 2)
+      )
+  }, striped = TRUE, bordered = TRUE, digits = 3)
 
   output$estimates_table <- renderTable({
     estimates() |>

@@ -42,6 +42,8 @@ December 2025 edition, released 31 March 2026. The next scheduled release is
 - Household net social contributions as a provisional pension-contribution
   proxy.
 - NFC distributed income of corporations as a provisional dividend proxy.
+- Bank of England Bank Rate, sterling effective exchange rate index, household
+  deposit and mortgage rates, and PNFC deposit and loan rates.
 
 ## Equations To Implement Next
 

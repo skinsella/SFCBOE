@@ -47,16 +47,16 @@ numhouse,Number of owner occupied houses in UK,ONS housing market statistics,,pe
 housetrans,Total housing transactions,HMRC/CML,,pending,
 LTV,Ratio of new mortgage lending to housing transaction value,Bank of England/CML/HMRC,,pending,
 mortrep,Total mortgage repayments,Bank of England,,pending,
-i_dephh,Interest rate on household deposits,Bank of England,,pending,
-i_depnfc,Effective interest rate on NFC deposits,Bank of England,,pending,
-i_mort,Interest rate on household mortgages,Bank of England,,pending,
-i_loannfc,Interest rate on loans to NFCs,Bank of England,,pending,
-rga,Bank Rate annualised,Bank of England,,pending,
+i_dephh,Interest rate on household deposits,Bank of England,CDIDs IUMTHAK and IUMB6VJ in Bank of England database,identified,Spliced proxy using legacy instant-access deposits through 2012 and modern quoted household instant-access deposits thereafter
+i_depnfc,Effective interest rate on NFC deposits,Bank of England,CDID CFMHSCU in Bank of England database,identified,PNFC time-deposit effective interest rate
+i_mort,Interest rate on household mortgages,Bank of England,CDID IUMBV34 in Bank of England database,identified,Quoted 2 year 75 percent LTV fixed mortgage rate
+i_loannfc,Interest rate on loans to NFCs,Bank of England,CDID CFMBJ76 in Bank of England database,identified,PNFC other-loans fixed-rate effective interest rate; starts in 2004
+rga,Bank Rate annualised,Bank of England,CDID IUDBEDR in Bank of England database,identified,Official Bank Rate annual percent
 i_dbank,Quarterly interest rate on bank bonds,Bank of England/market data,,pending,
 i_dgovt,Quarterly interest rate on government bonds,ONS/Bank of England/market data,,pending,
 i_drow,Quarterly interest rate on ROW bonds,Datastream/market replacement,,pending,
 p_drow,ROW bond price index in foreign currency terms,Datastream/market replacement,,pending,
 p_erow,ROW equity price index in foreign currency terms,Datastream/market replacement,,pending,
-eer,Sterling exchange rate indexed to Jan 2005,Bank of England,,pending,
+eer,Sterling exchange rate indexed to Jan 2005,Bank of England,CDID XUMABK67 in Bank of England database,identified,Monthly average sterling effective exchange-rate index
 DTI,Household mortgage debt to disposable income ratio process,derived,,pending,
 woffnfc,Write-offs on NFC lending,Bank of England,,pending,

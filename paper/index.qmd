@@ -75,6 +75,22 @@ readr::read_csv("../data/processed/estimated_parameters.csv", show_col_types = F
   )
 ```
 
+## Bank of England Rate Inputs
+
+```{r}
+readr::read_csv("../data/processed/model_inputs_wide.csv", show_col_types = FALSE) |>
+  dplyr::slice_tail(n = 1) |>
+  dplyr::transmute(
+    period,
+    bank_rate_pct = round(rga, 2),
+    sterling_eri = round(eer, 1),
+    household_deposit_rate_pct = round(i_dephh, 2),
+    household_mortgage_rate_pct = round(i_mort, 2),
+    nfc_deposit_rate_pct = round(i_depnfc, 2),
+    nfc_loan_rate_pct = round(i_loannfc, 2)
+  )
+```
+
 ## Next Replication Tasks
 
 - Complete the CDID mapping for every Annex Table E mnemonic.
