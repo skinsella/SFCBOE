@@ -38,6 +38,7 @@ source("scripts/build_boe_inputs.R")
 source("scripts/build_housing_inputs.R")
 source("scripts/build_model_inputs.R")
 source("scripts/estimate_model_equations.R")
+source("scripts/build_static_web.R")
 ```
 
 The full 60-variable data map is being rebuilt from Annex Table E of the paper.
@@ -68,4 +69,19 @@ and sector financial net worth.
 - `data/processed/`: derived model-ready data.
 - `paper/`: Quarto paper draft and references.
 - `app/`: Shiny teaching interface.
+- `web/`: static browser-based scenario lab for embedding or GitHub Pages.
 - `docs/`: notes extracted from the 2016 paper and implementation plan.
+
+## Teaching Apps
+
+The Shiny version can be run locally with:
+
+```r
+shiny::runApp("app", host = "127.0.0.1", port = 3842)
+```
+
+The static version is in `web/index.html` and uses the generated data bundle
+`web/scenario-data.js`. It can be hosted as a normal static site, embedded in an
+existing page on `www.stephenkinsella.net`, or published through GitHub Pages.
+The included GitHub Actions workflow publishes the `web/` directory when Pages
+is configured for this repository.

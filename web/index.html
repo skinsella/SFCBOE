@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>UK Financial Balances Scenario Lab</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <h1>UK Financial Balances Scenario Lab</h1>
+          <p id="vintage-line">Loading data...</p>
+        </div>
+        <div class="top-actions">
+          <button class="text-button" id="reset-button" type="button">Reset</button>
+          <button class="text-button" id="download-button" type="button">CSV</button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="controls-panel" aria-label="Scenario controls">
+          <label class="field">
+            <span>Scenario</span>
+            <select id="preset"></select>
+          </label>
+          <div id="sliders" class="sliders"></div>
+        </aside>
+
+        <section class="analysis-panel">
+          <nav class="tabs" aria-label="Views">
+            <button class="tab is-active" data-view="balances" type="button">Balances</button>
+            <button class="tab" data-view="history" type="button">History</button>
+            <button class="tab" data-view="gdp" type="button">GDP</button>
+            <button class="tab" data-view="rates" type="button">Rates</button>
+            <button class="tab" data-view="housing" type="button">Housing</button>
+            <button class="tab" data-view="table" type="button">Table</button>
+          </nav>
+
+          <div class="view is-active" id="view-balances">
+            <div id="balances-chart" class="chart" role="img" aria-label="Projected sectoral balances"></div>
+            <div class="identity" id="identity-check"></div>
+          </div>
+
+          <div class="view" id="view-history">
+            <div id="history-chart" class="chart" role="img" aria-label="Historical sectoral balances"></div>
+            <div class="table-wrap">
+              <table id="latest-table"></table>
+            </div>
+          </div>
+
+          <div class="view" id="view-gdp">
+            <div id="gdp-chart" class="chart small-chart" role="img" aria-label="Projected nominal GDP"></div>
+            <div class="table-wrap">
+              <table id="gdp-table"></table>
+            </div>
+          </div>
+
+          <div class="view" id="view-rates">
+            <div id="rates-chart" class="chart" role="img" aria-label="Bank and market rates"></div>
+            <div class="table-wrap">
+              <table id="rates-table"></table>
+            </div>
+          </div>
+
+          <div class="view" id="view-housing">
+            <div id="housing-chart" class="chart" role="img" aria-label="Housing market series"></div>
+            <div class="table-wrap">
+              <table id="housing-table"></table>
+            </div>
+          </div>
+
+          <div class="view" id="view-table">
+            <div class="table-wrap">
+              <table id="scenario-table"></table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="scenario-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
