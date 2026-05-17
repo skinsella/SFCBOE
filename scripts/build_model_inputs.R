@@ -35,13 +35,32 @@ model_inputs <- wide |>
   mutate(
     ccp = hh_fce + npish_fce,
     gonscp = gov_fce + gov_gfcf,
+    annualised_gdp = 4 * gdpcp,
+    ydh_4q = ydh + lag(ydh, 1) + lag(ydh, 2) + lag(ydh, 3),
+    hh_liquid_pension_net_wealth = dephh + penswlth - mort,
     import_share_gdp = 100 * mcp / gdpcp,
     export_share_gdp = 100 * xcp / gdpcp,
     consumption_share_gdp = 100 * ccp / gdpcp,
     government_share_gdp = 100 * gonscp / gdpcp,
     investment_share_gdp = 100 * ikcp / gdpcp,
     wage_share_gdp = 100 * wages / gdpcp,
-    household_tax_rate_wages = 100 * taxhh / wages
+    household_tax_rate_wages = 100 * taxhh / wages,
+    pension_contribution_rate_ydh = 100 * penscont / ydh,
+    nfc_distributed_income_to_gdp = 100 * divnfc / gdpcp,
+    hh_debt_to_income = 100 * mort / ydh_4q,
+    hh_deposits_to_gdp = 100 * dephh / annualised_gdp,
+    hh_pension_wealth_to_gdp = 100 * penswlth / annualised_gdp,
+    hh_mortgages_to_gdp = 100 * mort / annualised_gdp,
+    nfc_loan_to_gdp = 100 * loannfc / annualised_gdp,
+    nfc_total_loans_to_gdp = 100 * nfc_loans_total / annualised_gdp,
+    nfc_deposits_to_gdp = 100 * depnfc / annualised_gdp,
+    dlog_gdp = 100 * (log(gdpcp) - log(lag(gdpcp))),
+    dlog_consumption = 100 * (log(ccp) - log(lag(ccp))),
+    dlog_imports = 100 * (log(mcp) - log(lag(mcp))),
+    dlog_exports = 100 * (log(xcp) - log(lag(xcp))),
+    dlog_business_investment = 100 * (log(ikcp) - log(lag(ikcp))),
+    dlog_mortgages = 100 * (log(mort) - log(lag(mort))),
+    dlog_nfc_loans = 100 * (log(loannfc) - log(lag(loannfc)))
   ) |>
   arrange(year, quarter)
 
@@ -54,9 +73,9 @@ latest <- model_inputs |>
   select(
     period, gdpcp, ccp, gonscp, ikcp, ihcp, xcp, mcp, wages,
     consumption_share_gdp, government_share_gdp, investment_share_gdp,
-    wage_share_gdp, household_tax_rate_wages
+    wage_share_gdp, household_tax_rate_wages, dephh, mort, penswlth,
+    hh_debt_to_income, nfc_loan_to_gdp
   )
 
 print(latest)
 message("Wrote model input starter data through ", latest$period)
-

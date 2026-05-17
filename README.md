@@ -35,17 +35,26 @@ source("scripts/download_sources.R")
 source("scripts/build_ons_index.R")
 source("scripts/build_sector_balances.R")
 source("scripts/build_model_inputs.R")
+source("scripts/estimate_model_equations.R")
 ```
 
 The full 60-variable data map is being rebuilt from Annex Table E of the paper.
 `data/source_registry.csv` records each model mnemonic, description, source, and
-current retrieval status. The current sector-balance layer writes:
+current retrieval status. The current reproducible layer writes:
 
 - `data/processed/sector_balances_history.csv`
 - `data/processed/sector_balances_identity_check.csv`
 - `docs/sectoral_balances_history.png`
 - `data/processed/model_inputs_long.csv`
 - `data/processed/model_inputs_wide.csv`
+- `data/processed/estimated_parameters.csv`
+- `data/processed/calibrated_constants.csv`
+- `docs/estimation_diagnostics.md`
+
+The model-input build now includes headline household and NFC balance-sheet
+stocks from the ONS UK Economic Accounts, including household deposits,
+household mortgages, household pension entitlements, NFC deposits, NFC loans,
+and sector financial net worth.
 
 ## Project Layout
 

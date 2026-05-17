@@ -11,7 +11,7 @@ if (!file.exists(source_path)) {
 }
 
 extract_sheet_index <- function(sheet) {
-  raw <- suppressWarnings(read_excel(source_path, sheet = sheet, col_names = FALSE))
+  raw <- suppressWarnings(read_excel(source_path, sheet = sheet, col_names = FALSE, .name_repair = "minimal"))
   if (nrow(raw) < 8 || ncol(raw) < 2) {
     return(tibble())
   }
@@ -60,4 +60,3 @@ dir.create("data/processed", recursive = TRUE, showWarnings = FALSE)
 write_csv(ons_index, file.path("data/processed", "ons_ukea_series_index.csv"))
 
 message("Indexed ", nrow(ons_index), " UKEA CDID entries.")
-

@@ -30,6 +30,17 @@ Households + Non-financial companies + Government + Banks + ICPFs
 - House price growth
 - External balance shock
 
+## Data and Estimates
+
+The app now also exposes:
+
+- Household deposits, mortgages, pension wealth and mortgage debt to income.
+- NFC deposits and MFI loan stocks.
+- General government debt securities.
+- First-pass estimated parameters from the currently mapped ONS variables.
+- Calibrated constants for tax, pension contributions, debt-to-income, NFC
+  loans-to-GDP and import shares.
+
 The OFIs/residual line is currently the model-closing sector in the teaching app.
 That mirrors the paper's treatment of OFIs as an accounting residual while we
 complete the full estimated model blocks.

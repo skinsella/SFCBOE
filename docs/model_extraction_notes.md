@@ -31,6 +31,18 @@ December 2025 edition, released 31 March 2026. The next scheduled release is
 - Import growth equation.
 - Stock-flow net-lending check.
 
+## ONS Variables Mapped in the Current Pass
+
+- Household deposits (`dephh`), mortgages (`mort`), pension entitlements
+  (`penswlth`) and financial net worth.
+- NFC deposits, MFI loan liabilities, total loan liabilities, debt securities,
+  equity liabilities and financial net worth.
+- Bank, ICPF and general government financial net worth.
+- General government debt securities liabilities.
+- Household net social contributions as a provisional pension-contribution
+  proxy.
+- NFC distributed income of corporations as a provisional dividend proxy.
+
 ## Equations To Implement Next
 
 - Housing market and mortgage repayment block.
@@ -41,4 +53,3 @@ December 2025 edition, released 31 March 2026. The next scheduled release is
 - Bank balance sheet, dividend/equity, capital-ratio and loan-rate block.
 - Rest-of-world portfolio and exchange-rate closure.
 - Central bank balance sheet and nominal GDP rule.
-

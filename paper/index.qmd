@@ -49,10 +49,37 @@ readr::read_csv("../data/processed/sector_balances_history.csv", show_col_types 
 knitr::include_graphics("../docs/sectoral_balances_history.png")
 ```
 
+## Updated Model Inputs
+
+```{r}
+readr::read_csv("../data/processed/model_inputs_wide.csv", show_col_types = FALSE) |>
+  dplyr::slice_tail(n = 1) |>
+  dplyr::transmute(
+    period,
+    household_deposits_gbp_bn = round(dephh / 1000, 1),
+    household_mortgages_gbp_bn = round(mort / 1000, 1),
+    pension_entitlements_gbp_bn = round(penswlth / 1000, 1),
+    household_debt_to_income_pct = round(hh_debt_to_income, 1),
+    nfc_mfi_loans_gbp_bn = round(loannfc / 1000, 1),
+    nfc_mfi_loans_to_gdp_pct = round(nfc_loan_to_gdp, 1)
+  )
+```
+
+## First-Pass Equation Estimates
+
+```{r}
+readr::read_csv("../data/processed/estimated_parameters.csv", show_col_types = FALSE) |>
+  dplyr::select(equation, term, estimate, std_error, r_squared, nobs, sample_start, sample_end) |>
+  dplyr::mutate(
+    dplyr::across(c(estimate, std_error, r_squared), \(x) round(x, 4))
+  )
+```
+
 ## Next Replication Tasks
 
 - Complete the CDID mapping for every Annex Table E mnemonic.
 - Replace unavailable Datastream series with documented public equivalents or
   locally supplied licensed series.
-- Re-estimate behavioural equations and compare against Table C.
+- Add Bank of England interest-rate, exchange-rate, and housing-transaction data.
+- Re-estimate the full behavioural system and compare against Table C.
 - Reproduce the baseline forecast and five scenarios.

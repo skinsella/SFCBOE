@@ -1,0 +1,10 @@
+constant,value,sample_start,sample_end,notes
+theta_h_tax_wages,0.25265943806306346,1998 Q1,2025 Q4,"Calculated from updated ONS UKEA model inputs, 1998 Q1 onward."
+rho_pension_contrib_ydh,0.23896002827460622,1998 Q1,2025 Q4,"Calculated from updated ONS UKEA model inputs, 1998 Q1 onward."
+avg_household_debt_to_income,0.9794403630928085,1998 Q1,2025 Q4,"Calculated from updated ONS UKEA model inputs, 1998 Q1 onward."
+latest_household_debt_to_income,0.8567514057419424,1998 Q1,2025 Q4,"Calculated from updated ONS UKEA model inputs, 1998 Q1 onward."
+avg_nfc_mfi_loans_to_gdp,0.21618597475518112,1998 Q1,2025 Q4,"Calculated from updated ONS UKEA model inputs, 1998 Q1 onward."
+latest_nfc_mfi_loans_to_gdp,0.16050339221668586,1998 Q1,2025 Q4,"Calculated from updated ONS UKEA model inputs, 1998 Q1 onward."
+avg_import_share,0.2982725058521865,1998 Q1,2025 Q4,"Calculated from updated ONS UKEA model inputs, 1998 Q1 onward."
+latest_import_share,0.32446074869257635,1998 Q1,2025 Q4,"Calculated from updated ONS UKEA model inputs, 1998 Q1 onward."
+avg_nfc_distributed_income_to_gdp,0.08949941326253752,1998 Q1,2025 Q4,"Calculated from updated ONS UKEA model inputs, 1998 Q1 onward."

@@ -17,4 +17,25 @@ transhh,Social benefits received by households,QWML,6.1.4,source,provisional,Pro
 transnfc,NFC investment grants received,FCCO,3.1.7,source,provisional,Proxy for government transfers to firms; needs refinement
 ydh,Household gross disposable income,QWND,6.1.4,source,identified,HH+NPISH gross disposable income
 gross_saving_hh,Household gross saving,NSSH,6.1.7,source,identified,HH+NPISH gross saving
-
+penscont,Household net social contributions,QWMY,6.1.4,source,provisional,HH+NPISH uses of net social contributions D.61; proxy for pension contributions in the paper
+divnfc,NFC distributed income of corporations,NVCS,3.1.3,source,provisional,NFC uses of distributed income of corporations D.42; proxy for dividend payments
+dephh,Stock of household deposits,NNMP,6.1.11,source,identified,HH+NPISH currency and deposits asset stock AF.2
+depnfc,NFC deposits,NNZF,3.1.11,source,identified,NFC currency and deposits asset stock AF.2
+mort,Stock of household mortgages,NNRP,6.1.11,source,identified,HH+NPISH loans secured on dwellings liability stock AF.422
+penswlth,Household pension entitlements,M9SL,6.1.11,source,identified,HH+NPISH pension entitlement asset stock AF.63
+hh_fin_net_worth,Household financial net worth,NZEA,6.1.11,source,identified,HH+NPISH financial net worth BF.90
+nfc_fin_net_worth,NFC financial net worth,NYOM,3.1.11,source,identified,NFC financial net worth BF.90
+bank_fin_net_worth,Bank financial net worth,NYOL,4.2.11,source,identified,Monetary financial institutions financial net worth BF.90
+icpf_fin_net_worth,ICPF financial net worth,NYOI,4.4.11,source,identified,Insurance corporations and pension funds financial net worth BF.90
+govt_fin_net_worth,General government financial net worth,NYOG,5.1.11,source,identified,General government financial net worth BF.90
+loannfc,Bank lending to NFCs,NOPK,3.1.11,source,provisional,NFC short-term loan liabilities to UK monetary financial institutions AF.41N1
+nfc_loans_total,NFC total loan liabilities,NOPI,3.1.11,source,identified,NFC total loan liabilities AF.4
+nfc_debt_liab,NFC debt securities liabilities,NOOG,3.1.11,source,identified,NFC debt securities liability stock AF.3
+nfc_equity_liab,NFC equity and fund share liabilities,NOQA,3.1.11,source,identified,NFC equity and investment fund share liabilities AF.5
+bank_deposit_liab,Bank deposit liabilities,NNWB,4.2.11,source,identified,MFI currency and deposits liability stock AF.2
+bank_debt_liab,Bank debt securities liabilities,NNWK,4.2.11,source,identified,MFI debt securities liability stock AF.3
+bank_equity_liab,Bank equity and fund share liabilities,NNYE,4.2.11,source,identified,MFI equity and investment fund share liabilities AF.5
+govt_debt_liab,General government debt securities liabilities,NLZG,5.1.11,source,identified,General government debt securities liability stock AF.3
+hh_liquid_pension_net_wealth,Household deposits plus pension wealth less mortgages,NA,derived,derived,identified,dephh + penswlth - mort; excludes housing wealth
+hh_debt_to_income,Household mortgage debt to disposable income,NA,derived,derived,identified,100 * mort / four-quarter household disposable income
+nfc_loan_to_gdp,NFC MFI loan stock to annualised GDP,NA,derived,derived,identified,100 * loannfc / annualised quarterly GDP

@@ -6,7 +6,7 @@ library(readr)
 library(stringr)
 
 read_ukea_cdid <- function(path, sheet, cdid) {
-  raw <- suppressWarnings(read_excel(path, sheet = sheet, col_names = FALSE))
+  raw <- suppressWarnings(read_excel(path, sheet = sheet, col_names = FALSE, .name_repair = "minimal"))
   values <- as.data.frame(raw, stringsAsFactors = FALSE)
   code_rows <- which(apply(values, 1, function(row) {
     any(str_detect(row, "^Dataset( identifier)?"), na.rm = TRUE)

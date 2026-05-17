@@ -7,6 +7,9 @@ library(tidyr)
 source(file.path("..", "R", "scenarios.R"))
 
 data_path <- file.path("..", "data", "processed", "sector_balances_history.csv")
+model_inputs_path <- file.path("..", "data", "processed", "model_inputs_wide.csv")
+estimates_path <- file.path("..", "data", "processed", "estimated_parameters.csv")
+constants_path <- file.path("..", "data", "processed", "calibrated_constants.csv")
 
 scenario_choices <- setNames(names(scenario_presets), vapply(scenario_presets, `[[`, character(1), "label"))
 
@@ -69,6 +72,19 @@ ui <- fluidPage(
           tableOutput("gdp_table")
         ),
         tabPanel(
+          "Stocks",
+          plotOutput("stocks_plot", height = 420),
+          h2("Latest Stock Anchors"),
+          tableOutput("stock_table")
+        ),
+        tabPanel(
+          "Estimates",
+          h2("Behavioural Equation Proxies"),
+          tableOutput("estimates_table"),
+          h2("Calibrated Constants"),
+          tableOutput("constants_table")
+        ),
+        tabPanel(
           "Table",
           tableOutput("scenario_table")
         )
@@ -93,6 +109,21 @@ server <- function(input, output, session) {
   balances <- reactive({
     req(file.exists(data_path))
     read_csv(data_path, show_col_types = FALSE)
+  })
+
+  model_inputs <- reactive({
+    req(file.exists(model_inputs_path))
+    read_csv(model_inputs_path, show_col_types = FALSE)
+  })
+
+  estimates <- reactive({
+    req(file.exists(estimates_path))
+    read_csv(estimates_path, show_col_types = FALSE)
+  })
+
+  constants <- reactive({
+    req(file.exists(constants_path))
+    read_csv(constants_path, show_col_types = FALSE)
   })
 
   controls <- reactive({
@@ -210,6 +241,75 @@ server <- function(input, output, session) {
       mutate(`Nominal GDP (£bn)` = round(nominal_gdp_mn / 1000, 1)) |>
       select(Year = year, `Nominal GDP (£bn)`)
   }, striped = TRUE, bordered = TRUE)
+
+  output$stocks_plot <- renderPlot({
+    stocks <- model_inputs() |>
+      filter(year >= 1998) |>
+      mutate(date = as.Date(sprintf("%s-%02d-15", year, (quarter - 1) * 3 + 2))) |>
+      select(date, dephh, mort, penswlth, depnfc, loannfc, govt_debt_liab) |>
+      pivot_longer(-date, names_to = "series", values_to = "value") |>
+      mutate(
+        series = recode(
+          series,
+          dephh = "Household deposits",
+          mort = "Household mortgages",
+          penswlth = "Household pension wealth",
+          depnfc = "NFC deposits",
+          loannfc = "NFC MFI loans",
+          govt_debt_liab = "Government debt securities"
+        )
+      )
+
+    ggplot(stocks, aes(date, value / 1000, colour = series)) +
+      geom_line(linewidth = 0.8) +
+      scale_colour_manual(values = c(
+        "Household deposits" = "#2f6f73",
+        "Household mortgages" = "#8f4f2b",
+        "Household pension wealth" = "#4f7f52",
+        "NFC deposits" = "#4869a6",
+        "NFC MFI loans" = "#6a5a8c",
+        "Government debt securities" = "#b35f33"
+      )) +
+      labs(x = NULL, y = "Stock (£bn)", colour = NULL) +
+      theme_minimal(base_size = 13) +
+      theme(legend.position = "bottom")
+  })
+
+  output$stock_table <- renderTable({
+    model_inputs() |>
+      slice_tail(n = 1) |>
+      transmute(
+        Period = period,
+        `Household deposits (£bn)` = round(dephh / 1000, 1),
+        `Household mortgages (£bn)` = round(mort / 1000, 1),
+        `Pension wealth (£bn)` = round(penswlth / 1000, 1),
+        `Mortgage debt / income (%)` = round(hh_debt_to_income, 1),
+        `NFC deposits (£bn)` = round(depnfc / 1000, 1),
+        `NFC MFI loans (£bn)` = round(loannfc / 1000, 1),
+        `Government debt securities (£bn)` = round(govt_debt_liab / 1000, 1)
+      )
+  }, striped = TRUE, bordered = TRUE)
+
+  output$estimates_table <- renderTable({
+    estimates() |>
+      transmute(
+        Equation = equation,
+        Term = term,
+        Estimate = round(estimate, 4),
+        `Std. error` = round(std_error, 4),
+        `R-squared` = round(r_squared, 3),
+        `Sample end` = sample_end
+      )
+  }, striped = TRUE, bordered = TRUE, digits = 4)
+
+  output$constants_table <- renderTable({
+    constants() |>
+      transmute(
+        Constant = constant,
+        Value = round(value, 4),
+        `Sample end` = sample_end
+      )
+  }, striped = TRUE, bordered = TRUE, digits = 4)
 
   output$scenario_table <- renderTable({
     scenario() |>
