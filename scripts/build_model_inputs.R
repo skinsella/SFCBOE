@@ -13,6 +13,7 @@ if (!file.exists(ukea_path)) {
 
 input_map <- read_csv(map_path, show_col_types = FALSE)
 boe_quarterly_path <- file.path("data", "processed", "boe_rates_quarterly_wide.csv")
+housing_quarterly_path <- file.path("data", "processed", "housing_quarterly.csv")
 
 source_map <- input_map |>
   filter(role == "source") |>
@@ -36,6 +37,12 @@ if (file.exists(boe_quarterly_path)) {
   boe_quarterly <- read_csv(boe_quarterly_path, show_col_types = FALSE)
   wide <- wide |>
     left_join(boe_quarterly, by = c("period", "year", "quarter"))
+}
+
+if (file.exists(housing_quarterly_path)) {
+  housing_quarterly <- read_csv(housing_quarterly_path, show_col_types = FALSE)
+  wide <- wide |>
+    left_join(housing_quarterly, by = c("period", "year", "quarter"))
 }
 
 model_inputs <- wide |>

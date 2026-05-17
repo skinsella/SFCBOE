@@ -17,10 +17,16 @@ import_growth_proxy | lag_import_share_gdp | -0.3301 | 0.1337 | 0.4773 | 111 | 1
 business_investment_growth_proxy | (Intercept) | 1.1353 | 3.3219 | 0.1226 | 112 | 1998 Q1 | 2025 Q4
 business_investment_growth_proxy | dlog_gdp | 1.2696 | 0.3311 | 0.1226 | 112 | 1998 Q1 | 2025 Q4
 business_investment_growth_proxy | lag_nfc_loan_to_gdp | -0.0723 | 0.1485 | 0.1226 | 112 | 1998 Q1 | 2025 Q4
-mortgage_growth_proxy | (Intercept) | 2.4970 | 0.2964 | 0.8528 | 112 | 1998 Q1 | 2025 Q4
-mortgage_growth_proxy | dlog_gdp | 0.0526 | 0.0202 | 0.8528 | 112 | 1998 Q1 | 2025 Q4
-mortgage_growth_proxy | lag_hh_debt_to_income | -0.0150 | 0.0030 | 0.8528 | 112 | 1998 Q1 | 2025 Q4
-mortgage_growth_proxy | delta_hh_debt_to_income | 0.8550 | 0.0393 | 0.8528 | 112 | 1998 Q1 | 2025 Q4
+mortgage_growth_proxy | (Intercept) | 1.1292 | 0.3631 | 0.8856 | 112 | 1998 Q1 | 2025 Q4
+mortgage_growth_proxy | dlog_gdp | 0.0425 | 0.0183 | 0.8856 | 112 | 1998 Q1 | 2025 Q4
+mortgage_growth_proxy | dlog_phouse | 0.0533 | 0.0202 | 0.8856 | 112 | 1998 Q1 | 2025 Q4
+mortgage_growth_proxy | i_mort | 0.1278 | 0.0245 | 0.8856 | 112 | 1998 Q1 | 2025 Q4
+mortgage_growth_proxy | lag_hh_debt_to_income | -0.0066 | 0.0031 | 0.8856 | 112 | 1998 Q1 | 2025 Q4
+mortgage_growth_proxy | delta_hh_debt_to_income | 0.7753 | 0.0395 | 0.8856 | 112 | 1998 Q1 | 2025 Q4
+housing_transactions_proxy | (Intercept) | -2.4366 | 3.6216 | 0.2862 |  82 | 2005 Q3 | 2025 Q4
+housing_transactions_proxy | dlog_phouse | 1.5654 | 0.7729 | 0.2862 |  82 | 2005 Q3 | 2025 Q4
+housing_transactions_proxy | dlog_gdp | 2.8028 | 0.6250 | 0.2862 |  82 | 2005 Q3 | 2025 Q4
+housing_transactions_proxy | i_mort | -0.4803 | 0.9455 | 0.2862 |  82 | 2005 Q3 | 2025 Q4
 nfc_mfi_loan_growth_proxy | (Intercept) | 2.1648 | 1.1231 | 0.0224 | 112 | 1998 Q1 | 2025 Q4
 nfc_mfi_loan_growth_proxy | dlog_business_investment | -0.0235 | 0.0324 | 0.0224 | 112 | 1998 Q1 | 2025 Q4
 nfc_mfi_loan_growth_proxy | dlog_gdp | -0.0747 | 0.1192 | 0.0224 | 112 | 1998 Q1 | 2025 Q4
@@ -44,4 +50,5 @@ avg_nfc_distributed_income_to_gdp | 0.0895 | 1998 Q1 | 2025 Q4
 
 - The consumption equation is closest to the paper's Haig-Simons specification, but the wealth term currently excludes housing wealth.
 - The imports equation now includes the Bank of England sterling effective exchange-rate index.
+- The mortgage and housing-transaction equations now use the UK HPI average-price series and HMRC seasonally adjusted residential transactions.
 - The credit equations are diagnostic starter fits; they are useful for teaching scenario sensitivities, not yet a complete replication of the financial block.

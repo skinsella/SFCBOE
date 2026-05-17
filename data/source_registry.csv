@@ -42,9 +42,9 @@ enfc_row,ROW holdings of NFC equities,ONS UKEA imputation,,pending,
 ebank,Banks equity nominal held passively by ROW,ONS UKEA,,pending,
 drow,Stock of ROW bonds held by ICPF,ONS UKEA,,pending,
 erow,Stock of ROW equities held by ICPF,ONS UKEA,,pending,
-phouse,Average house price GBP000,ONS House Price Index,,pending,
+phouse,Average house price GBP000,UK House Price Index,HM Land Registry UK HPI Average-prices-2026-02.csv via ONS UK HPI release,identified,Quarterly mean of UK monthly average price divided by 1000
 numhouse,Number of owner occupied houses in UK,ONS housing market statistics,,pending,Derived by residual in paper
-housetrans,Total housing transactions,HMRC/CML,,pending,
+housetrans,Total housing transactions,HMRC,UK monthly property transactions tables MPT_Tab_Apr_26.ods,identified,Quarterly sum of seasonally adjusted UK residential transactions
 LTV,Ratio of new mortgage lending to housing transaction value,Bank of England/CML/HMRC,,pending,
 mortrep,Total mortgage repayments,Bank of England,,pending,
 i_dephh,Interest rate on household deposits,Bank of England,CDIDs IUMTHAK and IUMB6VJ in Bank of England database,identified,Spliced proxy using legacy instant-access deposits through 2012 and modern quoted household instant-access deposits thereafter

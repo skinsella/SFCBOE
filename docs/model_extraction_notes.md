@@ -44,10 +44,12 @@ December 2025 edition, released 31 March 2026. The next scheduled release is
 - NFC distributed income of corporations as a provisional dividend proxy.
 - Bank of England Bank Rate, sterling effective exchange rate index, household
   deposit and mortgage rates, and PNFC deposit and loan rates.
+- UK HPI average house prices and HMRC UK seasonally adjusted residential
+  property transactions.
 
 ## Equations To Implement Next
 
-- Housing market and mortgage repayment block.
+- Mortgage repayment block and loan-to-value calibration.
 - NFC capital accumulation, profits, retained earnings, equity issuance, and
   bank borrowing.
 - Government bond/bill funding closure.

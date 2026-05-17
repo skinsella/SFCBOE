@@ -37,8 +37,13 @@ fit_specs <- list(
   ),
   list(
     equation = "mortgage_growth_proxy",
-    formula = dlog_mortgages ~ dlog_gdp + lag_hh_debt_to_income + delta_hh_debt_to_income,
-    notes = "Starter housing-credit equation using output growth and the household mortgage-debt-to-income state variable."
+    formula = dlog_mortgages ~ dlog_gdp + dlog_phouse + i_mort + lag_hh_debt_to_income + delta_hh_debt_to_income,
+    notes = "Starter housing-credit equation using output growth, house-price growth, the mortgage rate and the household mortgage-debt-to-income state variable."
+  ),
+  list(
+    equation = "housing_transactions_proxy",
+    formula = dlog_housetrans ~ dlog_phouse + dlog_gdp + i_mort,
+    notes = "Starter housing-transaction equation using HMRC seasonally adjusted UK residential property transactions from 2005 onward."
   ),
   list(
     equation = "nfc_mfi_loan_growth_proxy",
@@ -147,6 +152,7 @@ diagnostic_lines <- c(
   "",
   "- The consumption equation is closest to the paper's Haig-Simons specification, but the wealth term currently excludes housing wealth.",
   "- The imports equation now includes the Bank of England sterling effective exchange-rate index.",
+  "- The mortgage and housing-transaction equations now use the UK HPI average-price series and HMRC seasonally adjusted residential transactions.",
   "- The credit equations are diagnostic starter fits; they are useful for teaching scenario sensitivities, not yet a complete replication of the financial block."
 )
 

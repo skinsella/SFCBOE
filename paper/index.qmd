@@ -91,6 +91,21 @@ readr::read_csv("../data/processed/model_inputs_wide.csv", show_col_types = FALS
   )
 ```
 
+## Housing-Market Inputs
+
+```{r}
+readr::read_csv("../data/processed/model_inputs_wide.csv", show_col_types = FALSE) |>
+  dplyr::filter(!is.na(phouse)) |>
+  dplyr::slice_tail(n = 1) |>
+  dplyr::transmute(
+    period,
+    average_house_price_gbp000 = round(phouse, 1),
+    house_price_qoq_growth_pct = round(dlog_phouse, 2),
+    residential_transactions_000s = round(housetrans / 1000, 1),
+    transactions_qoq_growth_pct = round(dlog_housetrans, 2)
+  )
+```
+
 ## Next Replication Tasks
 
 - Complete the CDID mapping for every Annex Table E mnemonic.

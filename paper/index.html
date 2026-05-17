@@ -94,7 +94,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#updated-model-inputs" id="toc-updated-model-inputs" class="nav-link" data-scroll-target="#updated-model-inputs"><span class="header-section-number">5</span> Updated Model Inputs</a></li>
   <li><a href="#first-pass-equation-estimates" id="toc-first-pass-equation-estimates" class="nav-link" data-scroll-target="#first-pass-equation-estimates"><span class="header-section-number">6</span> First-Pass Equation Estimates</a></li>
   <li><a href="#bank-of-england-rate-inputs" id="toc-bank-of-england-rate-inputs" class="nav-link" data-scroll-target="#bank-of-england-rate-inputs"><span class="header-section-number">7</span> Bank of England Rate Inputs</a></li>
-  <li><a href="#next-replication-tasks" id="toc-next-replication-tasks" class="nav-link" data-scroll-target="#next-replication-tasks"><span class="header-section-number">8</span> Next Replication Tasks</a></li>
+  <li><a href="#housing-market-inputs" id="toc-housing-market-inputs" class="nav-link" data-scroll-target="#housing-market-inputs"><span class="header-section-number">8</span> Housing-Market Inputs</a></li>
+  <li><a href="#next-replication-tasks" id="toc-next-replication-tasks" class="nav-link" data-scroll-target="#next-replication-tasks"><span class="header-section-number">9</span> Next Replication Tasks</a></li>
   </ul>
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="../index.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
 </div>
@@ -214,26 +215,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    dplyr<span class="sc">::</span><span class="fu">across</span>(<span class="fu">c</span>(estimate, std_error, r_squared), \(x) <span class="fu">round</span>(x, <span class="dv">4</span>))</span>
 <span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code># A tibble: 17 × 8
+<pre><code># A tibble: 23 × 8
    equation     term  estimate std_error r_squared  nobs sample_start sample_end
    &lt;chr&gt;        &lt;chr&gt;    &lt;dbl&gt;     &lt;dbl&gt;     &lt;dbl&gt; &lt;dbl&gt; &lt;chr&gt;        &lt;chr&gt;     
- 1 household_c… ydh     1.00      0.022     0.998    112 1998 Q1      2025 Q4   
- 2 household_c… lag_…  -0.005     0.0027    0.998    112 1998 Q1      2025 Q4   
- 3 import_grow… (Int…   9.26      4.03      0.477    111 1998 Q2      2025 Q4   
- 4 import_grow… dlog…   1.73      0.188     0.477    111 1998 Q2      2025 Q4   
- 5 import_grow… dlog…  -0.412     0.166     0.477    111 1998 Q2      2025 Q4   
- 6 import_grow… lag_…  -0.330     0.134     0.477    111 1998 Q2      2025 Q4   
- 7 business_in… (Int…   1.14      3.32      0.123    112 1998 Q1      2025 Q4   
- 8 business_in… dlog…   1.27      0.331     0.123    112 1998 Q1      2025 Q4   
- 9 business_in… lag_…  -0.0723    0.148     0.123    112 1998 Q1      2025 Q4   
-10 mortgage_gr… (Int…   2.50      0.296     0.853    112 1998 Q1      2025 Q4   
-11 mortgage_gr… dlog…   0.0526    0.0202    0.853    112 1998 Q1      2025 Q4   
-12 mortgage_gr… lag_…  -0.015     0.003     0.853    112 1998 Q1      2025 Q4   
-13 mortgage_gr… delt…   0.855     0.0393    0.853    112 1998 Q1      2025 Q4   
-14 nfc_mfi_loa… (Int…   2.16      1.12      0.0224   112 1998 Q1      2025 Q4   
-15 nfc_mfi_loa… dlog…  -0.0235    0.0324    0.0224   112 1998 Q1      2025 Q4   
-16 nfc_mfi_loa… dlog…  -0.0747    0.119     0.0224   112 1998 Q1      2025 Q4   
-17 nfc_mfi_loa… lag_…  -0.0564    0.0502    0.0224   112 1998 Q1      2025 Q4   </code></pre>
+ 1 household_c… ydh     1.00      0.022      0.998   112 1998 Q1      2025 Q4   
+ 2 household_c… lag_…  -0.005     0.0027     0.998   112 1998 Q1      2025 Q4   
+ 3 import_grow… (Int…   9.26      4.03       0.477   111 1998 Q2      2025 Q4   
+ 4 import_grow… dlog…   1.73      0.188      0.477   111 1998 Q2      2025 Q4   
+ 5 import_grow… dlog…  -0.412     0.166      0.477   111 1998 Q2      2025 Q4   
+ 6 import_grow… lag_…  -0.330     0.134      0.477   111 1998 Q2      2025 Q4   
+ 7 business_in… (Int…   1.14      3.32       0.123   112 1998 Q1      2025 Q4   
+ 8 business_in… dlog…   1.27      0.331      0.123   112 1998 Q1      2025 Q4   
+ 9 business_in… lag_…  -0.0723    0.148      0.123   112 1998 Q1      2025 Q4   
+10 mortgage_gr… (Int…   1.13      0.363      0.886   112 1998 Q1      2025 Q4   
+# ℹ 13 more rows</code></pre>
 </div>
 </div>
 </section>
@@ -261,8 +256,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </section>
-<section id="next-replication-tasks" class="level2" data-number="8">
-<h2 data-number="8" class="anchored" data-anchor-id="next-replication-tasks"><span class="header-section-number">8</span> Next Replication Tasks</h2>
+<section id="housing-market-inputs" class="level2" data-number="8">
+<h2 data-number="8" class="anchored" data-anchor-id="housing-market-inputs"><span class="header-section-number">8</span> Housing-Market Inputs</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>readr<span class="sc">::</span><span class="fu">read_csv</span>(<span class="st">"../data/processed/model_inputs_wide.csv"</span>, <span class="at">show_col_types =</span> <span class="cn">FALSE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">filter</span>(<span class="sc">!</span><span class="fu">is.na</span>(phouse)) <span class="sc">|&gt;</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">slice_tail</span>(<span class="at">n =</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>  dplyr<span class="sc">::</span><span class="fu">transmute</span>(</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    period,</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">average_house_price_gbp000 =</span> <span class="fu">round</span>(phouse, <span class="dv">1</span>),</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">house_price_qoq_growth_pct =</span> <span class="fu">round</span>(dlog_phouse, <span class="dv">2</span>),</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">residential_transactions_000s =</span> <span class="fu">round</span>(housetrans <span class="sc">/</span> <span class="dv">1000</span>, <span class="dv">1</span>),</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">transactions_qoq_growth_pct =</span> <span class="fu">round</span>(dlog_housetrans, <span class="dv">2</span>)</span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 1 × 5
+  period  average_house_price_gb…¹ house_price_qoq_grow…² residential_transact…³
+  &lt;chr&gt;                      &lt;dbl&gt;                  &lt;dbl&gt;                  &lt;dbl&gt;
+1 2025 Q4                     271.                    0.2                   301.
+# ℹ abbreviated names: ¹​average_house_price_gbp000,
+#   ²​house_price_qoq_growth_pct, ³​residential_transactions_000s
+# ℹ 1 more variable: transactions_qoq_growth_pct &lt;dbl&gt;</code></pre>
+</div>
+</div>
+</section>
+<section id="next-replication-tasks" class="level2" data-number="9">
+<h2 data-number="9" class="anchored" data-anchor-id="next-replication-tasks"><span class="header-section-number">9</span> Next Replication Tasks</h2>
 <ul>
 <li>Complete the CDID mapping for every Annex Table E mnemonic.</li>
 <li>Replace unavailable Datastream series with documented public equivalents or locally supplied licensed series.</li>

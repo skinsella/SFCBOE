@@ -39,6 +39,7 @@ The app now also exposes:
 - General government debt securities.
 - Bank Rate, sterling effective exchange-rate index, household deposit and
   mortgage rates, and NFC deposit and loan rates.
+- UK average house prices and residential property transactions.
 - First-pass estimated parameters from the currently mapped ONS variables.
 - Calibrated constants for tax, pension contributions, debt-to-income, NFC
   loans-to-GDP and import shares.

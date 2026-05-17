@@ -35,6 +35,7 @@ source("scripts/download_sources.R")
 source("scripts/build_ons_index.R")
 source("scripts/build_sector_balances.R")
 source("scripts/build_boe_inputs.R")
+source("scripts/build_housing_inputs.R")
 source("scripts/build_model_inputs.R")
 source("scripts/estimate_model_equations.R")
 ```
@@ -47,6 +48,7 @@ current retrieval status. The current reproducible layer writes:
 - `data/processed/sector_balances_identity_check.csv`
 - `docs/sectoral_balances_history.png`
 - `data/processed/boe_rates_quarterly_wide.csv`
+- `data/processed/housing_quarterly.csv`
 - `data/processed/model_inputs_long.csv`
 - `data/processed/model_inputs_wide.csv`
 - `data/processed/estimated_parameters.csv`

@@ -84,6 +84,12 @@ ui <- fluidPage(
           tableOutput("rates_table")
         ),
         tabPanel(
+          "Housing",
+          plotOutput("housing_plot", height = 420),
+          h2("Latest Housing Anchors"),
+          tableOutput("housing_table")
+        ),
+        tabPanel(
           "Estimates",
           h2("Behavioural Equation Proxies"),
           tableOutput("estimates_table"),
@@ -338,6 +344,46 @@ server <- function(input, output, session) {
         `Mortgage rate (%)` = round(i_mort, 2),
         `NFC deposit rate (%)` = round(i_depnfc, 2),
         `NFC loan rate (%)` = round(i_loannfc, 2)
+      )
+  }, striped = TRUE, bordered = TRUE, digits = 3)
+
+  output$housing_plot <- renderPlot({
+    housing <- model_inputs() |>
+      filter(year >= 2005) |>
+      mutate(date = as.Date(sprintf("%s-%02d-15", year, (quarter - 1) * 3 + 2))) |>
+      select(date, phouse, housetrans) |>
+      pivot_longer(-date, names_to = "series", values_to = "value") |>
+      mutate(
+        value = if_else(series == "housetrans", value / 1000, value),
+        series = recode(
+          series,
+          phouse = "Average house price",
+          housetrans = "Residential transactions"
+        )
+      )
+
+    ggplot(housing, aes(date, value, colour = series)) +
+      geom_line(linewidth = 0.8, na.rm = TRUE) +
+      facet_wrap(~series, scales = "free_y", ncol = 1) +
+      scale_colour_manual(values = c(
+        "Average house price" = "#8f4f2b",
+        "Residential transactions" = "#2f6f73"
+      )) +
+      labs(x = NULL, y = NULL, colour = NULL) +
+      theme_minimal(base_size = 13) +
+      theme(legend.position = "none")
+  })
+
+  output$housing_table <- renderTable({
+    model_inputs() |>
+      filter(!is.na(phouse)) |>
+      slice_tail(n = 1) |>
+      transmute(
+        Period = period,
+        `Average house price (£000)` = round(phouse, 1),
+        `House price q/q growth (%)` = round(dlog_phouse, 2),
+        `Residential transactions (000s)` = round(housetrans / 1000, 1),
+        `Transactions q/q growth (%)` = round(dlog_housetrans, 2)
       )
   }, striped = TRUE, bordered = TRUE, digits = 3)
 
